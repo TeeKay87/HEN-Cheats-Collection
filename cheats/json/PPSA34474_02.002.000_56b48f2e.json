@@ -7,8 +7,8 @@
     {
       "name": "Star Player Ratings 99 (hitter) - created by GenLee937",
       "type": "checkbox",
-      "hint": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, power, speed, arm, catching, throwing and the fielding position you play. Turn it on, then do one training session or game. Experience is not changed. The 99s go into the player's ratings; with the cheat off they should return to normal the next time the game recalculates them.",
-      "description": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, power, speed, arm, catching, throwing and the fielding position you play. Turn it on, then do one training session or game. Experience is not changed. The 99s go into the player's ratings; with the cheat off they should return to normal the next time the game recalculates them.",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, power, speed, arm, catching, throwing and the fielding position you play. Turn it on, then do one training session or game. Experience is not changed. The 99s go into the player's ratings.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Star Player mode (hitter): the ratings the game recalculates come out as 99 - contact, power, speed, arm, catching, throwing and the fielding position you play. Turn it on, then do one training session or game. Experience is not changed. The 99s go into the player's ratings.",
       "memory": [
         {
           "offset": "81827841",
@@ -65,181 +65,161 @@
           "off": "410F4DD4",
           "expected": "410F4DD4",
           "absolute": false
+        },
+        {
+          "offset": "8184EAB5",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184EE4E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184EF50",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F056",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F153",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F1A4",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8184F1F5",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186086E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "81860A1E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186162E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "8186173E",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
         }
       ]
     },
     {
-      "name": "Star Player Fatigue Stays 0 - created by GenLee937",
+      "name": "Instant Max Friendship and Hobby Lv. 10 - created by GenLee937",
       "type": "checkbox",
-      "hint": "PS5 PPSA34474 v02.002.000 only. Star Player mode: whenever the game changes your fatigue it becomes 0. It takes effect at the next training session, rest or game, not the moment you switch it on.",
-      "description": "PS5 PPSA34474 v02.002.000 only. Star Player mode: whenever the game changes your fatigue it becomes 0. It takes effect at the next training session, rest or game, not the moment you switch it on.",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Star mode: any friendship change fills that person's bar to MAX, and an activity done together raises that hobby to Lv. 10. Relationships with non-players go to the top level too. It takes effect at your next interaction.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Star mode: any friendship change fills that person's bar to MAX, and an activity done together raises that hobby to Lv. 10. Relationships with non-players go to the top level too. It takes effect at your next interaction.",
       "memory": [
         {
-          "offset": "812CF48E",
-          "on": "31C990",
-          "off": "0F43CF",
-          "expected": "0F43CF",
+          "offset": "81805A45",
+          "on": "90909090",
+          "off": "440F4CF6",
+          "expected": "440F4CF6",
           "absolute": false
         },
         {
-          "offset": "818541FF",
-          "on": "31FF90",
-          "off": "0F42FA",
-          "expected": "0F42FA",
+          "offset": "819712A9",
+          "on": "909090",
+          "off": "0F42C8",
+          "expected": "0F42C8",
           "absolute": false
         },
         {
-          "offset": "81858370",
-          "on": "31C990",
-          "off": "0F43CF",
-          "expected": "0F43CF",
+          "offset": "81971432",
+          "on": "909090",
+          "off": "0F42C8",
+          "expected": "0F42C8",
           "absolute": false
         },
         {
-          "offset": "8185926A",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
+          "offset": "82E0E000",
+          "on": "8988082A00000FB7880C2A000083F90973190FB7900E2A000083FA10730DC1E10401D1C68408102A00000AE9307A9FFE",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
           "absolute": false
         },
         {
-          "offset": "8185948A",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
+          "offset": "81805A5A",
+          "on": "E9A185600190",
+          "off": "8988082A0000",
+          "expected": "8988082A0000",
           "absolute": false
         },
         {
-          "offset": "81859642",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
+          "offset": "81954C04",
+          "on": "41BCC8000000EB7F90",
+          "off": "4501F44183FD06747E",
+          "expected": "4501F44183FD06747E",
           "absolute": false
         },
         {
-          "offset": "818596C3",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
+          "offset": "81954B86",
+          "on": "81F901000000",
+          "off": "81F9C9000000",
+          "expected": "81F9C9000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Every Hit Is a Home Run - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA34474 v02.002.000 only. Every ball hit by a batter you control comes off at 115 mph and 28 degrees with backspin, kept in fair territory. Works from the controller, not a player id. Very soft contact such as bunts is left alone. You still have to make contact. Tested in Star Player mode only.",
+      "description": "PS5 PPSA34474 v02.002.000 only. Every ball hit by a batter you control comes off at 115 mph and 28 degrees with backspin, kept in fair territory. Works from the controller, not a player id. Very soft contact such as bunts is left alone. You still have to make contact. Tested in Star Player mode only.",
+      "memory": [
+        {
+          "offset": "82E0E200",
+          "on": "488B87580400004885C00F84AF000000488B88A03000004885C90F849F0000008B490883F9010F87930000004869C94801000083BC08E0890000040F837E00000081BF6C010000000070420F8C6E000000C7876C01000000003A43C787940100000000E041C787700100000000F041C787980100000000F041C787800100000000803FC7878401000000000000C78788010000000000008B879001000025FFFFFF7F3D00000C4276168B879001000025000000800D00000C42898790010000554889E54156E9CCC1BEFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
           "absolute": false
         },
         {
-          "offset": "8185973A",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859888",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859AFA",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859D12",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859ECA",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859F4B",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81859FC2",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "8185A110",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81860E0D",
-          "on": "4531D290",
-          "off": "450F42D0",
-          "expected": "450F42D0",
-          "absolute": false
-        },
-        {
-          "offset": "81866FD4",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "81867055",
-          "on": "4531C090",
-          "off": "440F42C6",
-          "expected": "440F42C6",
-          "absolute": false
-        },
-        {
-          "offset": "8186730C",
-          "on": "31C990",
-          "off": "0F43CF",
-          "expected": "0F43CF",
-          "absolute": false
-        },
-        {
-          "offset": "8186751C",
-          "on": "31C990",
-          "off": "0F43CF",
-          "expected": "0F43CF",
-          "absolute": false
-        },
-        {
-          "offset": "818A7C0F",
-          "on": "31C090",
-          "off": "0F4DC2",
-          "expected": "0F4DC2",
-          "absolute": false
-        },
-        {
-          "offset": "81970CFA",
-          "on": "31C990",
-          "off": "0F43CE",
-          "expected": "0F43CE",
-          "absolute": false
-        },
-        {
-          "offset": "81973C04",
-          "on": "31C990",
-          "off": "0F43CF",
-          "expected": "0F43CF",
-          "absolute": false
-        },
-        {
-          "offset": "8197FF54",
-          "on": "31FF90",
-          "off": "0F42FA",
-          "expected": "0F42FA",
+          "offset": "829FA490",
+          "on": "E96B3D410090",
+          "off": "554889E54156",
+          "expected": "554889E54156",
           "absolute": false
         }
       ]
