@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Trainer xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Game="Returnal" Moder="BernardoCampos99" Cusa="PPSA01284" Version="03.000.005" Process="eboot.bin">
+
+  <Items />
+
+  <Cheat Text="God Mode">
+
+    <Cheatline>
+
+      <Offset>2777E7E</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90</ValueOn>
+
+      <ValueOff>E8-3D-3B-86-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2FD3300</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90</ValueOn>
+
+      <ValueOff>E8-5B-0F-7B-FF</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="1 Hit Kill">
+
+    <Cheatline>
+
+      <Offset>61D7B00</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>41-81-7C-24-08-48-00-04-00-74-1D-41-83-7C-24-24-14-75-15-C5-F0-57-C9-41-C7-84-24-AC-02-00-00-00-00-00-00-E9-21-39-5A-FC-C4-C1-7A-11-8C-24-AC-02-00-00-E9-12-39-5A-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>277B43F</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-BC-C6-A5-03-90-90-90-90-90</ValueOn>
+
+      <ValueOff>C4-C1-7A-11-8C-24-AC-02-00-00</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="Max Obolites">
+
+    <Cheatline>
+
+      <Offset>61D7C00</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>4C-89-EF-49-83-FC-01-74-1A-49-83-FC-05-74-14-49-83-FC-06-74-0E-49-83-FC-02-74-0F-49-83-FC-07-74-09-EB-0C-BB-0F-27-00-00-EB-05-BB-63-00-00-00-42-89-1C-A0-E9-13-C5-8E-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2AC4144</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-B7-3A-71-03-90-90</ValueOn>
+
+      <ValueOff>4C-89-EF-42-89-1C-A0</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>61D7C40</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>4C-89-EF-49-83-FC-07-74-07-BB-0F-27-00-00-EB-05-BB-63-00-00-00-42-89-1C-A0-E9-2C-C5-8E-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2AC4183</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-B8-3A-71-03-90-90</ValueOn>
+
+      <ValueOff>4C-89-EF-42-89-1C-A0</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="Max Ether">
+
+    <Cheatline>
+
+      <Offset>61D7D00</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>C7-83-80-04-00-00-00-00-C6-42-E9-16-D8-AE-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2CC551D</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-DE-27-51-03-90-90-90</ValueOn>
+
+      <ValueOff>C5-FA-11-83-80-04-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>61D7D20</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>C7-83-80-04-00-00-00-00-C6-42-E9-BE-EA-AE-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2CC67E5</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-36-15-51-03-90-90-90</ValueOn>
+
+      <ValueOff>C5-FA-11-83-80-04-00-00</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="Infinite Keys">
+
+    <Cheatline>
+
+      <Offset>61D7D80</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>53-48-8B-87-B0-02-00-00-48-85-C0-74-07-C7-40-08-63-00-00-00-48-8B-87-08-03-00-00-48-85-C0-74-07-C7-40-1C-63-00-00-00-5B-B0-01-C3</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2AC4860</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-1B-35-71-03-90-90-90-90-90-90-90-90-90-90</ValueOn>
+
+      <ValueOff>55-48-89-E5-41-57-41-56-41-54-53-48-83-EC-10</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="No Reload (Main + All Alt-Fires)">
+
+    <Cheatline>
+
+      <Offset>2DC4520</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90-90-90-90-90</ValueOn>
+
+      <ValueOff>C4-C1-7A-11-86-A8-01-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>272104F</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90-90-90-90</ValueOn>
+
+      <ValueOff>C5-FA-11-83-74-02-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2722080</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>31-C0-C3</ValueOn>
+
+      <ValueOff>55-48-89-E5</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2722160</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>B0-01-C3</ValueOn>
+
+      <ValueOff>55-48-89-E5</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2722240</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>C5-F8-57-C0-C3</ValueOn>
+
+      <ValueOff>55-48-89-E5-53</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>61BBC90</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>41-80-BF-73-02-00-00-00-0F-85-37-6B-56-FC-41-C6-87-73-02-00-00-01-E9-9C-68-56-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2722541</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-4A-97-A9-03-90</ValueOn>
+
+      <ValueOff>0F-85-AC-02-00-00</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="Infinite Dash">
+
+    <Cheatline>
+
+      <Offset>274B08A</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90-90-90</ValueOn>
+
+      <ValueOff>41-89-87-70-03-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>274B1C2</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>90-90-90-90-90-90-90</ValueOn>
+
+      <ValueOff>41-FF-87-74-03-00-00</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+  <Cheat Text="Infinite Jumps">
+
+    <Cheatline>
+
+      <Offset>61D7DE0</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>41-C7-87-48-04-00-00-FF-FF-FF-FF-E9-F3-1E-94-FC</ValueOn>
+
+      <ValueOff>00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00</ValueOff>
+
+    </Cheatline>
+
+    <Cheatline>
+
+      <Offset>2B19CDC</Offset>
+
+      <Section>0</Section>
+
+      <ValueOn>E9-FF-E0-6B-03-90-90</ValueOn>
+
+      <ValueOff>41-FF-87-48-04-00-00</ValueOff>
+
+    </Cheatline>
+
+  </Cheat>
+
+</Trainer>

@@ -122,9 +122,12 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-11-29 | ADDED | CUSA07202 | 02.20 | [Ace Combat 7: Skies Unknown](https://hencheats.vercel.app/game/CUSA07202/02.20) |
+| 2026-11-29 | ADDED | LGSH00001 | 00.00 | [The Legend of Zelda: Ocarina of Time](https://hencheats.vercel.app/game/LGSH00001/00.00) |
+| 2026-11-29 | ADDED | PPSA01284 | 03.000.005 | [Returnal](https://hencheats.vercel.app/game/PPSA01284/03.000.005) |
+| 2026-11-29 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
 | 2026-11-29 | ADDED | PPSA01390 | 01.000.006 | [Dragon Age: The Veilguard Deluxe Edition](https://hencheats.vercel.app/game/PPSA01390/01.000.006) |
 | 2026-11-29 | ADDED | PPSA05881 | 01.002.001 | [The DioField Chronicle](https://hencheats.vercel.app/game/PPSA05881/01.002.001) |
-| 2026-11-29 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
 | 2026-11-28 | UPDATE | PPSA34474 | 02.002.000 | [eBaseball: PRO Spirit 2026](https://hencheats.vercel.app/game/PPSA34474/02.002.000) |
 | 2026-11-28 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
 | 2026-11-28 | ADDED | PPSA30630 | 01.018.000 | [MLB The Show 26](https://hencheats.vercel.app/game/PPSA30630/01.018.000) |

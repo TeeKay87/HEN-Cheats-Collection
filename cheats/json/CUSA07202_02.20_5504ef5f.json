@@ -1,0 +1,159 @@
+{
+  "name": "Ace Combat 7: Skies Unknown",
+  "id": "CUSA07202",
+  "version": "02.20",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "No Damage",
+      "description": "Fully restores aircraft health and prevents all damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4EF7A00",
+          "on": "9C5083B9100B0000007E29C5FA1081A4040000C5FA590571A352FFC5FA2CC03DA0860100770E3B81100B00007E068981100B0000589DC5CA2A81100B0000E9E0FAF2FB",
+          "off": "9C5083B9100B0000007E29C5FA1081A4040000C5FA590571A352FFC5FA2CC03DA0860100770E3B81100B00007E068981100B0000589DC5CA2A81100B0000E9E0FAF2FB"
+        },
+        {
+          "offset": "E2751B",
+          "on": "E9E0040D04909090",
+          "off": "C5CA2A81100B0000"
+        },
+        {
+          "offset": "15B58D0",
+          "on": "89F290",
+          "off": "0F4EF2"
+        }
+      ]
+    },
+    {
+      "name": "Always No Damage Bonus",
+      "description": "Retains eligibility for the no-damage mission bonus even after taking damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "15B9333",
+          "on": "EB07",
+          "off": "7407"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Automatically restores missiles and special weapon ammunition to their original capacities, even when fully depleted. Includes ADMM support.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4EF7700",
+          "on": "498B8740020000E904000000000000009C51525641504151415241534885C00F84D4000000488BB0F00000004885F60F84C40000008B88F800000085C90F8EB60000003B88FC0000000F87AA00000083F9100F87A1000000488B164885D20F8486000000493B97100100007412493B97D80100007574458B87E0010000EB07458B87180100004585C07E5F4181F8A08601007756448946084489460C4C8B4E584D85C97445448B56604585D27E3C443B566477364183FA4077304539C2450F47D04181794C000080BF7516458B59484585DB780D4181FB0000807F73044589594C4983C16041FFCA75D74881C688000000FFC90F855FFFFFFF415B415A415941585E5A599DE9F2047BFC",
+          "off": "498B8740020000E904000000000000009C51525641504151415241534885C00F84D4000000488BB0F00000004885F60F84C40000008B88F800000085C90F8EB60000003B88FC0000000F87AA00000083F9100F87A1000000488B164885D20F8486000000493B97100100007412493B97D80100007574458B87E0010000EB07458B87180100004585C07E5F4181F8A08601007756448946084489460C4C8B4E584D85C97445448B56604585D27E3C443B566477364183FA4077304539C2450F47D04181794C000080BF7516458B59484585DB780D4181FB0000807F73044589594C4983C16041FFCA75D74881C688000000FFC90F855FFFFFFF415B415A415941585E5A599DE9F2047BFC"
+        },
+        {
+          "offset": "16A7CF5",
+          "on": "E906FA84039090",
+          "off": "498B8740020000"
+        },
+        {
+          "offset": "16E02C7",
+          "on": "9090",
+          "off": "772F"
+        }
+      ]
+    },
+    {
+      "name": "Instant Weapon Reload",
+      "description": "Removes reload delays for missiles and special weapons.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "16E02DF",
+          "on": "8B43FC8903909090",
+          "off": "C5EA58C9C5FA110B"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Flares",
+      "description": "Automatically restores flare stock to its original capacity, even when fully depleted.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4EF7600",
+          "on": "515241504151418B971C02000085D27E4B8B883001000085C97E413B8834010000773983F94077344C8B88280100004D85C9742889900C01000039D10F4FCA448B801C0100004181794C000080BF75044589414C4983C160FFC975EA415941585A5983B80C01000000E995067BFC",
+          "off": "515241504151418B971C02000085D27E4B8B883001000085C97E413B8834010000773983F94077344C8B88280100004D85C9742889900C01000039D10F4FCA448B801C0100004181794C000080BF75044589414C4983C160FFC975EA415941585A5983B80C01000000E995067BFC"
+        },
+        {
+          "offset": "16A7CFC",
+          "on": "E9FFF884039090",
+          "off": "83B80C01000000"
+        }
+      ]
+    },
+    {
+      "name": "Instant Flare Cooldown",
+      "description": "Removes the waiting time between flare deployments.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "16E0352",
+          "on": "C5FA1049F8909090",
+          "off": "C5FA5E11C5EA58C9"
+        }
+      ]
+    },
+    {
+      "name": "Reset Mission Time",
+      "description": "Resets mission and elapsed time once per activation. Resume gameplay before turning OFF. Toggle OFF/ON to reset again.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4EF7900",
+          "on": "9C5152803DE686130101755F83B830050000017556488B88500400004885C9744A4839812804000075418B89B004000081F90000803F723381F900C0A847772B31D28615A886130180FA01751EC5F96EC1C5FA580523000000C5FA11802C050000C780280500000000803F5A599DC5FA10802C050000E995F3FFFB900000803F",
+          "off": "9C5152803DE686130101755F83B830050000017556488B88500400004885C9744A4839812804000075418B89B004000081F90000803F723381F900C0A847772B31D28615A886130180FA01751EC5F96EC1C5FA580523000000C5FA11802C050000C780280500000000803F5A599DC5FA10802C050000E995F3FFFB900000803F"
+        },
+        {
+          "offset": "602FFF0",
+          "on": "01000000",
+          "off": "00000000"
+        },
+        {
+          "offset": "EF6D08",
+          "on": "E9F30B0004909090",
+          "off": "C5FA10802C050000"
+        }
+      ]
+    },
+    {
+      "name": "Score Multiplier (x2)",
+      "description": "Doubles score gains.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "15B884A",
+          "on": "01DB",
+          "off": "85DB"
+        },
+        {
+          "offset": "15B89B4",
+          "on": "01DB",
+          "off": "85DB"
+        }
+      ]
+    },
+    {
+      "name": "Infinite MRP on Spend",
+      "description": "Sets MRP to 999,999,999 whenever MRP is spent.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "126DD30",
+          "on": "90909090",
+          "off": "480F42CB"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "CapKLD"
+  ]
+}
