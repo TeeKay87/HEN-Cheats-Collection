@@ -1,0 +1,131 @@
+{
+  "name": "Resident Evil 4",
+  "id": "PPSA07412",
+  "version": "01.590.000",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "Celogamez - original PPSA07411 v01.590.000 magazine, health, knife and item patches; currency routine references",
+    "RomaniEs - PPSA07412 compatibility verification, in-place currency patches and JSON packaging"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Magazine / No Reload",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Load the game with a firearm that already has ammunition, then enable. Firing does not consume loaded magazine/chamber ammunition, so reloading is not needed. Does not fill an empty gun. Disable to restore normal consumption. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Load the game with a firearm that already has ammunition, then enable. Firing does not consume loaded magazine/chamber ammunition, so reloading is not needed. Does not fill an empty gun. Disable to restore normal consumption. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "21C35FE",
+          "on": "9090909090",
+          "off": "E8ADFB9F01",
+          "expected": "E8ADFB9F01",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Pesetas on Balance Change",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Enable, then gain or spend pesetas to set the balance to 999,999,999. Reopen the merchant menu if the display has not refreshed. Disabling restores normal balance changes and does not remove the current money.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Enable, then gain or spend pesetas to set the balance to 999,999,999. Reopen the merchant menu if the display has not refreshed. Disabling restores normal balance changes and does not remove the current money.",
+      "memory": [
+        {
+          "offset": "27A97F7",
+          "on": "B8FFC99A3B9090909090",
+          "off": "4439F8410F4DC74401F0",
+          "expected": "4439F8410F4DC74401F0",
+          "absolute": false
+        },
+        {
+          "offset": "27A999F",
+          "on": "B8FFC99A3B9090909090",
+          "off": "89C1C1F91FC4E270F2C0",
+          "expected": "89C1C1F91FC4E270F2C0",
+          "absolute": false
+        },
+        {
+          "offset": "27A9A79",
+          "on": "41BDFFC99A3B90909090",
+          "off": "89C1C1F91FC46270F2E8",
+          "expected": "89C1C1F91FC46270F2E8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health (Leon)",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Prevents normal damage to Leon. Does not heal damage already received. Disable to restore normal damage.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Prevents normal damage to Leon. Does not heal damage already received. Disable to restore normal damage.",
+      "memory": [
+        {
+          "offset": "493D0A7",
+          "on": "9090909090",
+          "off": "E8A48317FF",
+          "expected": "E8A48317FF",
+          "absolute": false
+        },
+        {
+          "offset": "2138B4D",
+          "on": "9090909090",
+          "off": "E8FEC89701",
+          "expected": "E8FEC89701",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Knife Durability",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Use a functioning knife while enabled; durability updates retain the calculated maximum. Disable to restore normal durability loss.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Use a functioning knife while enabled; durability updates retain the calculated maximum. Disable to restore normal durability loss.",
+      "memory": [
+        {
+          "offset": "31D7069",
+          "on": "45896F30",
+          "off": "45896730",
+          "expected": "45896730",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Item Usage / Crafting Materials",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Prevents quantity deductions when using consumables or crafting materials. Requires an owned item; does not add missing items. Disable to restore normal deductions.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Prevents quantity deductions when using consumables or crafting materials. Requires an owned item; does not add missing items. Disable to restore normal deductions.",
+      "memory": [
+        {
+          "offset": "21BD3E6",
+          "on": "909090",
+          "off": "894834",
+          "expected": "894834",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "999 Spinels on Trade",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07412 v01.590.000 only. Enable, then make an affordable Spinel trade to set the remaining balance to 999. Requires enough Spinels for the first trade. Does not fill the balance merely by opening the trade menu. Disable to restore normal spending.",
+      "description": "PS5 PPSA07412 v01.590.000 only. Enable, then make an affordable Spinel trade to set the remaining balance to 999. Requires enough Spinels for the first trade. Does not fill the balance merely by opening the trade menu. Disable to restore normal spending.",
+      "memory": [
+        {
+          "offset": "24487F8",
+          "on": "B8E70300009090909090909090",
+          "off": "4429F889C1C1F91FC4E270F2C0",
+          "expected": "4429F889C1C1F91FC4E270F2C0",
+          "absolute": false
+        },
+        {
+          "offset": "24488CB",
+          "on": "B8E70300009090909090909090",
+          "off": "4429F889C1C1F91FC4E270F2C0",
+          "expected": "4429F889C1C1F91FC4E270F2C0",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}
