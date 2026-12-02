@@ -1,0 +1,146 @@
+{
+  "name": "Red Dead Redemption II",
+  "id": "CUSA08519",
+  "version": "01.32",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "LMN - original CUSA08519/CUSA03041 v1.32 health, stamina, Dead Eye and ammo patches",
+    "RomaniEs - verified packaging, filtered stackable-item preservation and cash-wallet hook"
+  ],
+  "mods": [
+    {
+      "name": "MASTER CODE - Health Support",
+      "type": "checkbox",
+      "hint": "CUSA08519 v01.32 only (PS4 game on PS5). Required by Health. Keep enabled while using Health; to remove, turn Health off first, refresh the player and horse HUDs, then disable this support code.",
+      "description": "CUSA08519 v01.32 only (PS4 game on PS5). Required by Health. Keep enabled while using Health; to remove, turn Health off first, refresh the player and horse HUDs, then disable this support code.",
+      "memory": [
+        {
+          "offset": "7547FB0",
+          "on": "4C8B5210B904040000803D6C00000001740A48C7421800000000EB0848C7421811100000803D52000000010F85BDCEF3F85048B8409D465F0200000066C700102758E9A7CEF3F8",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "484E95",
+          "on": "E916310C0790909090",
+          "off": "4C8B5210B904040000",
+          "expected": "4C8B5210B904040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health - Player and Horse",
+      "type": "checkbox",
+      "hint": "Requires MASTER CODE. Turn this option off while keeping the support code enabled to restore normal health flags after the player/horse HUD refreshes.",
+      "description": "Requires MASTER CODE. Turn this option off while keeping the support code enabled to restore normal health flags after the player/horse HUD refreshes.",
+      "memory": [
+        {
+          "offset": "754802C",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Dead Eye",
+      "type": "checkbox",
+      "hint": "Keeps the Dead Eye ability from draining. Re-enable after restarting the game.",
+      "description": "Keeps the Dead Eye ability from draining. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "144E285",
+          "on": "909090",
+          "off": "FF5048",
+          "expected": "FF5048",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina - Player and Horse",
+      "type": "checkbox",
+      "hint": "Keeps player and horse stamina from draining. Re-enable after restarting the game.",
+      "description": "Keeps player and horse stamina from draining. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "100FB07",
+          "on": "909090",
+          "off": "FF5048",
+          "expected": "FF5048",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo, No Reload and Clean Weapons",
+      "type": "checkbox",
+      "hint": "Combined original patch for owned weapon ammunition, throwables, arrows, no reload and weapon cleanliness. Equip a weapon with ammunition before enabling.",
+      "description": "Combined original patch for owned weapon ammunition, throwables, arrows, no reload and weapon cleanliness. Equip a weapon with ammunition before enabling.",
+      "memory": [
+        {
+          "offset": "2BBFC03",
+          "on": "9090909090",
+          "off": "E858C50700",
+          "expected": "E858C50700",
+          "absolute": false
+        },
+        {
+          "offset": "C85EFC",
+          "on": "9090909090",
+          "off": "E8AF460000",
+          "expected": "E8AF460000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Stackable Items Do Not Decrease",
+      "type": "checkbox",
+      "hint": "Keeps existing finite stackable items when used; newly collected items can still increase. Currency, unique items with capacity one and unbounded stacks are excluded. Disable for mission hand-ins, selling or transferring items. Requires owned ingredients and unlocked recipes; does not spawn missing items.",
+      "description": "Keeps existing finite stackable items when used; newly collected items can still increase. Currency, unique items with capacity one and unbounded stacks are excluded. Disable for mission hand-ins, selling or transferring items. Requires owned ingredients and unlocked recipes; does not spawn missing items.",
+      "memory": [
+        {
+          "offset": "7548100",
+          "on": "4883F8017E1241817E4CF58C54CE74084D39EF7D034D89EF4D897E184D39EFE9969674F9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "C917B3",
+          "on": "E948698B069090",
+          "off": "4D897E184D39EF",
+          "expected": "4D897E184D39EF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Money to $999,999.99",
+      "type": "checkbox",
+      "hint": "Story mode, active character only. Enable, show the money HUD or open the satchel until the amount changes, then disable before spending, saving, loading or changing game state. Changes the actual cash inventory record and its display cache. While enabled, cash queries repeat the grant. Does not revert the amount when disabled.",
+      "description": "Story mode, active character only. Enable, show the money HUD or open the satchel until the amount changes, then disable before spending, saving, loading or changing game state. Changes the actual cash inventory record and its display cache. While enabled, cash queries repeat the grant. Does not revert the amount when disabled.",
+      "memory": [
+        {
+          "offset": "7548200",
+          "on": "9C5051525641504151415241534C8B0564D664004D85C00F84B600000041F6C0070F85AC0000004181B8881500008370407C0F859B0000004D8B88981500004D85C90F848B00000041F6C1070F85810000004183794001757A450FB759504585DB74704181FB0010000077674D8B51484D85D2745E41F6C207755831F631C9498B04CA4885C0742CA807752881784CF58C54CE751F488B50384885D27416F6C2077511817A088370407C75084885F675224889C6FFC14439D972C44885F6741348C74618FFE0F50549C78090150000FFE0F505415B415A415941585E5A59589D488B0591D56400E93B3EA4FA",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "1F8C120",
+          "on": "E9DBC05B059090",
+          "off": "488B055197C005",
+          "expected": "488B055197C005",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}
