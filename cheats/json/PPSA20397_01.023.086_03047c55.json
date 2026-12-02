@@ -1,0 +1,162 @@
+{
+  "name": "Assassin's Creed Shadows",
+  "id": "PPSA20397",
+  "version": "01.023.086",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Super Stats (A)",
+      "hint": "Super Stats (A)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "00C05752",
+          "on": "41C7442408804FC347909090",
+          "off": "C5FA584008C4C17A11442408"
+        }
+      ]
+    },
+    {
+      "name": "Super Stats (B)",
+      "hint": "Super Stats (B)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "00C067E9",
+          "on": "41C7442408804FC347909090",
+          "off": "C5FA584008C4C17A11442408"
+        }
+      ]
+    },
+    {
+      "name": "Untouchable",
+      "hint": "Untouchable",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "086DCC70",
+          "on": "488B472841544C8B204183BC24B800000001415C75054839C0EB04F6400B80E906C495FA",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "03039092",
+          "on": "E9D93B6A05909090",
+          "off": "488B4728F6400B80"
+        },
+        {
+          "offset": "086DCD70",
+          "on": "488985C0F9FFFF837B0C00750A833B007405E9BB87DCF8E9B187DCF8",
+          "off": "00000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "014A5536",
+          "on": "E9357823079090",
+          "off": "488985C0F9FFFF"
+        }
+      ]
+    },
+    {
+      "name": "1 Hit Kill",
+      "hint": "1 Hit Kill",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "086DCE70",
+          "on": "41817C2470C9073DBF74124183BC24B8000000027507C741204054094BC5FA104120E91ACA95FA",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "030398AC",
+          "on": "E9BF356A05",
+          "off": "C5FA104120"
+        }
+      ]
+    },
+    {
+      "name": "Infi Health",
+      "hint": "Infi Health",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "021BA8B4",
+          "on": "C5FA5F8070010000",
+          "off": "C5FA5D8070010000"
+        }
+      ]
+    },
+    {
+      "name": "Infi Adrenaline",
+      "hint": "Infi Adrenaline",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "0127B4E6",
+          "on": "C5FA104F080F28C19090",
+          "off": "C5FA58470CC5FA104F08"
+        },
+        {
+          "offset": "0127AFFC",
+          "on": "9090909090",
+          "off": "E8AFF1FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infi Consumables (No Decrease)",
+      "hint": "Infi Consumables (No Decrease)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "01AFC166",
+          "on": "31F6",
+          "off": "29F2"
+        }
+      ]
+    },
+    {
+      "name": "Infi Scouting",
+      "hint": "Infi Scouting",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "086DCF70",
+          "on": "408A7741408877404989FFE9DF9539F9",
+          "off": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "01A76558",
+          "on": "E9136AC6069090",
+          "off": "408877404989FF"
+        }
+      ]
+    },
+    {
+      "name": "Infi Air",
+      "hint": "Infi Air",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "06BE57FE",
+          "on": "C5FA5F87AC000000",
+          "off": "C5FA5D87AC000000"
+        }
+      ]
+    },
+    {
+      "name": "Infi Mastery Points",
+      "hint": "Infi Mastery Points",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "02E92E8B",
+          "on": "B9E703000089480831D290",
+          "off": "8B480831D22B48140F42CA"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Yharnam",
+    "ported to 01.023.086"
+  ]
+}

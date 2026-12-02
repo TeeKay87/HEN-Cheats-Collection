@@ -1,0 +1,98 @@
+{
+  "name": "Dragon Quest Builders 2",
+  "id": "CUSA11161",
+  "version": "01.02",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Set Item to 999",
+      "type": "checkbox",
+      "description": "You need to collect at least a second item.",
+      "memory": [
+        {
+          "offset": "DFD180",
+          "on": "6641C7448E02E703E90C4A46FF",
+          "off": "00000000000000000000000000"
+        },
+        {
+          "offset": "261B93",
+          "on": "E9E8B5B90090",
+          "off": "664189448E02"
+        }
+      ]
+    },
+    {
+      "name": "Set Hearts to max",
+      "type": "checkbox",
+      "description": "Max Hearts 99999",
+      "memory": [
+        {
+          "offset": "5BAC6E",
+          "on": "41898744577E00",
+          "off": "41898F44577E00"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Items in consuming/placing/crafting",
+      "type": "checkbox",
+      "description": "2 Items minimum for working needed.",
+      "memory": [
+        {
+          "offset": "11996C",
+          "on": "9090",
+          "off": "FFC8"
+        },
+        {
+          "offset": "262605",
+          "on": "9090",
+          "off": "29D1"
+        },
+        {
+          "offset": "262605",
+          "on": "9090",
+          "off": "29D1"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time",
+      "type": "checkbox",
+      "description": "Time stops (Crops stops growing too)",
+      "memory": [
+        {
+          "offset": "5E849E",
+          "on": "9090909090909090",
+          "off": "C5FA1199C8577E00"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Sprinting",
+      "type": "checkbox",
+      "description": "Sprinting bar does not decrease.",
+      "memory": [
+        {
+          "offset": "2AE23F",
+          "on": "9090909090909090",
+          "off": "C5FA1183D4540900"
+        }
+      ]
+    },
+    {
+      "name": "Never Hungry",
+      "type": "checkbox",
+      "description": "Hunger value does not decrease.",
+      "memory": [
+        {
+          "offset": "117936",
+          "on": "90909090909090",
+          "off": "6689B0CC540900"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}

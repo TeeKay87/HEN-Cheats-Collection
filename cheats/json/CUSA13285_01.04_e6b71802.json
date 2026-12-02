@@ -1,0 +1,52 @@
+{
+  "name": "Hollow Knight",
+  "id": "CUSA13285",
+  "version": "01.04",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Unlimited Geos",
+      "type": "checkbox",
+      "description": "Geos doesn't decreasing on buy.",
+      "memory": [
+        {
+          "offset": "817167E9",
+          "on": "909090",
+          "off": "297064"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8123D1D8",
+          "on": "909090",
+          "off": "4429F0"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Souls",
+      "type": "checkbox",
+      "description": "Souls don't get use by abilities",
+      "memory": [
+        {
+          "offset": "8170D3EC",
+          "on": "909090",
+          "off": "89486C"
+        },
+        {
+          "offset": "8170924C",
+          "on": "9090",
+          "off": "FFC9"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}

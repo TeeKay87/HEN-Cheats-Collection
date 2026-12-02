@@ -118,7 +118,23 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 ## Version History
 
-### November 2026
+### December 2026
+
+| Date | Status | ID | Version | Title |
+|-|-|-|-|-|
+| 2026-12-02 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
+| 2026-12-02 | ADDED | CUSA00069 | 01.01 | [Rayman Legends](https://hencheats.vercel.app/game/CUSA00069/01.01) |
+| 2026-12-02 | ADDED | CUSA11161 | 01.02 | [Dragon Quest Builders 2](https://hencheats.vercel.app/game/CUSA11161/01.02) |
+| 2026-12-02 | ADDED | CUSA13285 | 01.04 | [Hollow Knight](https://hencheats.vercel.app/game/CUSA13285/01.04) |
+| 2026-12-02 | ADDED | PPSA16901 | 01.001.000 | [Tomb Raider I-III Remastered Starring Lara Croft](https://hencheats.vercel.app/game/PPSA16901/01.001.000) |
+| 2026-12-02 | ADDED | PPSA20397 | 01.023.086 | [Assassin's Creed Shadows](https://hencheats.vercel.app/game/PPSA20397/01.023.086) |
+| 2026-12-02 | ADDED | PPSA34501 | 01.008.000 | [Call of Duty: Black Ops](https://hencheats.vercel.app/game/PPSA34501/01.008.000) |
+| 2026-12-02 | UPDATE | CUSA00031 | 01.00 | [Rayman Legends](https://hencheats.vercel.app/game/CUSA00031/01.00) |
+| 2026-12-02 | UPDATE | CUSA57548 | 01.10 | [Call of Duty: Black Ops II](https://hencheats.vercel.app/game/CUSA57548/01.10) |
+| 2026-12-02 | UPDATE | PPSA01390 | 01.000.006 | [Dragon Age: The Veilguard Deluxe Edition](https://hencheats.vercel.app/game/PPSA01390/01.000.006) |
+
+<details>
+<summary><b>November 2026</b></summary>
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
@@ -388,6 +404,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 | 2026-11-01 | ADDED | PPSA03311 | 01.000.000 | [The Binding of Isaac: Repentance](https://hencheats.vercel.app/game/PPSA03311/01.000.000) |
 | 2026-11-01 | ADDED | PPSA02306 | 01.000.000 | [Spirit of the North: Enhanced Edition](https://hencheats.vercel.app/game/PPSA02306/01.000.000) |
 | 2026-11-01 | ADDED | PPSA28617 | 01.000.002 | [Spirit of the North 2](https://hencheats.vercel.app/game/PPSA28617/01.000.002) |
+
+</details>
 
 <details>
 <summary><b>October 2026</b></summary>
