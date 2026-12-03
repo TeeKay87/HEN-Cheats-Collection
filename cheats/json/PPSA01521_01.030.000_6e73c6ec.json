@@ -1,0 +1,87 @@
+{
+  "name": "Horizon Forbidden West",
+  "id": "PPSA01521",
+  "version": "01.030.000",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "Yharnam - PPSA17905 v01.030.000 trainer reference",
+    "RomaniEs - PPSA01521 verification, local-player health selector, return-safe resource patch and module-aware JSON packaging"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Weapon Ammo",
+      "type": "checkbox",
+      "hint": "PS5 PPSA01521 v01.030.000 only. Equip an owned weapon with ammunition before enabling. Keeps loaded and reserve ammunition from decreasing on use. Disable to restore normal consumption; re-enable after restarting the game.",
+      "description": "PS5 PPSA01521 v01.030.000 only. Equip an owned weapon with ammunition before enabling. Keeps loaded and reserve ammunition from decreasing on use. Disable to restore normal consumption; re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "2129A29",
+          "on": "9090",
+          "off": "29C2",
+          "expected": "29C2",
+          "absolute": false
+        },
+        {
+          "offset": "2129B09",
+          "on": "9090909090",
+          "off": "E832FDEBFF",
+          "expected": "E832FDEBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "hint": "PS5 PPSA01521 v01.030.000, CheatRunner 0.18.1 or newer. Load your character, then enable. Keeps Aloy's ordinary health at her current maximum. Disable to restore normal damage. Re-enable after restarting the game.",
+      "description": "PS5 PPSA01521 v01.030.000, CheatRunner 0.18.1 or newer. Load your character, then enable. Keeps Aloy's ordinary health at her current maximum. Disable to restore normal damage. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "2862F00",
+          "on": "41524153833D55151D0600755A833D50151D06017551833D4B151D0602754848833D49151D0600753E49BB0847E308000000004D8B1B4D85DB742C4D8B5B484D85DB74234D8B5B484D85DB741A4D8B9BD00000004D39DD750EC4C17A108584000000C5FA584024415B415AC4C17A114574E9367C62FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "E8ABA6",
+          "on": "E955839D0190",
+          "off": "C4C17A114574",
+          "expected": "C4C17A114574",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Resources / Crafting Materials Do Not Decrease",
+      "type": "checkbox",
+      "module_name": "fullgame.prx",
+      "hint": "PS5 PPSA01521 v01.030.000, CheatRunner 0.18.1 or newer. Owned materials/items do not decrease when consumed by the covered inventory and crafting paths. Requires an unlocked recipe and enough ingredients for the initial requirement check. Does not create missing resources. Disable to restore normal consumption.",
+      "description": "PS5 PPSA01521 v01.030.000, CheatRunner 0.18.1 or newer. Owned materials/items do not decrease when consumed by the covered inventory and crafting paths. Requires an unlocked recipe and enough ingredients for the initial requirement check. Does not create missing resources. Disable to restore normal consumption.",
+      "memory": [
+        {
+          "offset": "23FC37D",
+          "on": "89D8909090",
+          "off": "E8BED4FEFF",
+          "expected": "E8BED4FEFF",
+          "absolute": true
+        },
+        {
+          "offset": "265D00F",
+          "on": "9090909090",
+          "off": "E82CC8D8FF",
+          "expected": "E82CC8D8FF",
+          "absolute": true
+        },
+        {
+          "offset": "23DD390",
+          "on": "909090",
+          "off": "41FF11",
+          "expected": "41FF11",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

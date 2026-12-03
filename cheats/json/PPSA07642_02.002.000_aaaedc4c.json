@@ -1,0 +1,110 @@
+{
+  "name": "The Last of Us: Part I",
+  "id": "PPSA07642",
+  "version": "02.002.000",
+  "process": "eboot.bin",
+  "credits": [
+    "created by RomaniEs",
+    "Yharnam - older PPSA03396 v02.000.000 ammunition trainer reference",
+    "RomaniEs - PPSA07642 v02.002.000 ammunition adaptation, native modifier analysis and JSON packaging"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Ammo / No Reload",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Equip a loaded firearm, then enable. Prevents loaded ammunition from decreasing when firing, so reloading is not needed. Does not create a missing weapon. Disable to restore normal ammunition consumption. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Equip a loaded firearm, then enable. Prevents loaded ammunition from decreasing when firing, so reloading is not needed. Does not create a missing weapon. Disable to restore normal ammunition consumption. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "23A2C0D",
+          "on": "9090",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        },
+        {
+          "offset": "239F31E",
+          "on": "90909090909090",
+          "off": "66FF88F00B0000",
+          "expected": "66FF88F00B0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Melee Weapon Durability",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Prevents melee-weapon durability loss. Equip an existing, usable melee weapon. Does not add or repair a weapon that is already broken. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Prevents melee-weapon durability loss. Equip an existing, usable melee weapon. Does not add or repair a weapon that is already broken. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4C6B9C1",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Crafting",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Enables the native infinite-crafting modifier. Use an unlocked recipe in the crafting menu. Native gameplay-modifier changes or loading may reset this option; re-enable it if CheatRunner shows OFF. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Enables the native infinite-crafting modifier. Use an unlocked recipe in the crafting menu. Native gameplay-modifier changes or loading may reset this option; re-enable it if CheatRunner shows OFF. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06F67",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Crafted Item Usage",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Keeps owned crafted consumables available when used, such as a Molotov or health kit. Requires an existing item; does not add missing items. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Keeps owned crafted consumables available when used, such as a Molotov or health kit. Requires an existing item; does not add missing items. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06F68",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Sprint",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Maintains sprint energy while running. Sprint where the game allows normal movement; story sequences can still restrict sprinting. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Maintains sprint energy while running. Sprint where the game allows normal movement; story sequences can still restrict sprinting. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D0616D",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill (Firearms)",
+      "type": "checkbox",
+      "hint": "PS5 PPSA07642 v02.002.000 only. Uses the native one-shot damage modifier for player-fired shots. Test a regular hostile enemy with one body shot. Melee attacks and scripted encounters are outside the verified scope. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "description": "PS5 PPSA07642 v02.002.000 only. Uses the native one-shot damage modifier for player-fired shots. Test a regular hostile enemy with one body shot. Melee attacks and scripted encounters are outside the verified scope. Disable to restore the normal setting. Re-enable after restarting the game.",
+      "memory": [
+        {
+          "offset": "4D06388",
+          "on": "01",
+          "off": "00",
+          "expected": "00",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

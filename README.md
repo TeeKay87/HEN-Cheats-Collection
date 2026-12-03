@@ -122,6 +122,12 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-04 | ADDED | PPSA01521 | 01.030.000 | [Horizon Forbidden West](https://hencheats.vercel.app/game/PPSA01521/01.030.000) |
+| 2026-12-04 | ADDED | PPSA07412 | 01.590.000 | [Resident Evil 4](https://hencheats.vercel.app/game/PPSA07412/01.590.000) |
+| 2026-12-04 | ADDED | PPSA07642 | 02.002.000 | [The Last of Us: Part I](https://hencheats.vercel.app/game/PPSA07642/02.002.000) |
+| 2026-12-04 | UPDATE | CUSA08519 | 01.32 | [Red Dead Redemption II](https://hencheats.vercel.app/game/CUSA08519/01.32) |
+| 2026-12-04 | UPDATE | PPSA04609 | 01.018.001 | [Elden Ring](https://hencheats.vercel.app/game/PPSA04609/01.018.001) |
+| 2026-12-04 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
 | 2026-12-02 | UPDATE | PPSA38500 | 01.002.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.002.001) |
 | 2026-12-02 | ADDED | CUSA00069 | 01.01 | [Rayman Legends](https://hencheats.vercel.app/game/CUSA00069/01.01) |
 | 2026-12-02 | ADDED | CUSA11161 | 01.02 | [Dragon Quest Builders 2](https://hencheats.vercel.app/game/CUSA11161/01.02) |
