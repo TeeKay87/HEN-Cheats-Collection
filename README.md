@@ -122,6 +122,10 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-05 | ADDED | CUSA00243 | 01.47 | [Diablo III: Reaper of Souls: Ultimate Evil Edition](https://hencheats.vercel.app/game/CUSA00243/01.47) |
+| 2026-12-05 | ADDED | CUSA54308 | 01.07 | [Marvel Cosmic Invasion](https://hencheats.vercel.app/game/CUSA54308/01.07) |
+| 2026-12-05 | UPDATE | PPSA02433 | 01.000.002 | [Crash Bandicoot 4: It's About Time Digital Purchase Pack](https://hencheats.vercel.app/game/PPSA02433/01.000.002) |
+| 2026-12-05 | UPDATE | PPSA28183 | 01.006.038 | [Assassin's Creed Black Flag Resynced](https://hencheats.vercel.app/game/PPSA28183/01.006.038) |
 | 2026-12-04 | ADDED | PPSA01521 | 01.030.000 | [Horizon Forbidden West](https://hencheats.vercel.app/game/PPSA01521/01.030.000) |
 | 2026-12-04 | ADDED | PPSA07412 | 01.590.000 | [Resident Evil 4](https://hencheats.vercel.app/game/PPSA07412/01.590.000) |
 | 2026-12-04 | ADDED | PPSA07642 | 02.002.000 | [The Last of Us: Part I](https://hencheats.vercel.app/game/PPSA07642/02.002.000) |

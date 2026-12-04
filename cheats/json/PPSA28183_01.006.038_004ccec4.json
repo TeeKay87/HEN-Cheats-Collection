@@ -1,0 +1,70 @@
+{
+  "name": "Assassin's Creed Black Flag Resynced",
+  "id": "PPSA28183",
+  "version": "01.006.038",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Resources Never Decrease - by GenLee937 (spend spot found via zer0day)",
+      "type": "checkbox",
+      "hint": "PS5 PPSA28183 v01.006.038 only. Money and items do not go down when spent or used; gains still add. Do not use together with another Reales/items cheat. Back up your save.",
+      "memory": [
+        {
+          "offset": "0224D5E3",
+          "on": "9090909090",
+          "off": "4189541E10",
+          "expected": "4189541E10",
+          "absolute": false
+        },
+        {
+          "offset": "01966809",
+          "on": "7E",
+          "off": "74",
+          "expected": "74",
+          "absolute": false
+        }
+      ],
+      "description": "PS5 PPSA28183 v01.006.038 only. Money and items do not go down when spent or used; gains still add. Do not use together with another Reales/items cheat. Back up your save."
+    },
+    {
+      "name": "Shop Buys Without Materials or Design Plans - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA28183 v01.006.038 only. Every shop cost line counts as owned (999999), design plans included, so you can buy without them. Turn it off when you are done shopping. Purchases are saved in your game. Back up your save.",
+      "memory": [
+        {
+          "offset": "0325188E",
+          "on": "B001",
+          "off": "89D8",
+          "expected": "89D8",
+          "absolute": false
+        },
+        {
+          "offset": "016253CB",
+          "on": "B83F420F0090",
+          "off": "FF9088000000",
+          "expected": "FF9088000000",
+          "absolute": false
+        }
+      ],
+      "description": "PS5 PPSA28183 v01.006.038 only. Every shop cost line counts as owned (999999), design plans included, so you can buy without them. Turn it off when you are done shopping. Purchases are saved in your game. Back up your save."
+    },
+    {
+      "name": "Fleet Ships 99999 HP (untested) - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA28183 v01.006.038 only. UNTESTED. Meant to load every Kenway's Fleet ship with 99999 HP. Turn it on, then load your save. Saving while it is on keeps the HP in that save. Back up your save first.",
+      "memory": [
+        {
+          "offset": "08AD1188",
+          "on": "B8804FC3474189464041894644418946480F1F8400000000000F1F840000000000",
+          "off": "C5FA104338C4C17A114640C5FA10433CC4C17A114644C5FA104340C4C17A114648",
+          "expected": "C5FA104338C4C17A114640C5FA10433CC4C17A114644C5FA104340C4C17A114648",
+          "absolute": false
+        }
+      ],
+      "description": "PS5 PPSA28183 v01.006.038 only. UNTESTED. Meant to load every Kenway's Fleet ship with 99999 HP. Turn it on, then load your save. Saving while it is on keeps the HP in that save. Back up your save first."
+    }
+  ],
+  "credits": [
+    "GenLee937"
+  ]
+}

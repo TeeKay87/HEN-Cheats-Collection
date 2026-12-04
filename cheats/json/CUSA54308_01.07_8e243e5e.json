@@ -1,0 +1,47 @@
+{
+  "name": "Marvel Cosmic Invasion",
+  "id": "CUSA54308",
+  "version": "01.07",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Unlimited Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "D66A82",
+          "on": "41895610",
+          "off": "41894610"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Focus",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "BCE197",
+          "on": "895318",
+          "off": "894318"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Ammo",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "D279EC",
+          "on": "90909090",
+          "off": "4189461C"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
