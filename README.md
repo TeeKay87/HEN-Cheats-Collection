@@ -122,6 +122,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-06 | UPDATE | CUSA07202 | 02.20 | [Ace Combat 7: Skies Unknown](https://hencheats.vercel.app/game/CUSA07202/02.20) |
+| 2026-12-06 | UPDATE | PPSA15656 | 01.000.000 | [Disney Epic Mickey: Rebrushed](https://hencheats.vercel.app/game/PPSA15656/01.000.000) |
 | 2026-12-05 | ADDED | CUSA00243 | 01.47 | [Diablo III: Reaper of Souls: Ultimate Evil Edition](https://hencheats.vercel.app/game/CUSA00243/01.47) |
 | 2026-12-05 | ADDED | CUSA54308 | 01.07 | [Marvel Cosmic Invasion](https://hencheats.vercel.app/game/CUSA54308/01.07) |
 | 2026-12-05 | UPDATE | PPSA02433 | 01.000.002 | [Crash Bandicoot 4: It's About Time Digital Purchase Pack](https://hencheats.vercel.app/game/PPSA02433/01.000.002) |

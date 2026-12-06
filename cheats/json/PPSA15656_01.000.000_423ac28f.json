@@ -1,0 +1,35 @@
+{
+  "name": "Disney Epic Mickey: Rebrushed",
+  "id": "PPSA15656",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Extra Air Jumps / Повторные прыжки в воздухе",
+      "type": "checkbox",
+      "hint": "Release and press X again in the air. / Отпусти и снова нажми X в воздухе.",
+      "memory": [
+        {
+          "offset": "0x14396B7",
+          "on": "B8FF0000000F1F00",
+          "off": "410FB68585040000"
+        },
+        {
+          "offset": "0x156F9D8",
+          "off": "8B8BA4030000",
+          "on": "B9FF00000090"
+        },
+        {
+          "offset": "0x156FA2F",
+          "off": "3B8BA4030000",
+          "on": "81F9FF000000"
+        },
+        {
+          "offset": "0x1439490",
+          "off": "554889E553",
+          "on": "E9ABFFFFFF"
+        }
+      ]
+    }
+  ]
+}
