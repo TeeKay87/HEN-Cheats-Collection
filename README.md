@@ -122,6 +122,10 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-08 | ADDED | CUSA06210 | 01.05 | [Naruto Shippuden: Ultimate Ninja Storm 4: Road to Boruto](https://hencheats.vercel.app/game/CUSA06210/01.05) |
+| 2026-12-08 | ADDED | CUSA13793 | 01.10 | [LEGO Star Wars: The Skywalker Saga](https://hencheats.vercel.app/game/CUSA13793/01.10) |
+| 2026-12-08 | ADDED | CUSA19351 | 01.09 | [Sonic Colors: Ultimate](https://hencheats.vercel.app/game/CUSA19351/01.09) |
+| 2026-12-08 | ADDED | PPSA18216 | 01.301.000 | [Metal Gear Solid: Peace Walker - Master Collection Version](https://hencheats.vercel.app/game/PPSA18216/01.301.000) |
 | 2026-12-06 | UPDATE | CUSA07202 | 02.20 | [Ace Combat 7: Skies Unknown](https://hencheats.vercel.app/game/CUSA07202/02.20) |
 | 2026-12-06 | UPDATE | PPSA15656 | 01.000.000 | [Disney Epic Mickey: Rebrushed](https://hencheats.vercel.app/game/PPSA15656/01.000.000) |
 | 2026-12-05 | ADDED | CUSA00243 | 01.47 | [Diablo III: Reaper of Souls: Ultimate Evil Edition](https://hencheats.vercel.app/game/CUSA00243/01.47) |
