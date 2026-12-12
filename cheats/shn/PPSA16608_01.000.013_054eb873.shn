@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Trainer Game="Frostpunk 2" Moder="doom1942" Cusa="PPSA16608" Version="01.000.013" Process="eboot.bin">
+  <Items />
+  <Cheat Text="No Cost Building">
+    <Cheatline>
+      <Offset>45D32F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-35</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Construction">
+    <Cheatline>
+      <Offset>45D3272</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-34</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant District Expansion">
+    <Cheatline>
+      <Offset>45D3172</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-32</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Auto District Expansion">
+    <Cheatline>
+      <Offset>45D31F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-33</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Enhancement">
+    <Cheatline>
+      <Offset>45D30F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-30</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Upgrade">
+    <Cheatline>
+      <Offset>45D3372</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-36</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Skip Deposit Check">
+    <Cheatline>
+      <Offset>45D33F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-37</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="No Cost Area Expander">
+    <Cheatline>
+      <Offset>45D3472</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-38</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Area Expansion">
+    <Cheatline>
+      <Offset>45D34F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-39</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="No Cost Generator Mode Change">
+    <Cheatline>
+      <Offset>45D3572</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-3A</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Trail">
+    <Cheatline>
+      <Offset>45D35F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-3C</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Instant Outpost Upgrade">
+    <Cheatline>
+      <Offset>45D3672</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-3E</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="No Cost Outpost Upgrade">
+    <Cheatline>
+      <Offset>45D36F2</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-3F</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="Skip Game Over">
+    <Cheatline>
+      <Offset>45D4C02</Offset>
+      <Section>0</Section>
+      <ValueOn>31-C0-FF-C0</ValueOn>
+      <ValueOff>0F-B6-40-41</ValueOff>
+    </Cheatline>
+  </Cheat>
+  <Cheat Text="No Cost Colony Creation"><Cheatline><Offset>45CF3D8</Offset><Section>0</Section><ValueOn>38-C0-90-90</ValueOn><ValueOff>80-78-3B-01</ValueOff></Cheatline><Cheatline><Offset>45ED962</Offset><Section>0</Section><ValueOn>38-C0-90-90</ValueOn><ValueOff>80-78-3B-01</ValueOff></Cheatline><Cheatline><Offset>45E14D3</Offset><Section>0</Section><ValueOn>38-C0-90-90</ValueOn><ValueOff>80-78-3B-01</ValueOff></Cheatline></Cheat><Cheat Text="No Building Wear"><Cheatline><Offset>4A47810</Offset><Section>0</Section><ValueOn>C3</ValueOn><ValueOff>55</ValueOff></Cheatline></Cheat><Cheat Text="Research Speed Multiplier (100x)"><Cheatline><Offset>49139E0</Offset><Section>0</Section><ValueOn>B8-00-00-C8-42-66-0F-6E-C0-C3</ValueOn><ValueOff>55-48-89-E5-41-57-41-56-41-54</ValueOff></Cheatline></Cheat></Trainer>

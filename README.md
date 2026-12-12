@@ -122,6 +122,9 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-12 | ADDED | PPSA16608 | 01.000.013 | [Frostpunk 2](https://hencheats.vercel.app/game/PPSA16608/01.000.013) |
+| 2026-12-12 | ADDED | PPSA32904 | 01.007.000 | [Madden NFL 27](https://hencheats.vercel.app/game/PPSA32904/01.007.000) |
+| 2026-12-12 | UPDATE | PPSA13579 | 01.007.000 | [Blasphemous 2](https://hencheats.vercel.app/game/PPSA13579/01.007.000) |
 | 2026-12-08 | ADDED | CUSA06210 | 01.05 | [Naruto Shippuden: Ultimate Ninja Storm 4: Road to Boruto](https://hencheats.vercel.app/game/CUSA06210/01.05) |
 | 2026-12-08 | ADDED | CUSA13793 | 01.10 | [LEGO Star Wars: The Skywalker Saga](https://hencheats.vercel.app/game/CUSA13793/01.10) |
 | 2026-12-08 | ADDED | CUSA19351 | 01.09 | [Sonic Colors: Ultimate](https://hencheats.vercel.app/game/CUSA19351/01.09) |

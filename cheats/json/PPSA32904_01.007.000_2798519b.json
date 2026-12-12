@@ -1,0 +1,244 @@
+{
+  "name": "Madden NFL 27",
+  "id": "PPSA32904",
+  "version": "01.007.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Fidelity 60 FPS - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Fidelity mode runs at 60 fps instead of 30 in plays and replays.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Fidelity mode runs at 60 fps instead of 30 in plays and replays.",
+      "memory": [
+        {
+          "offset": "9D55406",
+          "on": "488BBB600B0000440FB6B8090100000FB6F231D290488B07FF5018",
+          "off": "488BBB600B0000440FB6B8090100000FB6F20FB6D1488B07FF5018",
+          "expected": "488BBB600B0000440FB6B8090100000FB6F20FB6D1488B07FF5018",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Perfect Kicks - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Classic kick meter: aim is always straight; a pressed power meter gives full power. Not pressing for power still kicks weak.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Classic kick meter: aim is always straight; a pressed power meter gives full power. Not pressing for power still kicks weak.",
+      "memory": [
+        {
+          "offset": "4CC85D1",
+          "on": "C5FA10839C000000E9F9540000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "4CCD3E8",
+          "on": "C5FA10053414530A",
+          "off": "C5FA108580F8FFFF",
+          "expected": "C5FA108580F8FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "4CCDAD2",
+          "on": "E9FAAAFFFF",
+          "off": "C5FA104364",
+          "expected": "C5FA104364",
+          "absolute": false
+        },
+        {
+          "offset": "4CCE555",
+          "on": "C5FA10839C000000",
+          "off": "C5FA108560F8FFFF",
+          "expected": "C5FA108560F8FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "4CCE59B",
+          "on": "C783C4000000B81E853E",
+          "off": "C783C4000000000080BF",
+          "expected": "C783C4000000000080BF",
+          "absolute": false
+        },
+        {
+          "offset": "4CCCE4C",
+          "on": "C5FA1005D019530A",
+          "off": "C5FA108050010000",
+          "expected": "C5FA108050010000",
+          "absolute": false
+        },
+        {
+          "offset": "4CCE5BA",
+          "on": "C5FA10056202530A",
+          "off": "C5FA108050010000",
+          "expected": "C5FA108050010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Perfect Catch Timing - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Any catch button press is graded Perfect.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Any catch button press is graded Perfect.",
+      "memory": [
+        {
+          "offset": "B2BD9D5",
+          "on": "B8010000009090909090",
+          "off": "B8020000000FB6C929C8",
+          "expected": "B8020000000FB6C929C8",
+          "absolute": false
+        },
+        {
+          "offset": "B2BD9E8",
+          "on": "B801000000",
+          "off": "B804000000",
+          "expected": "B804000000",
+          "absolute": false
+        },
+        {
+          "offset": "B2BDA3D",
+          "on": "B801000000",
+          "off": "B803000000",
+          "expected": "B803000000",
+          "absolute": false
+        },
+        {
+          "offset": "B2BDA4C",
+          "on": "B801000000",
+          "off": "B802000000",
+          "expected": "B802000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Controlled Player Stamina - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. The player you control keeps full stamina and follows you when you switch.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. The player you control keeps full stamina and follows you when you switch.",
+      "memory": [
+        {
+          "offset": "DB27800",
+          "on": "554889E5415783BE60140000FF7415C747280000803FC7472C0000803FC747300000803FE99D33B9FD",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "B6BABC0",
+          "on": "E93BCC460290",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Second Gear on L3 (15 seconds) - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Second Gear burst on L3 for the ball carrier you control, in offline modes.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Second Gear burst on L3 for the ball carrier you control, in offline modes.",
+      "memory": [
+        {
+          "offset": "DB27B00",
+          "on": "4183BD60140000FF0F95C089C14889D8E9F63FBBFD",
+          "off": "000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "B6DBB06",
+          "on": "E9F5BF4402",
+          "off": "89C14889D8",
+          "expected": "89C14889D8",
+          "absolute": false
+        },
+        {
+          "offset": "B6DBC00",
+          "on": "909090909090",
+          "off": "0F8242010000",
+          "expected": "0F8242010000",
+          "absolute": false
+        },
+        {
+          "offset": "B39DEC1",
+          "on": "C5FA100D3B06E603",
+          "off": "C5FA108918020000",
+          "expected": "C5FA108918020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Perfect Jump Snap - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Your jump-the-snap is graded Perfect.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Your jump-the-snap is graded Perfect.",
+      "memory": [
+        {
+          "offset": "B39BF27",
+          "on": "0F84F0010000",
+          "off": "0F8488010000",
+          "expected": "0F8488010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "CPU Accepts Trades - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. Franchise: the CPU accepts your trade even when the value is lopsided. May also affect CPU-made trades. Back up your save.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. Franchise: the CPU accepts your trade even when the value is lopsided. May also affect CPU-made trades. Back up your save.",
+      "memory": [
+        {
+          "offset": "6ECEA63",
+          "on": "EB27",
+          "off": "7E27",
+          "expected": "7E27",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Training Camp Auto Gold - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. The drill score jumps to gold whenever you score points.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. The drill score jumps to gold whenever you score points.",
+      "memory": [
+        {
+          "offset": "4F22937",
+          "on": "48897DA04189D6B84054890089471C8945AC4C8B2E",
+          "off": "8B471C48897DA04189D601D089471C8945AC4C8B2E",
+          "expected": "8B471C48897DA04189D601D089471C8945AC4C8B2E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Pass Rush Super Wins - created by GenLee937",
+      "type": "checkbox",
+      "hint": "PS5 PPSA32904 v01.007.000 only. Offline only. The defender you control gets a super win against blockers.",
+      "description": "PS5 PPSA32904 v01.007.000 only. Offline only. The defender you control gets a super win against blockers.",
+      "memory": [
+        {
+          "offset": "DB27900",
+          "on": "4183BF60140000FF7407B904000000B00141898C249C000000E9877178FD",
+          "off": "000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "B2AEA9D",
+          "on": "E95E8E8702909090",
+          "off": "41898C249C000000",
+          "expected": "41898C249C000000",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "GenLee937"
+  ]
+}
