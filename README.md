@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-12 | ADDED | PPSA28336 | 01.022.000 | [S.T.A.L.K.E.R. 2: Heart of Chornobyl](https://hencheats.vercel.app/game/PPSA28336/01.022.000) |
 | 2026-12-12 | ADDED | PPSA16608 | 01.000.013 | [Frostpunk 2](https://hencheats.vercel.app/game/PPSA16608/01.000.013) |
 | 2026-12-12 | ADDED | PPSA32904 | 01.007.000 | [Madden NFL 27](https://hencheats.vercel.app/game/PPSA32904/01.007.000) |
 | 2026-12-12 | UPDATE | PPSA13579 | 01.007.000 | [Blasphemous 2](https://hencheats.vercel.app/game/PPSA13579/01.007.000) |
