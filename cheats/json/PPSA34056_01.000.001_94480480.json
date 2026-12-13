@@ -1,0 +1,179 @@
+{
+  "name": "Rayman Legends Retold",
+  "id": "PPSA34056",
+  "version": "01.000.001",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "description": "Prevents damage through the player_nodamage code path. Hit reactions remain.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4183E70",
+          "absolute": false,
+          "on": "9090",
+          "off": "741E",
+          "expected": "741E"
+        }
+      ]
+    },
+    {
+      "name": "Max Lums On Pickup",
+      "description": "Sets the Lums wallet to 999999999 when Lums are gained and the current level Lum score to 9999 on positive pickups. Allows wallet Lums to be spent normally.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2E34D80",
+          "absolute": false,
+          "on": "31D285C90F48CA39F10F4DCE85DB0F4FCE9090",
+          "off": "89CAC1FA1FC4E268F2C981F9FFC99A3B0F4DCE",
+          "expected": "89CAC1FA1FC4E268F2C981F9FFC99A3B0F4DCE"
+        },
+        {
+          "offset": "2E04159",
+          "absolute": false,
+          "on": "4501FD4585F6750B4585FF7E0641BD0F27000031C9505E",
+          "off": "4501FD31C94889C66666666666662E0F1F840000000000",
+          "expected": "4501FD31C94889C66666666666662E0F1F840000000000"
+        }
+      ]
+    },
+    {
+      "name": "Own All Costumes",
+      "description": "Sets every costume status to Owned (1) when costume information is retrieved, without spending Lums. Disable after use, then equip a costume again. Disabling restores code, not costume ownership.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "20F5D83",
+          "absolute": false,
+          "on": "498B81480300004885C07421413BB154030000771889F185C9741248C1E1054883E920C74408100100000075F231C9E9E59ED400",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "2E3FC95",
+          "absolute": false,
+          "on": "E9E9602BFF9090",
+          "off": "498B8148030000",
+          "expected": "498B8148030000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Timer (Invaded)",
+      "description": "Freezes the Invasion level timer.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "421E650",
+          "absolute": false,
+          "on": "C5F210C1",
+          "off": "C5F258C0",
+          "expected": "C5F258C0"
+        }
+      ]
+    },
+    {
+      "name": "Free Camera",
+      "description": "Enables the built-in free camera and switches input to camera controls. Disable to restore normal gameplay.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2E26C66",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F94C0",
+          "expected": "0F94C0"
+        },
+        {
+          "offset": "4628A30",
+          "absolute": false,
+          "on": "BA0100000090",
+          "off": "8B9130010000",
+          "expected": "8B9130010000"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "description": "Doubles the normal simulation time step. Enable only one Game Speed modifier at a time.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "44EC1A4",
+          "absolute": false,
+          "on": "C5F258C190",
+          "off": "C5F2594014",
+          "expected": "C5F2594014"
+        },
+        {
+          "offset": "44EC242",
+          "absolute": false,
+          "on": "C5F258C190",
+          "off": "C5F2594014",
+          "expected": "C5F2594014"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x0.5",
+      "description": "Halves the normal simulation time step. Enable only one Game Speed modifier at a time.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "44EC1A4",
+          "absolute": false,
+          "on": "E999000000",
+          "off": "C5F2594014",
+          "expected": "C5F2594014"
+        },
+        {
+          "offset": "44EC242",
+          "absolute": false,
+          "on": "C5F25905C6A08301E95AFFFFFF90909090",
+          "off": "C5F259401483BB8C00000000C5FA1145C4",
+          "expected": "C5F259401483BB8C00000000C5FA1145C4"
+        }
+      ]
+    },
+    {
+      "name": "Switch Perspective (Orthographic)",
+      "description": "Switches the camera to orthographic projection with corrected 16:9 proportions. Disable to restore the normal perspective.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "454BD09",
+          "absolute": false,
+          "on": "66C745CA0042C645CC01",
+          "off": "4C89FF31F6E86D45FEFB",
+          "expected": "4C89FF31F6E86D45FEFB"
+        },
+        {
+          "offset": "454BCD5",
+          "absolute": false,
+          "on": "C745C40000103F90",
+          "off": "4C89FFE87345FEFB",
+          "expected": "4C89FFE87345FEFB"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Character",
+      "description": "Forces the zero-time-step path when frame advance is inactive.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "44EC238",
+          "absolute": false,
+          "on": "909090909090",
+          "off": "0F8466FFFFFF",
+          "expected": "0F8466FFFFFF"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
