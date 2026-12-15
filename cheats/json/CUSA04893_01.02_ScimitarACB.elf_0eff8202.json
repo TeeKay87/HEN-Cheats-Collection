@@ -1,0 +1,98 @@
+{
+  "name": "Assassin's Creed: The Ezio Collection",
+  "id": "CUSA04893",
+  "version": "01.02",
+  "process": "ScimitarACB.elf",
+  "mods": [
+    {
+      "name": "Unlimited Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "18AF47F",
+          "on": "909090",
+          "off": "0F4FC6"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Money/Items",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "1BD2EA2",
+          "on": "909090",
+          "off": "4429F0"
+        }
+      ]
+    },
+    {
+      "name": "No Notoriety",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "1C2BE96",
+          "on": "C5F857C0",
+          "off": "C5E25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Consumables",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2EEB800",
+          "on": "41890741C7070A00000031C0E977789CFE",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "18B3083",
+          "on": "E978876301",
+          "off": "41890731C0"
+        }
+      ]
+    },
+    {
+      "name": "Freeze SSI Alert & Detection",
+      "type": "checkbox",
+      "description": "In any case, do not touch enemies",
+      "memory": [
+        {
+          "offset": "252B18E",
+          "on": "9090909090909090",
+          "off": "C5FA118398010000"
+        },
+        {
+          "offset": "252BD36",
+          "on": "9090909090909090",
+          "off": "C5FA11839C010000"
+        }
+      ]
+    },
+    {
+      "name": "Easy Kill",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2EEB813",
+          "on": "8138E01748037529817B1204400000752083BBA4000000017E17C783A400000001000000EB0B8B8BA8000000E98A0390FE8B8BA4000000E97F0390FE",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "17EBBC8",
+          "on": "E946FC6F0190",
+          "off": "8B8BA4000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf, TLH, Saso_9.00"
+  ]
+}

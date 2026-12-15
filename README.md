@@ -122,6 +122,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-15 | ADDED | PPSA08586 | 01.006.000 | [Dragon Ball: Xenoverse 2](https://hencheats.vercel.app/game/PPSA08586/01.006.000) |
+| 2026-12-15 | UPDATE | CUSA04893 | 01.02 | [Assassin's Creed: The Ezio Collection](https://hencheats.vercel.app/game/CUSA04893/01.02) |
 | 2026-12-13 | ADDED | PPSA34056 | 01.000.001 | [Rayman Legends Retold](https://hencheats.vercel.app/game/PPSA34056/01.000.001) |
 | 2026-12-13 | ADDED | PPSA34056 | 01.000.000 | [Rayman Legends Retold](https://hencheats.vercel.app/game/PPSA34056/01.000.000) |
 | 2026-12-12 | ADDED | PPSA28336 | 01.022.000 | [S.T.A.L.K.E.R. 2: Heart of Chornobyl](https://hencheats.vercel.app/game/PPSA28336/01.022.000) |

@@ -1,0 +1,123 @@
+{
+  "name": "Assassin's Creed: The Ezio Collection",
+  "id": "CUSA04893",
+  "version": "01.02",
+  "process": "ScimitarACR.elf",
+  "mods": [
+    {
+      "name": "Unlimited Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2FF7800",
+          "on": "52418B9424A400000039D07D0289D05A41898424A4000000E9B1498FFE",
+          "off": "0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "18EC1C6",
+          "on": "E935B67001909090",
+          "off": "41898424A4000000"
+        },
+        {
+          "offset": "2FF781D",
+          "on": "52418B9424A400000039D07D0289D05A41898424A4000000E99F498FFE",
+          "off": "0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "18EC1D1",
+          "on": "E947B67001909090",
+          "off": "41898424A4000000"
+        },
+        {
+          "offset": "18EA8E3",
+          "on": "909090",
+          "off": "895810"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Money/Items",
+      "type": "checkbox",
+      "description": "DEACTIVATE THIS while dismantling/crafting/buying bombs AND Piri-Reis missions!!",
+      "memory": [
+        {
+          "offset": "2FF783A",
+          "on": "528B531039D07D0289D05A894310450FB6C4E9AC01CBFE",
+          "off": "0000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1CA79F6",
+          "on": "E93FFE34019090",
+          "off": "894310450FB6C4"
+        },
+        {
+          "offset": "1306375",
+          "on": "909090",
+          "off": "FF4B34"
+        }
+      ]
+    },
+    {
+      "name": "Bomb crafting mats freezing",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "22FC2EA",
+          "on": "909090",
+          "off": "894710"
+        }
+      ]
+    },
+    {
+      "name": "No Notoriety",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2FF7880",
+          "on": "C7431800000000E979C9CFFE",
+          "off": "000000000000000000000000"
+        },
+        {
+          "offset": "1CF4200",
+          "on": "E97B363001",
+          "off": "C5FA114B18"
+        }
+      ]
+    },
+    {
+      "name": "Freeze SSI Alert & Detection",
+      "type": "checkbox",
+      "description": "In any case, do not touch enemies",
+      "memory": [
+        {
+          "offset": "25575EE",
+          "on": "9090909090909090",
+          "off": "C5FA1183D0010000"
+        },
+        {
+          "offset": "2556716",
+          "on": "9090909090909090",
+          "off": "C5FA1183D4010000"
+        }
+      ]
+    },
+    {
+      "name": "+200 Morale",
+      "type": "checkbox",
+      "description": "+200 morale instead of +2 per interval",
+      "memory": [
+        {
+          "offset": "25D8679",
+          "on": "BEC80000009090",
+          "off": "418BB694000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf & TLH"
+  ]
+}
