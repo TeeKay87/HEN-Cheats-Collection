@@ -1,0 +1,28 @@
+{
+  "name": "Legacy of Kain: Defiance Remastered",
+  "id": "PPSA31878",
+  "version": "01.007.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Unlock Extras (Cheat Menu)",
+      "description": "Unlocks the built-in Cheats Menu under Options > Game Options > Cheats Menu",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "0x7A58EC",
+          "on": "01000000",
+          "off": "00000080"
+        },
+        {
+          "offset": "0x7A58E8",
+          "on": "01000000",
+          "off": "00000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
