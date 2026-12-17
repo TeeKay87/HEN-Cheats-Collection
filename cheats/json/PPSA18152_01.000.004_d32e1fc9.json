@@ -1,0 +1,263 @@
+{
+  "name": "Legacy of Kain Soul Reaver 1 & 2 Remastered",
+  "id": "PPSA18152",
+  "version": "01.000.004",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Debug Menu SR1 & SR2",
+      "description": "Enable it in gameplay. Open/close the developer debug menu with Circle + Square. Also enables the original fly/no-clip debug combos.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "204F5C",
+          "absolute": false,
+          "on": "01000000",
+          "off": "00000000",
+          "expected": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - Infinite Health",
+      "description": "Soul Reaver 1: health is refilled to max every frame and Raziel takes no damage. Turn on after the opening in the Underworld.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FEC2C00",
+          "absolute": false,
+          "on": "48897DF8E817BEF8FF8905C147C501833DC247C50100E9F86EF8FF",
+          "off": "000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE49B08",
+          "absolute": false,
+          "on": "E9F3900700909090909090",
+          "off": "48897DF8833DC5D8CC0100",
+          "expected": "48897DF8833DC5D8CC0100"
+        },
+        {
+          "offset": "7FE40C82",
+          "absolute": false,
+          "on": "90E9CB000000",
+          "off": "0F8ECB000000",
+          "expected": "0F8ECB000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - Infinite Glyph Energy",
+      "description": "Soul Reaver 1: glyph energy is set to max every time it is used or picked up.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FE47508",
+          "absolute": false,
+          "on": "B8FFFF000090909090",
+          "off": "0FB705D9FECC0129C8",
+          "expected": "0FB705D9FECC0129C8"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - One Hit Kill",
+      "description": "Soul Reaver 1: any hit takes an enemy's health to 0. Some enemies still need a special kill (impale, sunlight, water, fire).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FDDAFC4",
+          "absolute": false,
+          "on": "31C990909090909090",
+          "off": "0FBF885802000029D1",
+          "expected": "0FBF885802000029D1"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - All Abilities",
+      "description": "Soul Reaver 1: pass through barriers, wall climbing, force projectile, Soul Reaver, swimming and constrict. Abilities you have when you save stay in the save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FEC2C40",
+          "absolute": false,
+          "on": "488D05F5B909008B0083C85FE9438CF8FF",
+          "off": "0000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE4B88B",
+          "absolute": false,
+          "on": "E9B073070090909090",
+          "off": "488D05AA2D11008B00",
+          "expected": "488D05AA2D11008B00"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - All Glyphs",
+      "description": "Soul Reaver 1: all six glyphs (Force, Stone, Sound, Water, Fire, Sunlight) are available in the glyph menu. Not saved; turn off to go back to normal.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FF5E66C",
+          "absolute": false,
+          "on": "0000FC00",
+          "off": "00000000",
+          "expected": "00000000"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - Max Health Level",
+      "description": "Soul Reaver 1: health level set to max (4 upgrades, 500,000 health in the material realm). Stays in your save if you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FEC2C80",
+          "absolute": false,
+          "on": "66C7054347C5010400B820A10700C3",
+          "off": "000000000000000000000000000000",
+          "expected": "000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE4EA3A",
+          "absolute": false,
+          "on": "E9414207009090909090",
+          "off": "0FBF058B89CC0183C001",
+          "expected": "0FBF058B89CC0183C001"
+        }
+      ]
+    },
+    {
+      "name": "SR1 - Max Glyph Energy Capacity",
+      "description": "Soul Reaver 1: glyph energy capacity set to max (52). Stays in your save if you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7FEC2CC0",
+          "absolute": false,
+          "on": "66C7052147C50134008B057D49C501E94B6EF8FF",
+          "off": "0000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FE49B19",
+          "absolute": false,
+          "on": "E9A291070090",
+          "off": "8B052DDBCC01",
+          "expected": "8B052DDBCC01"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - Infinite Health",
+      "description": "Soul Reaver 2: health is refilled to max every frame and Raziel takes no damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "860EB000",
+          "absolute": false,
+          "on": "48897DE8E8E7E3F7FF8905E9D71A03488D05AA8F1A00E956AAF6FF",
+          "off": "000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86055A66",
+          "absolute": false,
+          "on": "E995550900909090909090",
+          "off": "48897DE8488D054FE52300",
+          "expected": "48897DE8488D054FE52300"
+        },
+        {
+          "offset": "8604DB41",
+          "absolute": false,
+          "on": "90E993010000",
+          "off": "0F8E93010000",
+          "expected": "0F8E93010000"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - One Hit Kill",
+      "description": "Soul Reaver 2: any hit takes an enemy's health to 0.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "85FF7595",
+          "absolute": false,
+          "on": "31C9909090909090",
+          "off": "8B888C02000029D1",
+          "expected": "8B888C02000029D1"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - All Abilities",
+      "description": "Soul Reaver 2: all special abilities (pass through barriers, wall climbing, force, Soul Reaver, swim, constrict). Abilities you have when you save stay in the save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "860EB040",
+          "absolute": false,
+          "on": "488D05ED8C11008B000DBF000000E9A6CBF6FF",
+          "off": "00000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86057BF0",
+          "absolute": false,
+          "on": "E94B34090090909090",
+          "off": "488D053DC11A008B00",
+          "expected": "488D053DC11A008B00"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - All Forged Reavers",
+      "description": "Soul Reaver 2: gives all Reaver forgings (Spectral, Material, Dark, Light, Air, Fire, Water, Earth, Spirit). This is permanent once enabled until you reload a save from before.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "860EB080",
+          "absolute": false,
+          "on": "0B0881C900FC0700488D05A58C1100E984CBF6FF",
+          "off": "0000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "86057C0F",
+          "absolute": false,
+          "on": "E96C34090090909090",
+          "off": "0B08488D051CC11A00",
+          "expected": "0B08488D051CC11A00"
+        }
+      ]
+    },
+    {
+      "name": "SR2 - Max Health Level",
+      "description": "Soul Reaver 2: health level set to max (4 upgrades, 500,000 health in the material realm). Stays in your save if you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "860EB0C0",
+          "absolute": false,
+          "on": "66C7052BD71A030400B820A10700C3",
+          "off": "000000000000000000000000000000",
+          "expected": "000000000000000000000000000000"
+        },
+        {
+          "offset": "8606940A",
+          "absolute": false,
+          "on": "E9B11C08009090909090",
+          "off": "0FBF05E3F3220383C001",
+          "expected": "0FBF05E3F3220383C001"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

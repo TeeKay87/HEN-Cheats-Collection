@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-18 | ADDED | PPSA18152 | 01.000.004 | [Legacy of Kain Soul Reaver 1 & 2 Remastered](https://hencheats.vercel.app/game/PPSA18152/01.000.004) |
 | 2026-12-17 | ADDED | CUSA03662 | 01.01 | [Attack on Titan: Wings of Freedom](https://hencheats.vercel.app/game/CUSA03662/01.01) |
 | 2026-12-17 | ADDED | PPSA34579 | 01.304.642 | [Phantom Blade Zero](https://hencheats.vercel.app/game/PPSA34579/01.304.642) |
 | 2026-12-17 | UPDATE | PPSA03393 | 01.040.000 | [Aliens: Fireteam Elite](https://hencheats.vercel.app/game/PPSA03393/01.040.000) |
