@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-17 | ADDED | PPSA07817 | 01.000.002 | [Shadow Warrior 3: Definitive Edition](https://hencheats.vercel.app/game/PPSA07817/01.000.002) |
 | 2026-12-16 | ADDED | PPSA31878 | 01.007.000 | [Legacy of Kain: Defiance Remastered](https://hencheats.vercel.app/game/PPSA31878/01.007.000) |
 | 2026-12-15 | ADDED | PPSA08586 | 01.006.000 | [Dragon Ball: Xenoverse 2](https://hencheats.vercel.app/game/PPSA08586/01.006.000) |
 | 2026-12-15 | UPDATE | CUSA04893 | 01.02 | [Assassin's Creed: The Ezio Collection](https://hencheats.vercel.app/game/CUSA04893/01.02) |

@@ -1,0 +1,396 @@
+{
+  "name": "Shadow Warrior 3: Definitive Edition",
+  "id": "PPSA07817",
+  "version": "01.000.002",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "description": "Your health never goes down. Enemies are not affected.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB500",
+          "absolute": false,
+          "on": "488B47204885C0743A488D0D28CAEF01483908752E837E08077528488B064885C0742048B94800650061006C0048390875118178087400680075088B473C8902894748C3",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "14D90F0",
+          "absolute": false,
+          "on": "E90B244D0490",
+          "off": "554889E55DC3",
+          "expected": "554889E55DC3"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Armor",
+      "description": "Your armor always stays full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB600",
+          "absolute": false,
+          "on": "488B064885C0741A837E0806751449BA410072006D006F004C391075058B475C8902554889E541574156E9A910B3FB",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "14DC6D0",
+          "absolute": false,
+          "on": "E92BEF4C04909090",
+          "off": "554889E541574156",
+          "expected": "554889E541574156"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Lives (Hero Mode)",
+      "description": "You never lose lives in Hero Mode.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "14DC51C",
+          "absolute": false,
+          "on": "C5EA5FC0",
+          "off": "C5EA5DC0",
+          "expected": "C5EA5DC0"
+        },
+        {
+          "offset": "14DC7EC",
+          "absolute": false,
+          "on": "C5EA5FC0",
+          "off": "C5EA5DC0",
+          "expected": "C5EA5DC0"
+        }
+      ]
+    },
+    {
+      "name": "Fast Health Regen",
+      "description": "Health regeneration refills your health instantly.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1464801",
+          "absolute": false,
+          "on": "C5F828C1",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Double Jump",
+      "description": "Jump as many times as you want in the air.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3AE92A7",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F9CC0",
+          "expected": "0F9CC0"
+        }
+      ]
+    },
+    {
+      "name": "Super Jump",
+      "description": "Jump three times higher.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB880",
+          "absolute": false,
+          "on": "C5FA108B58010000B800004040C5F96ED0C5F259CAC5FA1083CC000000C5FA5FC1E9406319FE",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3B41BD6",
+          "absolute": false,
+          "on": "E9A59CE6019090909090909090909090",
+          "off": "C5FA1083CC000000C5FA5F8358010000",
+          "expected": "C5FA1083CC000000C5FA5F8358010000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Finisher",
+      "description": "Your finisher meter always stays full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "14DC496",
+          "absolute": false,
+          "on": "C5EA5FC0",
+          "off": "C5EA5DC0",
+          "expected": "C5EA5DC0"
+        },
+        {
+          "offset": "14DC766",
+          "absolute": false,
+          "on": "C5EA5FC0",
+          "off": "C5EA5DC0",
+          "expected": "C5EA5DC0"
+        }
+      ]
+    },
+    {
+      "name": "No Push Cooldown",
+      "description": "Use Push again without waiting.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB680",
+          "absolute": false,
+          "on": "C787A800000000000000C787AC00000000000000554889E541574156E9670DB3FB",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "14DC400",
+          "absolute": false,
+          "on": "E97BF24C04909090",
+          "off": "554889E541574156",
+          "expected": "554889E541574156"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Magazine and reserve ammo always stay full for every weapon.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "14DBC9A",
+          "absolute": false,
+          "on": "C5F25FC0",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0"
+        },
+        {
+          "offset": "14DBDBA",
+          "absolute": false,
+          "on": "C5F25FC0",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0"
+        },
+        {
+          "offset": "14DBD12",
+          "absolute": false,
+          "on": "C5F25FC0",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0"
+        },
+        {
+          "offset": "14DBE32",
+          "absolute": false,
+          "on": "C5F25FC0",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Max Warrior Points (On Change)",
+      "description": "Warrior Points are set to 999999 whenever you gain points.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB8C0",
+          "absolute": false,
+          "on": "C747703F420F004889DFE98115C6FB",
+          "off": "000000000000000000000000000000",
+          "expected": "000000000000000000000000000000"
+        },
+        {
+          "offset": "160CE4A",
+          "absolute": false,
+          "on": "E971EA390490",
+          "off": "0177704889DF",
+          "expected": "0177704889DF"
+        }
+      ]
+    },
+    {
+      "name": "Max Weapon Upgrade Resources (On Change)",
+      "description": "Weapon upgrade resources are set to 9999 whenever they change.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB900",
+          "absolute": false,
+          "on": "488B064885C07422837E0817751C49BA57006500610070004C3910750DB8003C1C46890289473889473C5DC3",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "A791B",
+          "absolute": false,
+          "on": "E9E03F9005",
+          "off": "CCCCCCCCCC",
+          "expected": "CCCCCCCCCC"
+        },
+        {
+          "offset": "A7914",
+          "absolute": false,
+          "on": "EB05",
+          "off": "5DC3",
+          "expected": "5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Character Upgrade Resources (On Change)",
+      "description": "Character upgrade resources are set to 9999 whenever they change.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB960",
+          "absolute": false,
+          "on": "488B064885C07422837E081A751C49BA43006800610072004C3910750DB8003C1C46890289474889474C55E984BF6FFA",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "A7916",
+          "absolute": false,
+          "on": "E945409005",
+          "off": "CCCCCCCCCC",
+          "expected": "CCCCCCCCCC"
+        },
+        {
+          "offset": "A7910",
+          "absolute": false,
+          "on": "EB04",
+          "off": "5548",
+          "expected": "5548"
+        }
+      ]
+    },
+    {
+      "name": "Extended Grappling Range",
+      "description": "Grappling hook (Pull, Swing and Combat Pull) reaches three times farther.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59AB9C0",
+          "absolute": false,
+          "on": "488B11488B1848895424F8C5FA104C24FCC74424F000004040C5F2594C24F0C5FA114C24FC488B5424F8E9F43CBCFB",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "59ABA00",
+          "absolute": false,
+          "on": "488B17488B0048895424F8C5FA104C24FCC74424F000004040C5F2594C24F0C5FA114C24FC488B5424F85DC3",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "59ABA40",
+          "absolute": false,
+          "on": "498B16488B0048895424F8C5FA104C24FCC74424F000004040C5F2594C24F0C5FA114C24FC488B5424F8E9DD54BCFB",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "59ABA80",
+          "absolute": false,
+          "on": "C74424FC00004040C4C17A10963C020000C5EA595424FCC4E27918D2E95940BCFB",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "156F6DD",
+          "absolute": false,
+          "on": "E9DEC2430490",
+          "off": "488B11488B18",
+          "expected": "488B11488B18"
+        },
+        {
+          "offset": "156FA31",
+          "absolute": false,
+          "on": "E9CABF4304909090",
+          "off": "488B17488B005DC3",
+          "expected": "488B17488B005DC3"
+        },
+        {
+          "offset": "156FA47",
+          "absolute": false,
+          "on": "E9B4BF4304909090",
+          "off": "488B17488B005DC3",
+          "expected": "488B17488B005DC3"
+        },
+        {
+          "offset": "156FA5D",
+          "absolute": false,
+          "on": "E99EBF4304909090",
+          "off": "488B17488B005DC3",
+          "expected": "488B17488B005DC3"
+        },
+        {
+          "offset": "1570F46",
+          "absolute": false,
+          "on": "E9F5AA430490",
+          "off": "498B16488B00",
+          "expected": "498B16488B00"
+        },
+        {
+          "offset": "156FAF1",
+          "absolute": false,
+          "on": "E98ABF430490909090",
+          "off": "C4C27918963C020000",
+          "expected": "C4C27918963C020000"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Skins",
+      "description": "All skins are available.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "160BE10",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Lore",
+      "description": "All lore entries are unlocked.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "14F1CE0",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Upgrades",
+      "description": "Every upgrade can be bought, no requirements. Use with the Upgrade Resources cheats to buy everything.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1477D00",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
