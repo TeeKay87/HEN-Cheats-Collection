@@ -122,6 +122,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-21 | ADDED | CUSA05725 | 04.06 | [The Witcher 3: Wild Hunt: Complete Edition](https://hencheats.vercel.app/game/CUSA05725/04.06) |
+| 2026-12-21 | UPDATE | PPSA01649 | 01.113.000 | [Call of Duty: Modern Warfare 4](https://hencheats.vercel.app/game/PPSA01649/01.113.000) |
 | 2026-12-21 | ADDED | PPSA01649 | 01.113.000 | [Call of Duty: Modern Warfare 4](https://hencheats.vercel.app/game/PPSA01649/01.113.000) |
 | 2026-12-21 | ADDED | PPSA01411 | 01.015.001 | [Marvel's Spider-Man: Miles Morales](https://hencheats.vercel.app/game/PPSA01411/01.015.001) |
 | 2026-12-21 | ADDED | PPSA01547 | 01.003.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA01547/01.003.001) |

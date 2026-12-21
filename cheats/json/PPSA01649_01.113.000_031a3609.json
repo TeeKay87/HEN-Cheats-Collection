@@ -376,6 +376,20 @@
       ]
     },
     {
+      "name": "Full Auto",
+      "description": "Semi-auto weapons fire automatically while the trigger is held.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6E4A37",
+          "absolute": false,
+          "on": "41C60600",
+          "off": "410F9506",
+          "expected": "410F9506"
+        }
+      ]
+    },
+    {
       "name": "Instant ADS",
       "description": "Aim down sights instantly.",
       "type": "checkbox",
