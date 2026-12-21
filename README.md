@@ -122,6 +122,9 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-21 | ADDED | PPSA01411 | 01.015.001 | [Marvel's Spider-Man: Miles Morales](https://hencheats.vercel.app/game/PPSA01411/01.015.001) |
+| 2026-12-21 | ADDED | PPSA01547 | 01.003.001 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA01547/01.003.001) |
+| 2026-12-21 | UPDATE | CUSA11560 | 01.03 | [Assassin's Creed III Remastered](https://hencheats.vercel.app/game/CUSA11560/01.03) |
 | 2026-12-20 | UPDATE | PPSA05424 | 01.037.000 | [World War Z: Aftermath](https://hencheats.vercel.app/game/PPSA05424/01.037.000) |
 | 2026-12-19 | ADDED | PPSA05424 | 01.037.000 | [World War Z: Aftermath](https://hencheats.vercel.app/game/PPSA05424/01.037.000) |
 | 2026-12-18 | ADDED | PPSA18152 | 01.000.004 | [Legacy of Kain Soul Reaver 1 & 2 Remastered](https://hencheats.vercel.app/game/PPSA18152/01.000.004) |

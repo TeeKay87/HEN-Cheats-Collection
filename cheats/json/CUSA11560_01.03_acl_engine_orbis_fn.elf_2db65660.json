@@ -1,0 +1,79 @@
+{
+  "name": "Assassin's Creed III Remastered",
+  "id": "CUSA11560",
+  "version": "01.03",
+  "process": "acl_engine_orbis_fn.elf",
+  "mods": [
+    {
+      "name": "Freeze Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "223EB48",
+          "on": "90909090",
+          "off": "660F4FD6"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Money/Items/Resources",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "23365BE",
+          "on": "909090",
+          "off": "4429E0"
+        }
+      ]
+    },
+    {
+      "name": "No Notoriety",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2893627",
+          "on": "41894C2404",
+          "off": "4189742404"
+        },
+        {
+          "offset": "2894350",
+          "on": "C7400800000000",
+          "off": "C7400801000000"
+        },
+        {
+          "offset": "289452B",
+          "on": "C6401000",
+          "off": "C6401001"
+        }
+      ]
+    },
+    {
+      "name": "Freeze SSI Alert and Detection",
+      "type": "checkbox",
+      "description": "Bugs in some main missions.",
+      "memory": [
+        {
+          "offset": "1FDEBB0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "1FDFF20",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "272CAD0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}

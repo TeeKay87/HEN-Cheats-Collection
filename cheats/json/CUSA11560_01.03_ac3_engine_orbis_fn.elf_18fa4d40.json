@@ -1,0 +1,57 @@
+{
+  "name": "Assassin's Creed III Remastered",
+  "id": "CUSA11560",
+  "version": "01.03",
+  "process": "ac3_engine_orbis_fn.elf",
+  "mods": [
+    {
+      "name": "Freeze Health",
+      "type": "checkbox",
+      "description": "Ship Health included",
+      "memory": [
+        {
+          "offset": "1B737A8",
+          "on": "90909090",
+          "off": "660F4FCA"
+        },
+        {
+          "offset": "1EA9807",
+          "on": "498B8424400B0000418A8C24450A000084C9741BC4C17A11A424C40200004885C0740C",
+          "off": "498B8424400B00004885C07422C5F857C0C5F82EE07618418A8C24450A000084C9740C"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Money/Items/Resources",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "100D726",
+          "on": "39F1",
+          "off": "29F1"
+        }
+      ]
+    },
+    {
+      "name": "Freeze SSI Alert and Detection",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "19CF6A0",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "19D58F0",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
