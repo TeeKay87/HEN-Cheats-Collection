@@ -222,6 +222,41 @@
       ]
     },
     {
+      "name": "Stand Your Ground",
+      "description": "Hits and explosions do not push you around.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "164323E",
+          "absolute": false,
+          "on": "660F1F440000",
+          "off": "0F85B3140000",
+          "expected": "0F85B3140000"
+        }
+      ]
+    },
+    {
+      "name": "Own Blast Protection",
+      "description": "Your own explosives and fire cannot hurt you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9A00",
+          "absolute": false,
+          "on": "488B00488945D04C39EF75194883BF7801000000740FC78540FBFFFF00000000E9419197FDE96F8F97FD",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1642992",
+          "absolute": false,
+          "on": "E9697068029090",
+          "off": "488B00488945D0",
+          "expected": "488B00488945D0"
+        }
+      ]
+    },
+    {
       "name": "Infinite Ammo",
       "description": "Magazine never empties, reloads are free.",
       "type": "checkbox",
@@ -264,6 +299,20 @@
       ]
     },
     {
+      "name": "Endless Grenade Cook",
+      "description": "Cooked grenades never explode in your hand.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B08A95",
+          "absolute": false,
+          "on": "90E9AC82FFFF",
+          "off": "0F8CAC82FFFF",
+          "expected": "0F8CAC82FFFF"
+        }
+      ]
+    },
+    {
       "name": "One Hit Kill",
       "description": "Enemies die from one hit.",
       "type": "checkbox",
@@ -302,6 +351,27 @@
           "on": "E9BB5F68029090",
           "off": "418986E0010000",
           "expected": "418986E0010000"
+        }
+      ]
+    },
+    {
+      "name": "Squad Firepower x10",
+      "description": "AI squadmates deal 10x damage to enemies.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9B00",
+          "absolute": false,
+          "on": "4885D2747B4883BA780100000075714883BF780100000075675051488B82800100004885C07457488B0D7A527D074885C9744B488B89800100004885C9743F8B49243B48247537488B87800100004885C0742B3B48247426456BC90A9090909090909090909090909090909090909090909090909090909090909090909059584989D54589CFE9048E97FD",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1642989",
+          "absolute": false,
+          "on": "E97271680290",
+          "off": "4989D54589CF",
+          "expected": "4989D54589CF"
         }
       ]
     },
@@ -390,6 +460,20 @@
       ]
     },
     {
+      "name": "Quick Charge Weapons",
+      "description": "Spin-up and charge weapons are instantly ready.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B0C856",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "0F4CC1",
+          "expected": "0F4CC1"
+        }
+      ]
+    },
+    {
       "name": "Instant ADS",
       "description": "Aim down sights instantly.",
       "type": "checkbox",
@@ -400,6 +484,27 @@
           "on": "E9900800000F1F00",
           "off": "C5F8289540FBFFFF",
           "expected": "C5F8289540FBFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Slide & Dive Shooting",
+      "description": "Fire your weapon while sliding or diving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B19700",
+          "absolute": false,
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5"
+        },
+        {
+          "offset": "5CD0DC",
+          "absolute": false,
+          "on": "31C00F1F440000",
+          "off": "418A821F1F0000",
+          "expected": "418A821F1F0000"
         }
       ]
     },

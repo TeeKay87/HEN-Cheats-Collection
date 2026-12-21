@@ -1,0 +1,62 @@
+{
+  "name": "The Legend of Zelda: Ocarina of Time",
+  "id": "PPSA93339",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Inf Heart",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19B6C1F0",
+          "on": "41837C1460FF751041817C1470000080BF7505B950000000F0410FB10C14E964B503FA",
+          "off": "41837C1460FF751041817C1470000080BF7505B950000000F0410FB10C14E964B503FA"
+        },
+        {
+          "offset": "13BA7771",
+          "on": "E97A4AFC0590",
+          "off": "F0410FB10C14"
+        }
+      ]
+    },
+    {
+      "name": "Inf Magic",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19B6C220",
+          "on": "41817C06404933FA3A750641B8F00000004589440644E9050166F1",
+          "off": "41817C06404933FA3A750641B8F00000004589440644E9050166F1"
+        },
+        {
+          "offset": "B1CC33B",
+          "on": "E9E0FE990E",
+          "off": "4589440644"
+        }
+      ]
+    },
+    {
+      "name": "Items/Ruby 999",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19B6C240",
+          "on": "B9E703000041894C041CE9794E17EB",
+          "off": "B9E703000041894C041CE9794E17EB"
+        },
+        {
+          "offset": "4CE10C3",
+          "on": "E978B1E814",
+          "off": "41894C041C"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Az91"
+  ]
+}
