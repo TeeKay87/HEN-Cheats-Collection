@@ -1,0 +1,522 @@
+{
+  "name": "Call of Duty: Modern Warfare 4",
+  "id": "PPSA01649",
+  "version": "01.113.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "You take no damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC8A00",
+          "absolute": false,
+          "on": "0F8560A197FD4983BE78010000000F8552A197FDE9DAA697FD",
+          "off": "00000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC8B00",
+          "absolute": false,
+          "on": "0F8560A097FD4983BE78010000000F8552A097FDE940A797FD",
+          "off": "00000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC8C00",
+          "absolute": false,
+          "on": "0F85126FF6FE4983BD78010000000F85046FF6FEE96E73F6FE",
+          "off": "00000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "16430ED",
+          "absolute": false,
+          "on": "E90E59680290",
+          "off": "0F8573FAFFFF",
+          "expected": "0F8573FAFFFF"
+        },
+        {
+          "offset": "1643253",
+          "absolute": false,
+          "on": "E9A858680290",
+          "off": "0F850DF9FFFF",
+          "expected": "0F850DF9FFFF"
+        },
+        {
+          "offset": "2C2FF81",
+          "absolute": false,
+          "on": "E97A8C090190",
+          "off": "0F8591FBFFFF",
+          "expected": "0F8591FBFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Demigod",
+      "description": "You take damage, but health never drops below 1.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9000",
+          "absolute": false,
+          "on": "0F85C2B797FD4983BE78010000000F85B4B797FDE91CA597FD",
+          "off": "00000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "164352F",
+          "absolute": false,
+          "on": "E9CC5A680290",
+          "off": "0F8593120000",
+          "expected": "0F8593120000"
+        }
+      ]
+    },
+    {
+      "name": "Damage Reduction 50%",
+      "description": "You take half damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9700",
+          "absolute": false,
+          "on": "4983BE780100000074074183C20141D1EA4585D20F844C9497FDE9019E97FD",
+          "off": "00000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1643517",
+          "absolute": false,
+          "on": "E9E461680290909090",
+          "off": "4585D20F8446F6FFFF",
+          "expected": "4585D20F8446F6FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Teammate God Mode",
+      "description": "AI squadmates take no damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9600",
+          "absolute": false,
+          "on": "4983BE78010000007576498B86800100004885C0746A488B0D8B577D074885C9745E4883B978010000007454488B89800100004885C974488B49243B48247540E9219597FD909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909041F686C801000002E99B9E97FD",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1643520",
+          "absolute": false,
+          "on": "E9DB606802909090",
+          "off": "41F686C801000002",
+          "expected": "41F686C801000002"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Armor Plates",
+      "description": "Inserting a plate does not use it up.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC8E00",
+          "absolute": false,
+          "on": "48B9DF3E4D139DF5C71749394D087506493B45007C0449894500498B0424E9D92C93FC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "5FBAF4",
+          "absolute": false,
+          "on": "E907D36C03909090",
+          "off": "49894500498B0424",
+          "expected": "49894500498B0424"
+        }
+      ]
+    },
+    {
+      "name": "No Fall Damage",
+      "description": "Falling never hurts you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BCA2D0",
+          "absolute": false,
+          "on": "90E98CF5FFFF",
+          "off": "0F858CF5FFFF",
+          "expected": "0F858CF5FFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Flash/Stun",
+      "description": "Flashbangs and stuns have no effect on you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "9A3611",
+          "absolute": false,
+          "on": "B801000000",
+          "off": "B83F420F00",
+          "expected": "B83F420F00"
+        },
+        {
+          "offset": "9A3623",
+          "absolute": false,
+          "on": "0F1F4000",
+          "off": "410F4CC0",
+          "expected": "410F4CC0"
+        }
+      ]
+    },
+    {
+      "name": "Notarget",
+      "description": "Enemies ignore you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9100",
+          "absolute": false,
+          "on": "F686C8010000040F85077595FC4883BE78010000000F85F97495FCE9D67595FC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC9200",
+          "absolute": false,
+          "on": "F680C8010000040F85389095FC4883B878010000000F852A9095FCE9AC8F95FC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC9300",
+          "absolute": false,
+          "on": "F683C8010000040F85688FE0FE4883BB78010000000F855A8FE0FEE9488FE0FE",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "6206E9",
+          "absolute": false,
+          "on": "E9128A6A039090909090909090",
+          "off": "F686C8010000040F851EFFFFFF",
+          "expected": "F686C8010000040F851EFFFFFF"
+        },
+        {
+          "offset": "6221C3",
+          "absolute": false,
+          "on": "E938706A0390909090",
+          "off": "F680C8010000047579",
+          "expected": "F680C8010000047579"
+        },
+        {
+          "offset": "2AD225F",
+          "absolute": false,
+          "on": "E99C701F0190909090",
+          "off": "F683C801000004750D",
+          "expected": "F683C801000004750D"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Magazine never empties, reloads are free.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "13FA3D0",
+          "absolute": false,
+          "on": "90E9EC010000",
+          "off": "0F85EC010000",
+          "expected": "0F85EC010000"
+        },
+        {
+          "offset": "11E1D11",
+          "absolute": false,
+          "on": "90E981000000",
+          "off": "0F8581000000",
+          "expected": "0F8581000000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Grenades / Equipment",
+      "description": "Lethals and tacticals are never used up.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11E105A",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E841932100",
+          "expected": "E841932100"
+        },
+        {
+          "offset": "B0DA62",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E839C98E00",
+          "expected": "E839C98E00"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Enemies die from one hit.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC8F00",
+          "absolute": false,
+          "on": "4983BB780100000074124983BE780100000075084539EA7D034589EA4489E84429D0E919A697FD",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "164353A",
+          "absolute": false,
+          "on": "E9C159680290",
+          "off": "4489E84429D0",
+          "expected": "4489E84429D0"
+        }
+      ]
+    },
+    {
+      "name": "Damage Multiplier x5",
+      "description": "Your attacks do 5x damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9500",
+          "absolute": false,
+          "on": "4983BB780100000074134983BE78010000007509416BC205F7D84401E8418986E0010000E91EA097FD",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1643540",
+          "absolute": false,
+          "on": "E9BB5F68029090",
+          "off": "418986E0010000",
+          "expected": "418986E0010000"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire",
+      "description": "Weapons fire about 4x faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC8D00",
+          "absolute": false,
+          "on": "488B45284885C0740EC138028338007F06C70001000000488B05324EC500E9E7B08FFC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "5C3E03",
+          "absolute": false,
+          "on": "E9F84E70039090",
+          "off": "488B05469D3504",
+          "expected": "488B05469D3504"
+        }
+      ]
+    },
+    {
+      "name": "No Recoil",
+      "description": "Removes weapon recoil.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1400C2D",
+          "absolute": false,
+          "on": "C5F057C9C5FA1108C5FA114804C5F857C0",
+          "off": "C5FA1100C5F25905D357E702C5FA114804",
+          "expected": "C5FA1100C5F25905D357E702C5FA114804"
+        },
+        {
+          "offset": "1400DE9",
+          "absolute": false,
+          "on": "C5F057C9C4C1F9D60C24909090",
+          "off": "C4C17A110424C4C17A114C2404",
+          "expected": "C4C17A110424C4C17A114C2404"
+        }
+      ]
+    },
+    {
+      "name": "No Spread",
+      "description": "Bullets hit exactly at the crosshair, also from the hip.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94F5A1",
+          "absolute": false,
+          "on": "E9650200009090",
+          "off": "803DF8306C0700",
+          "expected": "803DF8306C0700"
+        }
+      ]
+    },
+    {
+      "name": "No Overheat",
+      "description": "Weapons never overheat.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "9571C0",
+          "absolute": false,
+          "on": "0F1F840000000000",
+          "off": "C5FA588524FEFFFF",
+          "expected": "C5FA588524FEFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Instant ADS",
+      "description": "Aim down sights instantly.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6DC55B",
+          "absolute": false,
+          "on": "E9900800000F1F00",
+          "off": "C5F8289540FBFFFF",
+          "expected": "C5F8289540FBFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Hold Breath",
+      "description": "Hold your breath while aiming forever.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B07B90",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "4401E8",
+          "expected": "4401E8"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Sprint & Stamina",
+      "description": "Sprint and tactical sprint never run out.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "E29B63",
+          "absolute": false,
+          "on": "89F090",
+          "off": "0F4CC6",
+          "expected": "0F4CC6"
+        }
+      ]
+    },
+    {
+      "name": "Super Jump",
+      "description": "Jump about 4x higher.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9400",
+          "absolute": false,
+          "on": "C5FA58C04584E40F8499CFBAFDE98DCABAFD",
+          "off": "000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1875E96",
+          "absolute": false,
+          "on": "E96535450290909090",
+          "off": "4584E40F8407050000",
+          "expected": "4584E40F8407050000"
+        }
+      ]
+    },
+    {
+      "name": "Low Gravity",
+      "description": "Half gravity: fall slower, jump higher.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3CC9800",
+          "absolute": false,
+          "on": "0FB78F54020000D1E9F7D9E95F9217FD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC9840",
+          "absolute": false,
+          "on": "0FB78754020000D1E8F7D8E9DD4A39FD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC9880",
+          "absolute": false,
+          "on": "0FB78354020000D1E8F7D8E9C5E939FD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC98C0",
+          "absolute": false,
+          "on": "0FB78054020000D1E8F7D8E932FF39FD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "3CC9900",
+          "absolute": false,
+          "on": "0FB78054020000D1E8F7D8E91F103AFD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "E42A66",
+          "absolute": false,
+          "on": "E9956DE80290909090",
+          "off": "0FB78F54020000F7D9",
+          "expected": "0FB78F54020000F7D9"
+        },
+        {
+          "offset": "105E324",
+          "absolute": false,
+          "on": "E917B5C60290909090",
+          "off": "0FB78754020000F7D8",
+          "expected": "0FB78754020000F7D8"
+        },
+        {
+          "offset": "106824C",
+          "absolute": false,
+          "on": "E92F16C60290909090",
+          "off": "0FB78354020000F7D8",
+          "expected": "0FB78354020000F7D8"
+        },
+        {
+          "offset": "10697F9",
+          "absolute": false,
+          "on": "E9C200C60290909090",
+          "off": "0FB78054020000F7D8",
+          "expected": "0FB78054020000F7D8"
+        },
+        {
+          "offset": "106A926",
+          "absolute": false,
+          "on": "E9D5EFC50290909090",
+          "off": "0FB78054020000F7D8",
+          "expected": "0FB78054020000F7D8"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
