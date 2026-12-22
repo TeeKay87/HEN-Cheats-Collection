@@ -1,0 +1,333 @@
+{
+  "name": "SpongeBob SquarePants: Titans of the Tide",
+  "id": "PPSA26893",
+  "version": "01.400.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Blocks most damage. Falls and scripted deaths can still kill you.",
+      "memory": [
+        {
+          "offset": "0x4509C00",
+          "on": "488B7B10488B35556BBA05488B07FF900808000084C00F8547000000488B3BE8BC0838FE8B4808488B38488B058F1DB90541B7014885C0740B85C97E07F248AF410F95C79090",
+          "off": "488B3BE8D80838FE488B0DB11DB90541B60141B7014885C9742C486350084885D27423488B00488D14D5F8FFFFFF31F648390C30410F95C7740C488D7E084839F24889FE75EA"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Bubble Ammo",
+      "type": "checkbox",
+      "description": "Throw bubbles without using ammo. You need at least one bubble.",
+      "memory": [
+        {
+          "offset": "0x4C4A0CB",
+          "on": "9090909090",
+          "off": "E8B0198EFF"
+        }
+      ]
+    },
+    {
+      "name": "Full Reefblower Ammo",
+      "type": "checkbox",
+      "description": "Keeps the Reefblower full. Turn off to empty the tank.",
+      "memory": [
+        {
+          "offset": "0x4CCEE64",
+          "on": "90909090",
+          "off": "C5F25DC0"
+        },
+        {
+          "offset": "0x4CCF101",
+          "on": "90909090",
+          "off": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Glide Time",
+      "type": "checkbox",
+      "description": "Glide without running out of time.",
+      "memory": [
+        {
+          "offset": "0x4CA36B4",
+          "on": "90909090",
+          "off": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Glide With Low Energy",
+      "type": "checkbox",
+      "description": "Start gliding even when energy is low.",
+      "memory": [
+        {
+          "offset": "0x4CA04E4",
+          "on": "909090909090",
+          "off": "0F87C7000000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "Press Jump again in midair to keep jumping.",
+      "memory": [
+        {
+          "offset": "0x4D5333E",
+          "on": "B00190",
+          "off": "0F9EC0"
+        },
+        {
+          "offset": "0x4D534C0",
+          "on": "9090",
+          "off": "7D07"
+        },
+        {
+          "offset": "0x4D5351D",
+          "on": "B00190",
+          "off": "0F9CC0"
+        }
+      ]
+    },
+    {
+      "name": "High Jump",
+      "type": "checkbox",
+      "description": "Jump higher than usual.",
+      "memory": [
+        {
+          "offset": "0x4D61503",
+          "on": "C5FA1015E5A81303",
+          "off": "C5FA1093B0010000"
+        },
+        {
+          "offset": "0x4D615A3",
+          "on": "C5FA100545A81303",
+          "off": "C5FA1083B0010000"
+        },
+        {
+          "offset": "0x4D6137D",
+          "on": "C5FA100D6BAA1303",
+          "off": "C5FA1088B0010000"
+        },
+        {
+          "offset": "0x4D61816",
+          "on": "C5FA100DD2A51303",
+          "off": "C5FA108EB0010000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Walking",
+      "type": "checkbox",
+      "description": "Walk faster, even on slippery surfaces.",
+      "memory": [
+        {
+          "offset": "0x4D5CE6B",
+          "on": "C5FA10057DEF1303",
+          "off": "4889DFE82D0802FE"
+        },
+        {
+          "offset": "0x4D5CEFE",
+          "on": "C5FA1005EAEE13039090",
+          "off": "E89D0702FEC5FA5945EC"
+        }
+      ]
+    },
+    {
+      "name": "Low Gravity",
+      "type": "checkbox",
+      "description": "Reduces gravity for characters, including NPCs.",
+      "memory": [
+        {
+          "offset": "0x2D7D68E",
+          "on": "C5FA5905DED41105",
+          "off": "C5FA5983A8010000"
+        }
+      ]
+    },
+    {
+      "name": "Currency Rewards x100",
+      "type": "checkbox",
+      "description": "Earn 100 times the usual currency.",
+      "memory": [
+        {
+          "offset": "0x4F1078F",
+          "on": "486BD3646A025990",
+          "off": "4889DAB902000000"
+        }
+      ]
+    },
+    {
+      "name": "No Currency Spent",
+      "type": "checkbox",
+      "description": "Keep your currency when buying items. You may still need enough to pay.",
+      "memory": [
+        {
+          "offset": "0x4F107F1",
+          "on": "31DB90",
+          "off": "4889F3"
+        }
+      ]
+    },
+    {
+      "name": "Health Shards x2",
+      "type": "checkbox",
+      "description": "Get two health shards instead of one per purchase.",
+      "memory": [
+        {
+          "offset": "0x4E92B1C",
+          "on": "BA02000000",
+          "off": "BA01000000"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - Freeze Timer",
+      "type": "checkbox",
+      "description": "Freezes elapsed time. The challenge can still time out.",
+      "memory": [
+        {
+          "offset": "0x4D24460",
+          "on": "C5FA104750",
+          "off": "C5FA584750"
+        },
+        {
+          "offset": "0x4D24490",
+          "on": "C5FA104728",
+          "off": "C5FA584728"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - No Time Limit",
+      "type": "checkbox",
+      "description": "Prevents timeouts. Enable before starting a challenge.",
+      "memory": [
+        {
+          "offset": "0x4D23715",
+          "on": "E96E01000090",
+          "off": "0F856D010000"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - Skip Countdown",
+      "type": "checkbox",
+      "description": "Starts challenges without a countdown.",
+      "memory": [
+        {
+          "offset": "0x4D225A9",
+          "on": "EB6C",
+          "off": "746C"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - No Damage Penalty",
+      "type": "checkbox",
+      "description": "Taking damage no longer lowers your score.",
+      "memory": [
+        {
+          "offset": "0x4D2CB92",
+          "on": "909090",
+          "off": "FF4638"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - No Time Penalty",
+      "type": "checkbox",
+      "description": "Time spent no longer reduces your points.",
+      "memory": [
+        {
+          "offset": "0x4D23E5E",
+          "on": "C5F857C090909090",
+          "off": "C5FA598738010000"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - 100 Points Per Award",
+      "type": "checkbox",
+      "description": "Every point change gives you 100 points, even penalties.",
+      "memory": [
+        {
+          "offset": "0x4D2D977",
+          "on": "6A645B",
+          "off": "8B5DBC"
+        },
+        {
+          "offset": "0x4D2DB1E",
+          "on": "6A64415D",
+          "off": "448B6DB4"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - Stay Active After Death",
+      "type": "checkbox",
+      "description": "Keeps challenges active after you die.",
+      "memory": [
+        {
+          "offset": "0x4D2A200",
+          "on": "E92BFFFFFF90",
+          "off": "0F852AFFFFFF"
+        },
+        {
+          "offset": "0x4D2AFEB",
+          "on": "EBC3",
+          "off": "75C3"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - Ignore Portal Scrap Requirement",
+      "type": "checkbox",
+      "description": "Opens challenge tiers without enough portal scraps.",
+      "memory": [
+        {
+          "offset": "0x4D2D245",
+          "on": "909090909090",
+          "off": "0F8C75FFFFFF"
+        },
+        {
+          "offset": "0x4D2D385",
+          "on": "909090909090",
+          "off": "0F8C75FFFFFF"
+        },
+        {
+          "offset": "0x4D2E7B6",
+          "on": "B00190",
+          "off": "0F9DC0"
+        },
+        {
+          "offset": "0x4EE1288",
+          "on": "B00190",
+          "off": "0F9DC0"
+        },
+        {
+          "offset": "0x4EDFED2",
+          "on": "909090909090",
+          "off": "0F8CDF000000"
+        }
+      ]
+    },
+    {
+      "name": "Challenges - Unlocked Status",
+      "type": "checkbox",
+      "description": "Marks challenges as unlocked. Other requirements may still apply.",
+      "memory": [
+        {
+          "offset": "0x4D2E93D",
+          "on": "B901000000",
+          "off": "83E10120C1"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
