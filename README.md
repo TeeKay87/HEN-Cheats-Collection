@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-22 | ADDED | CUSA54473 | 01.03 | [Ninja Gaiden: Ragebound](https://hencheats.vercel.app/game/CUSA54473/01.03) |
 | 2026-12-22 | ADDED | PPSA26893 | 01.400.000 | [SpongeBob SquarePants: Titans of the Tide](https://hencheats.vercel.app/game/PPSA26893/01.400.000) |
 | 2026-12-22 | ADDED | PPSA93339 | 01.000.000 | [The Legend of Zelda: Ocarina of Time](https://hencheats.vercel.app/game/PPSA93339/01.000.000) |
 | 2026-12-22 | UPDATE | PPSA01649 | 01.113.000 | [Call of Duty: Modern Warfare 4](https://hencheats.vercel.app/game/PPSA01649/01.113.000) |
