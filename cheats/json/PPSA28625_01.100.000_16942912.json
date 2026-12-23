@@ -1,0 +1,3365 @@
+{
+  "name": "Harvest Moon: Home Sweet Home Special Edition",
+  "id": "PPSA28625",
+  "version": "01.100.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Money & Economy]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D7D3F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Money",
+      "type": "checkbox",
+      "description": "Sets money to 999,999,999 on the next change. May affect achievements.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x78E2F2",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x78F71D",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Money Decrease",
+      "description": "Keeps earnings and blocks normal spending. Turn off Max Money.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x78E2D9",
+          "on": "31C04585F6410F4FC6034340B9FFC99A3B909090",
+          "off": "44037340B9FFC99A3B4489F0C1F81FC4C278F2C6",
+          "expected": "44037340B9FFC99A3B4489F0C1F81FC4C278F2C6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "description": "Buy items and animals for free. You may still need enough cash.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x910ACE",
+          "on": "31F690",
+          "off": "4489E6",
+          "expected": "4489E6",
+          "absolute": false
+        },
+        {
+          "offset": "0x910B42",
+          "on": "31F690",
+          "off": "4489E6",
+          "expected": "4489E6",
+          "absolute": false
+        },
+        {
+          "offset": "0x9113FA",
+          "on": "31F690",
+          "off": "4489FE",
+          "expected": "4489FE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Sell Price x2",
+      "description": "Doubles shop payouts. Preview prices may stay unchanged.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x91561F",
+          "on": "438D342490",
+          "off": "4489E631D2",
+          "expected": "4489E631D2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Guaranteed Honesty Box Sales",
+      "description": "Sells every stocked slot. Enable before settlement.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F385F",
+          "on": "EB34",
+          "off": "7E34",
+          "expected": "7E34",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Shop Stock",
+      "description": "[Experimental] Keeps shop stock full. Reopen the shop. Disable for unique items.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x90C0C0",
+          "on": "90909090",
+          "off": "2B449120",
+          "expected": "2B449120",
+          "absolute": false
+        },
+        {
+          "offset": "0x90F0A6",
+          "on": "90909090",
+          "off": "2B449120",
+          "expected": "2B449120",
+          "absolute": false
+        },
+        {
+          "offset": "0x90F604",
+          "on": "90909090",
+          "off": "2B449120",
+          "expected": "2B449120",
+          "absolute": false
+        },
+        {
+          "offset": "0x90FA24",
+          "on": "90909090",
+          "off": "2B449120",
+          "expected": "2B449120",
+          "absolute": false
+        },
+        {
+          "offset": "0x910BE8",
+          "on": "9090909090",
+          "off": "4401748820",
+          "expected": "4401748820",
+          "absolute": false
+        },
+        {
+          "offset": "0x9176F9",
+          "on": "9090909090",
+          "off": "422B44A120",
+          "expected": "422B44A120",
+          "absolute": false
+        },
+        {
+          "offset": "0x91783D",
+          "on": "9090909090",
+          "off": "462B74B920",
+          "expected": "462B74B920",
+          "absolute": false
+        },
+        {
+          "offset": "0x918B6B",
+          "on": "9090909090",
+          "off": "422B44B120",
+          "expected": "422B44B120",
+          "absolute": false
+        },
+        {
+          "offset": "0x918C36",
+          "on": "909090",
+          "off": "297728",
+          "expected": "297728",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Delivery Box Income x2",
+      "description": "Doubles shipping income.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99CB01",
+          "on": "438D343690",
+          "off": "4489F631D2",
+          "expected": "4489F631D2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Honesty Box Income x2",
+      "description": "Doubles honesty box payouts.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F04C4",
+          "on": "438D343690",
+          "off": "31D24489F6",
+          "expected": "31D24489F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Inventory & Items]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D84BF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Items and Storage",
+      "description": "Keeps bag and storage items. Disable for transfers, quests and discards.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x788750",
+          "on": "B801000000C3",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Stack on Pickup",
+      "description": "[Experimental] Fills stacks to 99. May duplicate unique items. Test save only.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7884E9",
+          "on": "90909090",
+          "off": "450F42F5",
+          "expected": "450F42F5",
+          "absolute": false
+        },
+        {
+          "offset": "0x788547",
+          "on": "6A6359",
+          "off": "4401E9",
+          "expected": "4401E9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Item Quality",
+      "description": "[Experimental] Reads supported items as quality 3. Existing stacks stay unchanged.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x78FBF2",
+          "on": "837818037E486A0359",
+          "off": "443970187E484963CE",
+          "expected": "443970187E484963CE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Bag and Storage Capacity",
+      "description": "[Experimental] Back up first. Enable before load or upgrade. 32 bag and 500 storage slots per group. Empty extra slots before OFF.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x787A84",
+          "on": "6A035A90",
+          "off": "31D231C9",
+          "expected": "31D231C9",
+          "absolute": false
+        },
+        {
+          "offset": "0x787A9B",
+          "on": "6A035A90",
+          "off": "31D231C9",
+          "expected": "31D231C9",
+          "absolute": false
+        },
+        {
+          "offset": "0x787B99",
+          "on": "6A035A90",
+          "off": "31D231C9",
+          "expected": "31D231C9",
+          "absolute": false
+        },
+        {
+          "offset": "0x787BAD",
+          "on": "6A035A90",
+          "off": "31D231C9",
+          "expected": "31D231C9",
+          "absolute": false
+        },
+        {
+          "offset": "0x787BC1",
+          "on": "6A035A90",
+          "off": "31D231C9",
+          "expected": "31D231C9",
+          "absolute": false
+        },
+        {
+          "offset": "0x78E704",
+          "on": "6A035A",
+          "off": "4489F2",
+          "expected": "4489F2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mail Items x2",
+      "description": "Doubles items received by mail.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x71B620",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71B6F4",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71B7C8",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71B89C",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71B970",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71BA44",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Scripted Stack Bonus",
+      "description": "[Experimental] Boosts scripted stacks to twice the count minus one. Singles stay single.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x527010",
+          "on": "410FB6CC4489FF438D7436FF31D24531C090",
+          "off": "410FB6CC4489FF4489F631D24531C04531C9",
+          "expected": "410FB6CC4489FF4489F631D24531C04531C9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Health & Stamina]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D86CF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite HP",
+      "type": "checkbox",
+      "description": "Refills HP on normal changes. Scripted events may bypass it.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7A590F",
+          "on": "4189CF90909090",
+          "off": "4139CF410F4CCF",
+          "expected": "4139CF410F4CCF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max HP Capacity",
+      "type": "checkbox",
+      "description": "Raises the HP cap to 1,000 on update without unlocking hearts.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7A57F3",
+          "on": "B8E8030000",
+          "off": "E8C83E9902",
+          "expected": "E8C83E9902",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Hearts",
+      "description": "[Experimental] Enable before loading to count all hearts toward the normal HP cap.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7A6068",
+          "on": "B001909090",
+          "off": "E8A352D4FF",
+          "expected": "E8A352D4FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Fatigue Warning",
+      "description": "Hides fatigue warnings. Forced sleep still applies.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7A7380",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No HP Cost for Tools and Actions",
+      "description": "Tools and normal actions cost no HP.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x796612",
+          "on": "9090",
+          "off": "29DE",
+          "expected": "29DE",
+          "absolute": false
+        },
+        {
+          "offset": "0x7965A5",
+          "on": "9090",
+          "off": "29DE",
+          "expected": "29DE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Passive HP Cost",
+      "description": "Stops passive HP loss.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7964E0",
+          "on": "9090",
+          "off": "29DE",
+          "expected": "29DE",
+          "absolute": false
+        },
+        {
+          "offset": "0x796256",
+          "on": "909090",
+          "off": "4429F6",
+          "expected": "4429F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No HP Cost for Mining",
+      "description": "Mining hits cost no HP.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x66082F",
+          "on": "909090",
+          "off": "83C69C",
+          "expected": "83C69C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Mine Fall Damage",
+      "description": "Prevents HP loss from mine falls.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6615FF",
+          "on": "9090",
+          "off": "29CE",
+          "expected": "29CE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Timed Buffs",
+      "description": "[Experimental] Resets active timers to 9,999. Negative effects may also persist after OFF.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7A7890",
+          "on": "B001837F14007E09C74714003C1C46C390",
+          "off": "C5FA104714C5F057C9B001C5F82EC17706",
+          "expected": "C5FA104714C5F057C9B001C5F82EC17706",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Riding Stamina",
+      "description": "Refills stamina during riding tournaments.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x835EE5",
+          "on": "C5FA104328",
+          "off": "C5FA58432C",
+          "expected": "C5FA58432C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Passive HP Recovery",
+      "description": "Fully heals on the next recovery tick, including baths.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x79643B",
+          "on": "8B77309090",
+          "off": "035F3489DE",
+          "expected": "035F3489DE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full HP After Sleep",
+      "description": "[Experimental] Restores full HP after sleep despite night crying.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x708A75",
+          "on": "C7030000803FEB4790",
+          "off": "C5FA11034584F67446",
+          "expected": "C5FA11034584F67446",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement & Vehicles]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D8BCF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Walk Speed x2",
+      "type": "checkbox",
+      "description": "Doubles walking speed.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7DCB2C",
+          "on": "0F58C0595B5DC3",
+          "off": "4883C4085B5DC3",
+          "expected": "4883C4085B5DC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Run Speed x2",
+      "type": "checkbox",
+      "description": "Doubles running speed.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7DCB20",
+          "on": "0F58C0595B5DC3",
+          "off": "4883C4085B5DC3",
+          "expected": "4883C4085B5DC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash Speed x2",
+      "type": "checkbox",
+      "description": "Doubles dash speed, including custom speeds.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7DCAE3",
+          "on": "0F58C0595B5DC3",
+          "off": "4883C4085B5DC3",
+          "expected": "4883C4085B5DC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mount Speed x2",
+      "description": "Doubles mount speed, including races. Remount to apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81AFD2",
+          "on": "0F58C0595B5DC3",
+          "off": "4883C4085B5DC3",
+          "expected": "4883C4085B5DC3",
+          "absolute": false
+        },
+        {
+          "offset": "0x81B062",
+          "on": "0F58C0595B5DC3",
+          "off": "4883C4085B5DC3",
+          "expected": "4883C4085B5DC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Scooter Speed x2",
+      "description": "[Experimental] Doubles scooter speed. Enable before loading. Reload with it off to reset.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7E1242",
+          "on": "F30F7E40100F58C0660FD6436090909090909090",
+          "off": "C5FA104010C5FA114360C5FA104014C5FA114364",
+          "expected": "C5FA104010C5FA114360C5FA104014C5FA114364",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Time & Weather]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D8C8F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time",
+      "description": "Pauses the clock. Sleep and events can still advance time.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E35BA",
+          "on": "9090",
+          "off": "7401",
+          "expected": "7401",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Time Speed x2",
+      "description": "Doubles clock speed. Turn off Freeze Time and Always Morning.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E35BD",
+          "on": "C5FA58C0C5FA584748C5FA114748EB03909090",
+          "off": "C5FA584748C5FA114748E9040000000F1F4000",
+          "expected": "C5FA584748C5FA114748E9040000000F1F4000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Morning",
+      "description": "[Experimental] Keeps schedules at morning. Disable before sleep.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7125DF",
+          "on": "C5F857C090",
+          "off": "C5FA104048",
+          "expected": "C5FA104048",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Weather",
+      "description": "Locks current weather. Disable before changing scenes.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7136CD",
+          "on": "EB63",
+          "off": "7563",
+          "expected": "7563",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Sunny",
+      "description": "Sets sunny forecasts. Turn off rain. Events may override.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7147CD",
+          "on": "31C090",
+          "off": "4489E0",
+          "expected": "4489E0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Rainy",
+      "description": "Makes outdoor weather changes rainy. Turn off sun and weather lock.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7136CF",
+          "on": "BB0200000090909090",
+          "off": "803D5CF63B05007513",
+          "expected": "803D5CF63B05007513",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Next Season Preview",
+      "description": "[Experimental] Previews next season without changing dates. Disable before sleep or saving.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x712470",
+          "on": "8B4710FFC083E003C390909090909090",
+          "off": "8B4710C36666662E0F1F840000000000",
+          "expected": "8B4710C36666662E0F1F840000000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Wake Up at 6",
+      "description": "[Experimental] Sets the usual wake-up time to 6 AM.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x708A34",
+          "on": "B806000000",
+          "off": "E8A74AE9FF",
+          "expected": "E8A74AE9FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Scheduled Snow",
+      "description": "[Experimental] Sets scheduled outdoor weather to snow. Use alone.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x714B62",
+          "on": "488B78486A035E",
+          "off": "488B78484489F6",
+          "expected": "488B78484489F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Bad Weather Forecast",
+      "description": "[Experimental] Forces bad weather, even on fixed forecasts. Disable before events.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x70C41A",
+          "on": "B803000000",
+          "off": "E8B17E0000",
+          "expected": "E8B17E0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Farming & Crops]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E088F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Water",
+      "type": "checkbox",
+      "description": "Stops water use. Fill the can first.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6BF426",
+          "on": "909090",
+          "off": "FF4838",
+          "expected": "FF4838",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Crop Growth",
+      "type": "checkbox",
+      "description": "Advances crops to the final stage on the next growth update. Water as usual.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CCCD8",
+          "on": "E9B1000000",
+          "off": "4489F731F6",
+          "expected": "4489F731F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Crop Harvest Check",
+      "description": "[Experimental] Lets young crops pass the harvest check. Refresh the field.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CF9F8",
+          "on": "B001C39090",
+          "off": "E9B3CBFFFF",
+          "expected": "E9B3CBFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Crop Quality Points",
+      "type": "checkbox",
+      "description": "Sets crop quality to 1,000 points each day.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CBB49",
+          "on": "BAE803000090909090",
+          "off": "81F9E80300000F4CD1",
+          "expected": "81F9E80300000F4CD1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Watered Crops",
+      "description": "Counts crops as watered every day.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6BEC20",
+          "on": "B801000000C3",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Fertilizer",
+      "description": "Keeps applied fertilizer from expiring.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CB634",
+          "on": "EB2A",
+          "off": "7C2A",
+          "expected": "7C2A",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CC299",
+          "on": "EB21",
+          "off": "7C21",
+          "expected": "7C21",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Fertilized Crops",
+      "description": "[Experimental] Replaces daily fertilizer bonuses with Fertilizer_01. Soil looks unchanged.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CB9CD",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CB9F0",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CBBDB",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CBC02",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CBC2F",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CBC55",
+          "on": "6A025E",
+          "off": "8B7334",
+          "expected": "8B7334",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Giant Crops",
+      "description": "[Experimental] Improves giant crop chances on suitable crops and plots.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CBF6F",
+          "on": "909090909090",
+          "off": "0F8CD7000000",
+          "expected": "0F8CD7000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CC034",
+          "on": "40B60190",
+          "off": "400F94C6",
+          "expected": "400F94C6",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CCDFB",
+          "on": "9090",
+          "off": "7C27",
+          "expected": "7C27",
+          "absolute": false
+        },
+        {
+          "offset": "0x6CCEC4",
+          "on": "40B60190",
+          "off": "400F94C6",
+          "expected": "400F94C6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Harvest",
+      "description": "[Experimental] Keeps crops after harvest. Try single-tile crops first.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6D11D7",
+          "on": "E9CC0300009090",
+          "off": "FF4028488B4348",
+          "expected": "FF4028488B4348",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Fertilizer Production",
+      "description": "Finishes fertilizer production on the next timer update.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x91BDE5",
+          "on": "EB10",
+          "off": "7310",
+          "expected": "7310",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Seeds",
+      "description": "Plant without using up seeds.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6BF282",
+          "on": "9090909090",
+          "off": "E8F9D60C00",
+          "expected": "E8F9D60C00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Fertilizer Items",
+      "description": "Apply fertilizer without using it up.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6BF6B9",
+          "on": "9090909090",
+          "off": "E8C2D20C00",
+          "expected": "E8C2D20C00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Compost",
+      "description": "Keeps compost after use.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6C027C",
+          "on": "9090909090",
+          "off": "E8FFC60C00",
+          "expected": "E8FFC60C00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Farm Objects",
+      "description": "[Experimental] Keeps placed items in your bag. Picking them up may duplicate them.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6C9F09",
+          "on": "9090909090",
+          "off": "E8722A0C00",
+          "expected": "E8722A0C00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Fertilizer Ingredients",
+      "description": "Keeps ingredients when making fertilizer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x791B07",
+          "on": "9090909090",
+          "off": "E874AEFFFF",
+          "expected": "E874AEFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Crop Pickup x2",
+      "description": "Gives two items on single-item crop pickups.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6D3F77",
+          "on": "BE02000000",
+          "off": "BE01000000",
+          "expected": "BE01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Animals & Livestock]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E12EF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Animal Love",
+      "type": "checkbox",
+      "description": "Sets animal love to 100 on update.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81ACD1",
+          "on": "90909090",
+          "off": "410F4CC6",
+          "expected": "410F4CC6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Animal Health",
+      "type": "checkbox",
+      "description": "Sets animal health to 100 on update.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81AD91",
+          "on": "909090",
+          "off": "0F4CC6",
+          "expected": "0F4CC6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Animal Harvest Ready",
+      "type": "checkbox",
+      "description": "Makes eligible animals ready for daily collection.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C9E9",
+          "on": "B10190",
+          "off": "0F9DC1",
+          "expected": "0F9DC1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Animal Growth",
+      "type": "checkbox",
+      "description": "Advances animals one growth stage per day.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81CA11",
+          "on": "909090909090",
+          "off": "0F8C99000000",
+          "expected": "0F8C99000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Repeat Animal Harvest",
+      "description": "[Experimental] Allows repeat collection. Some daily limits remain.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x807D17",
+          "on": "90909090",
+          "off": "C6433F01",
+          "expected": "C6433F01",
+          "absolute": false
+        },
+        {
+          "offset": "0x807E63",
+          "on": "90909090",
+          "off": "C6433F01",
+          "expected": "C6433F01",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Animals Never Hungry",
+      "description": "Prevents new hunger. Feed hungry animals once.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C503",
+          "on": "C6434C00",
+          "off": "C6434C01",
+          "expected": "C6434C01",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prevent Animal Sickness",
+      "description": "Prevents daily illness. Sick animals still need treatment.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C807",
+          "on": "90909090909090",
+          "off": "C7436801000000",
+          "expected": "C7436801000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x81C9C8",
+          "on": "90909090909090",
+          "off": "C7436801000000",
+          "expected": "C7436801000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Animals Never Run Away",
+      "description": "Stops animals running away. Neglected animals still need care.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C53A",
+          "on": "C390909090",
+          "off": "E9E1F4FFFF",
+          "expected": "E9E1F4FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Grazing",
+      "description": "Finishes grazing on the next outdoor grazing check.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81CE76",
+          "on": "9090",
+          "off": "741D",
+          "expected": "741D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Incubated Eggs",
+      "description": "Keeps eggs during incubation.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6B7121",
+          "on": "9090909090",
+          "off": "E85A580D00",
+          "expected": "E85A580D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Animal Products x2",
+      "description": "Doubles collected animal products.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C273",
+          "on": "8D341B6A015A90",
+          "off": "89DEBA01000000",
+          "expected": "89DEBA01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Egg Pickup x2",
+      "description": "Gives two eggs per pickup.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x50FDE8",
+          "on": "BA02000000",
+          "off": "BA01000000",
+          "expected": "BA01000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x69CB18",
+          "on": "BA02000000",
+          "off": "BA01000000",
+          "expected": "BA01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hatch Eggs Next Day",
+      "description": "[Experimental] Eggs can hatch after one day. Leave room for chicks.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6DC0AF",
+          "on": "B801000000",
+          "off": "E88C0EE9FF",
+          "expected": "E88C0EE9FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Animal Pregnancy",
+      "description": "[Experimental] Shortens active pregnancies to one day. Leave barn space.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81C6C6",
+          "on": "83F801",
+          "off": "83F807",
+          "expected": "83F807",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Animal Feed & Automation]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E44AF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Feed Production",
+      "description": "Finishes feed on the next timer update. Capacity limits apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9926B1",
+          "on": "0F57C090",
+          "off": "C5F25CC0",
+          "expected": "C5F25CC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Feed Ingredients",
+      "description": "Keeps required feed ingredients. Avoid refunds.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x998CE8",
+          "on": "9090909090",
+          "off": "E8933CDFFF",
+          "expected": "E8933CDFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Feed Pickup x2",
+      "description": "Doubles feed collected into your bag, excluding automatic storage.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x996E74",
+          "on": "438D34366A015990",
+          "off": "4489F6B901000000",
+          "expected": "4489F6B901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Feed on Deposit",
+      "description": "Keeps deposited feed in your bag. Storage limits apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99A17D",
+          "on": "9090909090",
+          "off": "E8FE27DFFF",
+          "expected": "E8FE27DFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill Feed Storage on Deposit",
+      "description": "[Experimental] Fills feed reserves on the next manual or automatic deposit.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x992542",
+          "on": "9090",
+          "off": "7E05",
+          "expected": "7E05",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enable Auto Cleaner",
+      "description": "[Experimental] Allows a loaded barn cleaner to work without ownership.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6DF870",
+          "on": "B801000000C3",
+          "off": "554889E55350",
+          "expected": "554889E55350",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E15A0",
+          "on": "B801000000C3",
+          "off": "554889E55350",
+          "expected": "554889E55350",
+          "absolute": false
+        },
+        {
+          "offset": "0x6DF3E2",
+          "on": "9090",
+          "off": "7428",
+          "expected": "7428",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fill Auto Cleaner on Collection",
+      "description": "Fills the cleaner on pickup. Lifetime totals stay unchanged.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6DC882",
+          "on": "90909090",
+          "off": "410F4CC7",
+          "expected": "410F4CC7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Barn Feed",
+      "description": "Keeps feed used in the barn.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x510923",
+          "on": "9090909090",
+          "off": "E858C02700",
+          "expected": "E858C02700",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[NPCs & Relationships]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F51AF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max NPC Friendship and Romance",
+      "description": "Maxes friendship and romance on gains. Story and marriage rules apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x919ECA",
+          "on": "90909090",
+          "off": "C5FA5DC2",
+          "expected": "C5FA5DC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Gifts",
+      "description": "Allows multiple gifts per NPC each day.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x91A840",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Conversations",
+      "description": "Allows repeated daily talks with each NPC.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x91A930",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All NPC Notes",
+      "description": "Shows all NPC notes while enabled. Reopen the notebook.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x91A750",
+          "on": "B802000000C3",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep NPC Gifts",
+      "description": "Keeps gifts given to NPCs.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6E858C",
+          "on": "9090909090",
+          "off": "E8EF430A00",
+          "expected": "E8EF430A00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No NPC Friendship Loss",
+      "description": "Prevents normal friendship loss. Turn off Max NPC Friendship and Romance.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x919ECE",
+          "on": "F30F5F440320909090",
+          "off": "C5EAC2C901C5F055C0",
+          "expected": "C5EAC2C901C5F055C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Marriage & Children]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F5EDF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Child Never Cries",
+      "description": "[Experimental] Stops scheduled, fall and night crying. Keep feeding your child.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x83D1D0",
+          "on": "C6432500",
+          "off": "C6432501",
+          "expected": "C6432501",
+          "absolute": false
+        },
+        {
+          "offset": "0x83D3F4",
+          "on": "C6472500",
+          "off": "C6472501",
+          "expected": "C6472501",
+          "absolute": false
+        },
+        {
+          "offset": "0x83CF30",
+          "on": "31C0C3",
+          "off": "8B4710",
+          "expected": "8B4710",
+          "absolute": false
+        },
+        {
+          "offset": "0x83A630",
+          "on": "31C0C390",
+          "off": "0FB64725",
+          "expected": "0FB64725",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Child Never Falls",
+      "description": "[Experimental] Prevents new falls. Current animations finish normally.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x83B9E2",
+          "on": "EB36",
+          "off": "7236",
+          "expected": "7236",
+          "absolute": false
+        },
+        {
+          "offset": "0x83D236",
+          "on": "C683EC00000000",
+          "off": "C683EC00000001",
+          "expected": "C683EC00000001",
+          "absolute": false
+        },
+        {
+          "offset": "0x83A770",
+          "on": "31C0C390909090",
+          "off": "0FB687EC000000",
+          "expected": "0FB687EC000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Child Meals",
+      "description": "Keeps food served to your child.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5173EA",
+          "on": "9090909090",
+          "off": "E891552700",
+          "expected": "E891552700",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Child Gifts",
+      "description": "Keeps gifts given to your child.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x81982C",
+          "on": "9090909090",
+          "off": "E84F31F7FF",
+          "expected": "E84F31F7FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Child Never Hungry",
+      "description": "Prevents child hunger on time updates.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x83D17B",
+          "on": "C6432700",
+          "off": "C6432701",
+          "expected": "C6432701",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Fishing]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F889F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Fish Bite",
+      "description": "Fish bite as soon as they notice the bait.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7B30C4",
+          "on": "4531F690",
+          "off": "410F96C6",
+          "expected": "410F96C6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Easy Fishing",
+      "description": "Protects the rod gauge during fights.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x932165",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9",
+          "expected": "C5EA5CC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fish Never Escape",
+      "description": "[Experimental] Prevents escapes from rod gauge failure. Hooks can still miss.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x50603E",
+          "on": "EB19",
+          "off": "7419",
+          "expected": "7419",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Fish Catch",
+      "description": "[Experimental] Catches the fish at its first resting check.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7B4C32",
+          "on": "909090909090",
+          "off": "0F86CC010000",
+          "expected": "0F86CC010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Fish Respawn",
+      "description": "Respawns fish on the next time update if space allows.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5074CE",
+          "on": "909090909090",
+          "off": "0F8416010000",
+          "expected": "0F8416010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Fishing Bait",
+      "description": "Keeps bait even when fishing is interrupted.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x502A6C",
+          "on": "9090909090",
+          "off": "E80F9F2800",
+          "expected": "E80F9F2800",
+          "absolute": false
+        },
+        {
+          "offset": "0x502E4A",
+          "on": "9090909090",
+          "off": "E8319B2800",
+          "expected": "E8319B2800",
+          "absolute": false
+        },
+        {
+          "offset": "0x5030F0",
+          "on": "9090909090",
+          "off": "E88B982800",
+          "expected": "E88B982800",
+          "absolute": false
+        },
+        {
+          "offset": "0x7D288F",
+          "on": "9090909090",
+          "off": "E8ECA0FBFF",
+          "expected": "E8ECA0FBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fish Catch x2",
+      "description": "Gives two fish per normal catch.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x507A7A",
+          "on": "BE02000000",
+          "off": "BE01000000",
+          "expected": "BE01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Mining]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4FA9CF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Mine Rocks",
+      "description": "Breaks mine rocks with one valid hit.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x68C38E",
+          "on": "31C0894338909090",
+          "off": "E81DA8F5FF294338",
+          "expected": "E81DA8F5FF294338",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Mine Floors",
+      "description": "[Experimental] Opens floors through 100 in Mine_01. Reopen floor selection. Story limits may apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x692AC0",
+          "on": "31C083FE017505B864000000C3",
+          "off": "554889E541574156534883EC18",
+          "expected": "554889E541574156534883EC18",
+          "absolute": false
+        },
+        {
+          "offset": "0x687B35",
+          "on": "837B200174034489F090",
+          "off": "4439F0440F4CF04489F0",
+          "expected": "4439F0440F4CF04489F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Falling Rocks",
+      "description": "Prevents new random rockfalls. Scripted falls can still occur.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x66064D",
+          "on": "EB13",
+          "off": "7413",
+          "expected": "7413",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reveal Mine Pitfalls",
+      "description": "[Experimental] Reveals pitfalls on new floors. You can still fall in.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x674A18",
+          "on": "909090909090",
+          "off": "0F840B010000",
+          "expected": "0F840B010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mine Drops x2",
+      "description": "Doubles mine drops added to your bag.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6572BD",
+          "on": "6A015A6A01594531C04531C9438D3436909090",
+          "off": "BA01000000B9010000004531C04531C94489F6",
+          "expected": "BA01000000B9010000004531C04531C94489F6",
+          "absolute": false
+        },
+        {
+          "offset": "0x6592B9",
+          "on": "438D343F6A015A90",
+          "off": "4489FEBA01000000",
+          "expected": "4489FEBA01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Trees, Grass & Resources]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4FBD0F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Trees and Stumps",
+      "description": "Fells trees and clears stumps in one axe hit each.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x63839E",
+          "on": "90909090",
+          "off": "440F4CF8",
+          "expected": "440F4CF8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Tree Material Drops x2",
+      "description": "Doubles tree materials. Leave room in your bag.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6386B8",
+          "on": "6A015931D24531C04531C94489E7F30F2CC04101C7438D343F90",
+          "off": "B90100000031D24531C04531C94489E7C5FA2CC04101C74489FE",
+          "expected": "B90100000031D24531C04531C94489E7C5FA2CC04101C74489FE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Tree Regrowth",
+      "description": "Finishes one tree or stump growth stage each day.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x63E5E6",
+          "on": "31C0",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x63E63D",
+          "on": "31C9",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fruit Harvest x2",
+      "description": "Doubles fruit per harvest.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x636C02",
+          "on": "438D34246A015990",
+          "off": "4489E6B901000000",
+          "expected": "4489E6B901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Repeat Fruit Harvest",
+      "description": "[Experimental] Keeps fruit on the tree. Step away and harvest again.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x636C5C",
+          "on": "E95A000000909090",
+          "off": "4889DFE84C140000",
+          "expected": "4889DFE84C140000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Field Stones",
+      "description": "Breaks outdoor stones in one hit.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6325BB",
+          "on": "90909090",
+          "off": "440F4CF0",
+          "expected": "440F4CF0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Field Stone Drops x2",
+      "description": "Doubles drops from outdoor stones.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x63276D",
+          "on": "438D34366A015990",
+          "off": "4489F6B901000000",
+          "expected": "4489F6B901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Daily Field Stone Respawn",
+      "description": "Clears field stone respawn delays daily. Event limits may apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6366D8",
+          "on": "31C9",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Grass Yield x2",
+      "description": "Doubles grass collected when cutting.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9E649F",
+          "on": "BF1098020001F66A015A",
+          "off": "BF10980200BA01000000",
+          "expected": "BF10980200BA01000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E6731",
+          "on": "BE02000000",
+          "off": "BE01000000",
+          "expected": "BE01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Furrow Stone Drops x2",
+      "description": "Doubles stone drops on tilled soil.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6D1D01",
+          "on": "438D34246A015990",
+          "off": "4489E6B901000000",
+          "expected": "4489E6B901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Cooking & Crafting]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4FFBBF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Cooking Recipes",
+      "description": "Unlocks all recipes. Ingredients are still required.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9A7D00",
+          "on": "B801000000C3",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Cooking",
+      "description": "Finishes dishes on the next timer update. Collect as usual.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99DD8C",
+          "on": "0F57D290",
+          "off": "C5EA5CD0",
+          "expected": "C5EA5CD0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Cooking Ingredients",
+      "description": "Keeps required ingredients when cooking. Avoid cancelling orders.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9A7AEF",
+          "on": "9090909090",
+          "off": "E88C4EDEFF",
+          "expected": "E88C4EDEFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Cooking Quality",
+      "description": "[Experimental] Sets recipes 1-120 to quality 3. The last recipe stays normal.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9A7B01",
+          "on": "31D2807D84797302B2034C8BA578FFFFFF448B758489558831C94C89E74489F6",
+          "off": "4C89FFE8C7EEFFFF4C8BA578FFFFFF448B758489C289458831C94C89E74489F6",
+          "expected": "4C89FFE8C7EEFFFF4C8BA578FFFFFF448B758489C289458831C94C89E74489F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Cooked Food x2",
+      "description": "Doubles cooked food on pickup. Leave bag space.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9A2223",
+          "on": "438D343F6A015990",
+          "off": "4489FEB901000000",
+          "expected": "4489FEB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Shop Craft Materials",
+      "description": "[Experimental] Keeps shop crafting materials and may retain upgrade items.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9107BA",
+          "on": "9090909090",
+          "off": "E8C1C1E7FF",
+          "expected": "E8C1C1E7FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x910809",
+          "on": "9090909090",
+          "off": "E872C1E7FF",
+          "expected": "E872C1E7FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x91085C",
+          "on": "9090909090",
+          "off": "E81FC1E7FF",
+          "expected": "E81FC1E7FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x910889",
+          "on": "9090909090",
+          "off": "E8F2C0E7FF",
+          "expected": "E8F2C0E7FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Quests & Story]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x50148F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Quest Turn-In",
+      "description": "[Experimental] Passes the quest turn-in check. May break progress. Test save only.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98EB88",
+          "on": "31C0FFC0",
+          "off": "0FB645D7",
+          "expected": "0FB645D7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Farm Gifts",
+      "description": "[Experimental] Keeps items given through the farm gift action.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x698F17",
+          "on": "9090909090",
+          "off": "E8643A0F00",
+          "expected": "E8643A0F00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Farm Rewards x2",
+      "description": "[Experimental] Doubles farm reward items.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6E39A0",
+          "on": "01F66A015A",
+          "off": "BA01000000",
+          "expected": "BA01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Field Script Items x2",
+      "description": "[Experimental] Doubles field event items. Logs may show the original count.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x51E90E",
+          "on": "BE02000000",
+          "off": "BE01000000",
+          "expected": "BE01000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x51E983",
+          "on": "8D341B6A015990",
+          "off": "89DEB901000000",
+          "expected": "89DEB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Quest Day Count",
+      "description": "[Experimental] Stops tracked quests from aging. Calendar events continue.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98DB75",
+          "on": "909090",
+          "off": "FF4018",
+          "expected": "FF4018",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Volunteer Countdown",
+      "description": "[Experimental] Pauses the active volunteer request countdown.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98E586",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Volunteer Cooldown",
+      "description": "[Experimental] Clears volunteer wait times daily. Other requirements remain.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98E523",
+          "on": "31C0",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x98E576",
+          "on": "31C0",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Event Skip",
+      "description": "[Experimental] Allows supported events to be skipped. Story actions may be missed.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6FFA6D",
+          "on": "B801000000",
+          "off": "E87E56FFFF",
+          "expected": "E87E56FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Story Exchange Items",
+      "description": "[Experimental] Keeps story trade items. Obsolete items may remain in your save.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x527160",
+          "on": "C3909090",
+          "off": "488B7F28",
+          "expected": "488B7F28",
+          "absolute": false
+        },
+        {
+          "offset": "0x527170",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Short Lua Waits",
+      "description": "[Experimental] Removes scripted waits. Disable if dialogue or movement loses sync.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x53B1AB",
+          "on": "0F57C09090909090",
+          "off": "C5FA10856CFFFFFF",
+          "expected": "C5FA10856CFFFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Happiness & Progression]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x50149F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Happiness Gain x2",
+      "description": "Doubles quest happiness gains. Daily and level caps still apply.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D081",
+          "on": "498B4658488B44D8200F58C0",
+          "off": "498B46584863CB488B44C820",
+          "expected": "498B46584863CB488B44C820",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Daily Happiness Limit",
+      "description": "Removes the daily happiness cap. Turn off Fill Daily Happiness.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D097",
+          "on": "0F28C190",
+          "off": "C5EA5DC1",
+          "expected": "C5EA5DC1",
+          "absolute": false
+        },
+        {
+          "offset": "0x988474",
+          "on": "90909090",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug - Fill Current Happiness",
+      "description": "[Experimental] Fills the current happiness level at day end. May persist after saving.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D48A",
+          "on": "4C89F7E8DEB5FFFF9090909090909090909090",
+          "off": "C5FA5DC1C5F2C2CA01C5F055C0C4C17A114610",
+          "expected": "C5FA5DC1C5F2C2CA01C5F055C0C4C17A114610",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug - Fill Daily Happiness",
+      "description": "[Experimental] Maxes daily happiness on gains. Disable Happiness Gain x2 and No Daily Happiness Limit.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D092",
+          "on": "0F28CA9090",
+          "off": "C5FA584814",
+          "expected": "C5FA584814",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug - Happiness Level 7",
+      "description": "[Experimental] Sets village happiness to level 7 on update. Story gates remain. Test save only.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D4BC",
+          "on": "83FE010F85ABB0FFFF6A075EE9C3B5FFFF909090",
+          "off": "E9AFB0FFFF6666666666662E0F1F840000000000",
+          "expected": "E9AFB0FFFF6666666666662E0F1F840000000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Tournaments]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5014AF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fishing Tournament Score x2",
+      "description": "Doubles points for tournament catches.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82A061",
+          "on": "01DB89DA41015E40418B7640498B7E68",
+          "off": "418B764089DA01DE41897640498B7E68",
+          "expected": "418B764089DA01DE41897640498B7E68",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Fishing Tournament Time",
+      "description": "Stops the fishing contest timer. World time continues. Disable to finish.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x828F55",
+          "on": "E97403000090",
+          "off": "0F8273030000",
+          "expected": "0F8273030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Riding Tournament Timer",
+      "description": "Pauses race time. Disable before the finish line to avoid a zero time.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8311ED",
+          "on": "9090909090",
+          "off": "C5FA11434C",
+          "expected": "C5FA11434C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Win Evaluation Tournament",
+      "description": "[Experimental] Gives first place in judging and rewards. Ties are possible.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8251C3",
+          "on": "488B15D6960405488B7B204489E6E80AACBE006A0159894818894B4C",
+          "off": "488D05D6960405488B7B204489E6488B10E807ACBE008B401889434C",
+          "expected": "488D05D6960405488B7B204489E6488B10E807ACBE008B401889434C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Riding Progress",
+      "description": "Grants the daily riding bond bonus on your first ride.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x80906A",
+          "on": "EB0B",
+          "off": "730B",
+          "expected": "730B",
+          "absolute": false
+        },
+        {
+          "offset": "0x80911F",
+          "on": "EB03",
+          "off": "7303",
+          "expected": "7303",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Mine Tournament Timer",
+      "description": "Pauses the mining contest timer. Disable to finish.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82C017",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mine Tournament Score x2",
+      "description": "Doubles mining contest points without adding items.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82E534",
+          "on": "0FAF501401D241015658418B765890909090",
+          "off": "8B70140FAFF241037658418976580FAF5014",
+          "expected": "8B70140FAFF241037658418976580FAF5014",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Mine Tournament Bonus",
+      "description": "Applies the top mining bonus tier without changing item counts.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82CB2D",
+          "on": "8D71FFEB20",
+          "off": "3B50207C26",
+          "expected": "3B50207C26",
+          "absolute": false
+        },
+        {
+          "offset": "0x82D34B",
+          "on": "8D72FFEB22",
+          "off": "3B48207C28",
+          "expected": "3B48207C28",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Tournament Prize Items x2",
+      "description": "Doubles tournament prize items.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x53334B",
+          "on": "438D343631D26A015990",
+          "off": "4489F631D2B901000000",
+          "expected": "4489F631D2B901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Trading & Deliveries]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5014BF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Special Demand Items",
+      "description": "Gives items the special demand bonus. Keep on through settlement.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99C620",
+          "on": "B801000000C3",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        },
+        {
+          "offset": "0x99C3F0",
+          "on": "B801000000C3",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        },
+        {
+          "offset": "0x99C344",
+          "on": "E9C5FDFFFF909090",
+          "off": "488B4B38488B5118",
+          "expected": "488B4B38488B5118",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Specialty Points x2",
+      "description": "Doubles specialty points at daily shipment settlement.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99C120",
+          "on": "31C9894DC4B10AF30F58C990",
+          "off": "C745C400000000B90A000000",
+          "expected": "C745C400000000B90A000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Delivery Count x2",
+      "description": "Doubles recorded sales and deliveries without extra pay. May affect achievements.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99CC43",
+          "on": "428D14704C89E74489FE9090",
+          "off": "4101C64C89E74489FE4489F2",
+          "expected": "4101C64C89E74489FE4489F2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Delivery Items",
+      "description": "[Experimental] Keeps delivered items. Quest progress can still change.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x88DCB1",
+          "on": "9090909090",
+          "off": "E8CAECEFFF",
+          "expected": "E8CAECEFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Delivery Rewards x2",
+      "description": "Doubles item rewards for delivery requests.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x88DD73",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x88DE63",
+          "on": "438D742D006A0159",
+          "off": "4489EEB901000000",
+          "expected": "4489EEB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Unlocks & Exploration]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x50169F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Fast Travel Icons",
+      "description": "Shows travel icons. Story requirements may still block travel.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x96D500",
+          "on": "B801000000C3",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show All Map Areas",
+      "description": "[Experimental] Reveals map areas. Physical barriers remain.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x94F340",
+          "on": "B80100000090",
+          "off": "4521E64489F0",
+          "expected": "4521E64489F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Tools - Max Level",
+      "description": "[Experimental] Treats tools and the scooter as fully upgraded. Disable before upgrades or saving.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x78A1F0",
+          "on": "83FE157506B874110100C383FE167506B879110100C383FE177506B87E110100C383FE187506B883110100C383FE197506B885110100C383FE1A7506B887110100C383FE1B7506B889110100C383FE1C7506B88B110100C383FE1E7506B890110100C383FE1D7506B895110100C383FE1F7506B89A110100C383FE207506B89B110100C331C0C39090",
+          "off": "554889E54157415641554154534883EC38488B05608DFE0489F34989FF488B00488945D0803DD4A13405007543488D3D9C750D05E877E4BCFF488D3D10B80D05E86BE4BCFF488D3D0CB80D05E85FE4BCFF488D3D08B80D05E853E4BCFF488D3D745B0E05E847E4BCFFC6058FA1340501803D14A2340500C5F857C0C5FC1145B07513488D3D27C60C05",
+          "expected": "554889E54157415641554154534883EC38488B05608DFE0489F34989FF488B00488945D0803DD4A13405007543488D3D9C750D05E877E4BCFF488D3D10B80D05E86BE4BCFF488D3D0CB80D05E85FE4BCFF488D3D08B80D05E853E4BCFF488D3D745B0E05E847E4BCFFC6058FA1340501803D14A2340500C5F857C0C5FC1145B07513488D3D27C60C05",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Encyclopedia Entries",
+      "description": "Shows all encyclopedia entries. Reopen the book.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8A3380",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89C580",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89F3D0",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89A3F0",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89B230",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89DDB0",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x89FDF0",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        },
+        {
+          "offset": "0x899670",
+          "on": "C60601C60200C390",
+          "off": "554889E541574156",
+          "expected": "554889E541574156",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Tips",
+      "description": "Marks all tips as found while enabled.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x855A60",
+          "on": "B802000000C3",
+          "off": "488B471089F1",
+          "expected": "488B471089F1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show All Furniture",
+      "description": "Shows hidden furniture in customization lists.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8ABA6B",
+          "on": "EB27",
+          "off": "7427",
+          "expected": "7427",
+          "absolute": false
+        },
+        {
+          "offset": "0x8ABD23",
+          "on": "EB27",
+          "off": "7427",
+          "expected": "7427",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show All Clothing",
+      "description": "Shows hidden outfits for characters and fashion dolls.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x93B545",
+          "on": "EB27",
+          "off": "7427",
+          "expected": "7427",
+          "absolute": false
+        },
+        {
+          "offset": "0x5FB5ED",
+          "on": "EB27",
+          "off": "7E27",
+          "expected": "7E27",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Debug & Developer]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5018DF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Menu",
+      "type": "checkbox",
+      "description": "[Experimental] ON opens the menu. OFF closes it. Needs debug support and OFF writes. Restart to reset code.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73A730",
+          "on": "807F50000F8446F4FFFF554889E541574156415541545350",
+          "off": "807F50000F8546F4FFFFC390909090909090909090909090",
+          "expected": "554889E541574156415541545350807F50000F84A6020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "New Game - Test Mode",
+      "type": "checkbox",
+      "description": "[Experimental] Enable at the title screen for a new game with test items. Use a separate save.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x926D08",
+          "on": "C6401001",
+          "off": "C6401000",
+          "expected": "C6401000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Camera",
+      "description": "[Experimental] ON frees the camera. OFF requests normal view. Needs debug support and OFF writes. Restart to reset code.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x7362D0",
+          "on": "4889FB48837B40000F844D0700006A015E40387338741DE8D4EEFFFF488D3DB5331305E8A823C2FF488D3D49C31105E89C23C2FF807B39000F841D07000090909090909090",
+          "off": "4889FB48837B40000F844D0700006A005E40387338741DE8D4EEFFFF488D3DB5331305E8A823C2FF488D3D49C31105E89C23C2FF807B39000F841D07000090909090909090",
+          "expected": "803D21DE3905004889FB7513488D3DC5331305E8B823C2FFC60509DE390501807B39000F8432070000803DF8C63905007513488D3D3FC31105E89223C2FFC605E3C6390501",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Player and General Information",
+      "description": "[Experimental] Shows player and general stats with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CEA0",
+          "on": "B801000000C390",
+          "off": "0FB687B4000000",
+          "expected": "0FB687B4000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Camera Information",
+      "description": "[Experimental] Shows camera data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CEC0",
+          "on": "B801000000C390",
+          "off": "0FB687B5000000",
+          "expected": "0FB687B5000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Crop Information",
+      "description": "[Experimental] Shows crop data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CEE0",
+          "on": "B801000000C390",
+          "off": "0FB687B6000000",
+          "expected": "0FB687B6000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug NPC Information",
+      "description": "[Experimental] Shows NPC data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CF00",
+          "on": "B801000000C390",
+          "off": "0FB687B7000000",
+          "expected": "0FB687B7000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Animal Information",
+      "description": "[Experimental] Shows animal data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CF20",
+          "on": "B801000000C390",
+          "off": "0FB687B8000000",
+          "expected": "0FB687B8000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Weather Information",
+      "description": "[Experimental] Shows weather data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CF40",
+          "on": "B801000000C390",
+          "off": "0FB687B9000000",
+          "expected": "0FB687B9000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug - Allow Day Finish",
+      "description": "[Experimental] Allows the day to end. Disable after one day to avoid repeated skips.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x70691A",
+          "on": "B801000000",
+          "off": "E861670300",
+          "expected": "E861670300",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Child Information",
+      "description": "[Experimental] Shows child data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CF60",
+          "on": "B801000000C390",
+          "off": "0FB687BA000000",
+          "expected": "0FB687BA000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Sound Area Information",
+      "description": "[Experimental] Shows sound areas with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CFA0",
+          "on": "B801000000C390",
+          "off": "0FB687BC000000",
+          "expected": "0FB687BC000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Scene Load Information",
+      "description": "[Experimental] Shows scene loading with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73CFC0",
+          "on": "B801000000C390",
+          "off": "0FB687BD000000",
+          "expected": "0FB687BD000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Delivery Count Information",
+      "description": "[Experimental] Shows delivery counts with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73D020",
+          "on": "B801000000C390",
+          "off": "0FB687C0000000",
+          "expected": "0FB687C0000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Tournament Information",
+      "description": "[Experimental] Shows tournament data with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73D040",
+          "on": "B801000000C390",
+          "off": "0FB687C1000000",
+          "expected": "0FB687C1000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Fixed Weather Information",
+      "description": "[Experimental] Shows fixed weather with the debug renderer.",
+      "type": "checkbox",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x73D0C0",
+          "on": "B801000000C390",
+          "off": "0FB687C5000000",
+          "expected": "0FB687C5000000",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
