@@ -1,0 +1,533 @@
+{
+  "name": "Asterix & Obelix XXL: Romastered",
+  "id": "PPSA08162",
+  "version": "01.001.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Prevents damage from normal hits.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x89D38D",
+          "on": "B801000000",
+          "off": "E8CE0EE0FF",
+          "expected": "E8CE0EE0FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x957898",
+          "on": "B801000000",
+          "off": "E893BCF3FF",
+          "expected": "E893BCF3FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x963D80",
+          "on": "B801000000",
+          "off": "E8ABF7F2FF",
+          "expected": "E8ABF7F2FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prevent Instant Death",
+      "type": "checkbox",
+      "description": "Experimental. Protects against hazards that drain all health. Scripted deaths may still occur.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x963AB8",
+          "on": "B801000000",
+          "off": "E873FAF2FF",
+          "expected": "E873FAF2FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Shields",
+      "type": "checkbox",
+      "description": "Pick up a shield to reach six shields and full health.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x88A572",
+          "on": "90909090",
+          "off": "440F42F9",
+          "expected": "440F42F9",
+          "absolute": false
+        },
+        {
+          "offset": "0x88A5D1",
+          "on": "B21E909090",
+          "off": "39D60F42D6",
+          "expected": "39D60F42D6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Shields",
+      "type": "checkbox",
+      "description": "Keeps your shields when you take damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x89D3D8",
+          "on": "90909090",
+          "off": "40887055",
+          "expected": "40887055",
+          "absolute": false
+        },
+        {
+          "offset": "0x95797D",
+          "on": "90909090",
+          "off": "40887055",
+          "expected": "40887055",
+          "absolute": false
+        },
+        {
+          "offset": "0x957A4B",
+          "on": "90909090",
+          "off": "41887155",
+          "expected": "41887155",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Heal on Pickup",
+      "type": "checkbox",
+      "description": "A single heart restores all health for your current shields.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x88A5FB",
+          "on": "909090",
+          "off": "0F42CA",
+          "expected": "0F42CA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "type": "checkbox",
+      "description": "Experimental. Defeat ordinary Romans with one hit. Some encounters may behave differently.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8E2594",
+          "on": "B801000000",
+          "off": "E8970FFBFF",
+          "expected": "E8970FFBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magic Potion",
+      "type": "checkbox",
+      "description": "Drink a magic potion to keep its effects active.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8920E6",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Combo",
+      "type": "checkbox",
+      "description": "Keeps an active combo going.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x89219D",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Combo Decay",
+      "type": "checkbox",
+      "description": "Experimental. Keeps the combo meter from draining between fights.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8921E8",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "Experimental. Press jump again in midair to keep jumping.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x94AEAF",
+          "on": "83F803770985C07530EB0B909090",
+          "off": "83F8020F84AE00000083F8017438",
+          "expected": "83F8020F84AE00000083F8017438",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Movement Speed",
+      "type": "checkbox",
+      "description": "Experimental. Move twice as fast on the ground. Knockback may also increase.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x94A21C",
+          "on": "B801000000",
+          "off": "E80F93F4FF",
+          "expected": "E80F93F4FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Helmets",
+      "type": "checkbox",
+      "description": "Collect helmets to reach 9,999,999.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x88A704",
+          "on": "90909090",
+          "off": "440F42F0",
+          "expected": "440F42F0",
+          "absolute": false
+        },
+        {
+          "offset": "0x911994",
+          "on": "90909090",
+          "off": "440F42F2",
+          "expected": "440F42F2",
+          "absolute": false
+        },
+        {
+          "offset": "0x9129C4",
+          "on": "909090",
+          "off": "0F42D9",
+          "expected": "0F42D9",
+          "absolute": false
+        },
+        {
+          "offset": "0x69CBDE",
+          "on": "909090",
+          "off": "0F42D8",
+          "expected": "0F42D8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox",
+      "description": "Experimental. Buy shop items without spending helmets. Some items may still appear locked.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8E9604",
+          "on": "EB54",
+          "off": "7354",
+          "expected": "7354",
+          "absolute": false
+        },
+        {
+          "offset": "0x8E9845",
+          "on": "90909090909090909090",
+          "off": "2BB4881C0100000F42F2",
+          "expected": "2BB4881C0100000F42F2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Helmet Loss",
+      "type": "checkbox",
+      "description": "Experimental. Protects your helmets from a separate deduction outside the shop.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x91ED24",
+          "on": "9090909090",
+          "off": "29CE0F42F0",
+          "expected": "29CE0F42F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Helmet Multiplier",
+      "type": "checkbox",
+      "description": "Pick up a multiplier to raise it to x100.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x88A6B0",
+          "on": "909090",
+          "off": "0F42D1",
+          "expected": "0F42D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Helmet Multiplier",
+      "type": "checkbox",
+      "description": "Keeps your current helmet multiplier active.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x89211B",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time Attack Timer",
+      "type": "checkbox",
+      "description": "Experimental. Stops the Time Attack countdown. Turn it off to resume.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96A444",
+          "on": "C5F857C09090",
+          "off": "C4C17A104610",
+          "expected": "C4C17A104610",
+          "absolute": false
+        },
+        {
+          "offset": "0x96A570",
+          "on": "C5F857C090",
+          "off": "C5FA104610",
+          "expected": "C5FA104610",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Parkour Timer",
+      "type": "checkbox",
+      "description": "Experimental. Stops the parkour countdown. Turn it off before finishing.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96A687",
+          "on": "C5F857C090",
+          "off": "C5FA104610",
+          "expected": "C5FA104610",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Parkour Freeze",
+      "type": "checkbox",
+      "description": "Experimental. Keeps a parkour time freeze active after you collect it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x96A5D0",
+          "on": "9090909090",
+          "off": "C5FA5C4610",
+          "expected": "C5FA5C4610",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Skins",
+      "type": "checkbox",
+      "description": "Experimental. Makes all four outfits available for each hero. Reopen the outfit menu.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6AF506",
+          "on": "B801000000",
+          "off": "E875A20500",
+          "expected": "E875A20500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF577",
+          "on": "B801000000",
+          "off": "E804A20500",
+          "expected": "E804A20500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF5E8",
+          "on": "B801000000",
+          "off": "E893A10500",
+          "expected": "E893A10500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF659",
+          "on": "B801000000",
+          "off": "E822A10500",
+          "expected": "E822A10500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF6CA",
+          "on": "B801000000",
+          "off": "E8B1A00500",
+          "expected": "E8B1A00500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF747",
+          "on": "B801000000",
+          "off": "E834A00500",
+          "expected": "E834A00500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF7C4",
+          "on": "B801000000",
+          "off": "E8B79F0500",
+          "expected": "E8B79F0500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6AF841",
+          "on": "B801000000",
+          "off": "E83A9F0500",
+          "expected": "E83A9F0500",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Progression",
+      "type": "checkbox",
+      "description": "Experimental. Grants a set of unlocks when a level loads. Changes may be saved.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x908E96",
+          "on": "488B4368814818F87F000081481CFFFF1F00",
+          "off": "E895A6F8FF84C0750980BB8800000000790B",
+          "expected": "E895A6F8FF84C0750980BB8800000000790B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enable Built-in Cheats",
+      "type": "checkbox",
+      "description": "Enables built-in cheat features. Reopen the main menu.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x36D660",
+          "on": "B80100000090",
+          "off": "8A8709050000",
+          "expected": "8A8709050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Cheat Save Menu",
+      "type": "checkbox",
+      "description": "Experimental. Shows Select Save on the main menu. Use a spare save slot.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6BAE7A",
+          "on": "B801000000",
+          "off": "E801E90400",
+          "expected": "E801E90400",
+          "absolute": false
+        },
+        {
+          "offset": "0x6B86BF",
+          "on": "B801000000",
+          "off": "E8BC100500",
+          "expected": "E8BC100500",
+          "absolute": false
+        },
+        {
+          "offset": "0x6B9D5A",
+          "on": "B801000000",
+          "off": "E821FA0400",
+          "expected": "E821FA0400",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Cheat HUD",
+      "type": "checkbox",
+      "description": "Experimental. Shows the extra cheat display during gameplay. Reload the level first.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70E43A",
+          "on": "B801000000",
+          "off": "E821F2C5FF",
+          "expected": "E821F2C5FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x70F011",
+          "on": "B801000000",
+          "off": "E84AE6C5FF",
+          "expected": "E84AE6C5FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x6B04C0",
+          "on": "B80100000090",
+          "off": "8A059D85BC00",
+          "expected": "8A059D85BC00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Developer Assist Mode",
+      "type": "checkbox",
+      "description": "Experimental. Enables extra protection and unlocks. May change saved progress.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x69E26C",
+          "on": "83FB04B0017417E808B5060084C0740E89D84180BC06E0430000000F95C05B415E5DC3",
+          "off": "E80FB5060084C0741389D84180BC06E0430000000F95C05B415E5DC331C05B415E5DC3",
+          "expected": "E80FB5060084C0741389D84180BC06E0430000000F95C05B415E5DC331C05B415E5DC3",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
