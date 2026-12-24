@@ -10,14 +10,48 @@
       "type": "checkbox",
       "memory": [
         {
-          "offset": "19B6C1F0",
-          "on": "41837C1460FF751041817C1470000080BF7505B950000000F0410FB10C14E964B503FA",
-          "off": "41837C1460FF751041817C1470000080BF7505B950000000F0410FB10C14E964B503FA"
+          "offset": "19BABB70",
+          "on": "41837C14100C721541837C141050770D41F6441410037505B950000000F0410FB10C14E9FF83FDF9",
+          "off": "41837C14100C721541837C141050770D41F6441410037505B950000000F0410FB10C14E9FF83FDF9"
         },
         {
-          "offset": "13BA7771",
-          "on": "E97A4AFC0590",
+          "offset": "13B83F91",
+          "on": "E9DA7B020690",
           "off": "F0410FB10C14"
+        }
+      ]
+    },
+    {
+      "name": "Unlock 10 Hearts",
+      "hint": "While in a game, activate the code and then reload your save file.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19BABC10",
+          "on": "41837C0C080C721541837C0C0850770D41F6440C08037505BA28000000F0410FB1540C08E99C13EDF2",
+          "off": "41837C0C080C721541837C0C0850770D41F6440C08037505BA28000000F0410FB1540C08E99C13EDF2"
+        },
+        {
+          "offset": "CA7CFCE",
+          "on": "E93DEC120D9090",
+          "off": "F0410FB1540C08"
+        }
+      ]
+    },
+    {
+      "name": "Unlock 20 Hearts",
+      "hint": "While in a game, activate the code and then reload your save file.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19BABC40",
+          "on": "41837C0C080C721541837C0C0850770D41F6440C08037505BA50000000F0410FB1540C08E96C13EDF2",
+          "off": "41837C0C080C721541837C0C0850770D41F6440C08037505BA50000000F0410FB1540C08E96C13EDF2"
+        },
+        {
+          "offset": "CA7CFCE",
+          "on": "E96DEC120D9090",
+          "off": "F0410FB1540C08"
         }
       ]
     },
@@ -27,30 +61,30 @@
       "type": "checkbox",
       "memory": [
         {
-          "offset": "19B6C220",
-          "on": "41817C06404933FA3A750641B8F00000004589440644E9050166F1",
-          "off": "41817C06404933FA3A750641B8F00000004589440644E9050166F1"
+          "offset": "19BABBA0",
+          "on": "41B8F00000004589440644E9B0CF5FF1",
+          "off": "41B8F00000004589440644E9B0CF5FF1"
         },
         {
-          "offset": "B1CC33B",
-          "on": "E9E0FE990E",
+          "offset": "B1A8B5B",
+          "on": "E94030A00E",
           "off": "4589440644"
         }
       ]
     },
     {
       "name": "Items/Ruby 999",
-      "hint": null,
+      "hint": "Using items sets count to 999. Warning: disable this cheat if you need to pick up items to progress. Visual glitch on hearts and magic bars (does not affect actual values)",
       "type": "checkbox",
       "memory": [
         {
-          "offset": "19B6C240",
-          "on": "B9E703000041894C041CE9794E17EB",
-          "off": "B9E703000041894C041CE9794E17EB"
+          "offset": "19BABBB0",
+          "on": "B9E703000041894C041CE9291D11EB",
+          "off": "B9E703000041894C041CE9291D11EB"
         },
         {
-          "offset": "4CE10C3",
-          "on": "E978B1E814",
+          "offset": "4CBD8E3",
+          "on": "E9C8E2EE14",
           "off": "41894C041C"
         }
       ]

@@ -122,6 +122,9 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-24 | UPDATE | PPSA03388 | 01.005.400 | [Atlas Fallen: Reign of Sand](https://hencheats.vercel.app/game/PPSA03388/01.005.400) |
+| 2026-12-24 | UPDATE | PPSA30490 | 01.000.000 | [Asterix & Obelix - Mission Babylon](https://hencheats.vercel.app/game/PPSA30490/01.000.000) |
+| 2026-12-24 | UPDATE | PPSA93339 | 01.000.000 | [The Legend of Zelda: Ocarina of Time](https://hencheats.vercel.app/game/PPSA93339/01.000.000) |
 | 2026-12-23 | ADDED | PPSA28625 | 01.100.000 | [Harvest Moon: Home Sweet Home Special Edition](https://hencheats.vercel.app/game/PPSA28625/01.100.000) |
 | 2026-12-22 | ADDED | CUSA54473 | 01.03 | [Ninja Gaiden: Ragebound](https://hencheats.vercel.app/game/CUSA54473/01.03) |
 | 2026-12-22 | ADDED | PPSA26893 | 01.400.000 | [SpongeBob SquarePants: Titans of the Tide](https://hencheats.vercel.app/game/PPSA26893/01.400.000) |

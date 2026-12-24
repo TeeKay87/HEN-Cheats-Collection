@@ -1,0 +1,711 @@
+{
+  "name": "Asterix & Obelix - Mission Babylon",
+  "id": "PPSA30490",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Protects Asterix and Obelix from normal hits. Scripted deaths can still happen.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x949CB1",
+          "on": "488B87400100004885C07434EB1290",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x949CD1",
+          "on": "83782801771AC39090909090909090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x949CF1",
+          "on": "554889E54157E9EA0A000090909090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x94A7E0",
+          "on": "E9CCF4FFFF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Health",
+      "type": "checkbox",
+      "description": "Start each level with six hearts. Enable before loading the level.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x996117",
+          "on": "B8060000009090909090909090",
+          "off": "C4E3790AC009C5FA2CC083C003",
+          "expected": "C4E3790AC009C5FA2CC083C003",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Lives",
+      "type": "checkbox",
+      "description": "Keep your lives when you die.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98D230",
+          "on": "909090",
+          "off": "FF4F34",
+          "expected": "FF4F34",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Fall Damage",
+      "type": "checkbox",
+      "description": "Take no damage from falls.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8E9330",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Crush Damage",
+      "type": "checkbox",
+      "description": "Prevents crush damage. Moving platforms can still trap you.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8E5F10",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Darkness Damage",
+      "type": "checkbox",
+      "description": "Stay safe in the dark without a torch.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9CC950",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Potion Debuffs",
+      "type": "checkbox",
+      "description": "Prevents potion effects like slower movement and reversed controls.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9FEAD0",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill - AI",
+      "type": "checkbox",
+      "description": "Defeat AI characters in one hit. Can also affect allies and bosses.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9E6871",
+          "on": "488B83400100004885C07454EB0290",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E6881",
+          "on": "83782802754A83782C017544EB0290",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E6891",
+          "on": "660F7EC085C07E38F30F5F4320EB31",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E68D1",
+          "on": "F30F1145CCC3909090909090909090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x94A98C",
+          "on": "E8E0BE0900",
+          "off": "C5FA1145CC",
+          "expected": "C5FA1145CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Bypass Enemy Shields",
+      "type": "checkbox",
+      "description": "Hit shielded enemies without being blocked or parried.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9D0860",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x9D08B0",
+          "on": "31C0C3",
+          "off": "B001C3",
+          "expected": "B001C3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "type": "checkbox",
+      "description": "Fire without using ammo on weapons that need it.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x958CF4",
+          "on": "909090",
+          "off": "294364",
+          "expected": "294364",
+          "absolute": false
+        },
+        {
+          "offset": "0x95DA00",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "Press Jump again in midair to keep jumping.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FD6BD",
+          "on": "909090909090",
+          "off": "FF8B58010000",
+          "expected": "FF8B58010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8FCAF5",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x8FCB71",
+          "on": "EB0D",
+          "off": "740D",
+          "expected": "740D",
+          "absolute": false
+        },
+        {
+          "offset": "0x8FAFB1",
+          "on": "83F80375E9",
+          "off": "83F80474E9",
+          "expected": "83F80474E9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Jump Height x2",
+      "type": "checkbox",
+      "description": "Jump twice as high.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FEF21",
+          "on": "F30F108308010000F30F58C0C39090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8FD868",
+          "on": "E8B4160000909090",
+          "off": "C5FA108308010000",
+          "expected": "C5FA108308010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x2",
+      "type": "checkbox",
+      "description": "Move twice as fast. May also speed up enemies.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8F7691",
+          "on": "F30F108B04010000F30F58C9C39090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8F6DB5",
+          "on": "E8D7080000909090",
+          "off": "C5FA108B04010000",
+          "expected": "C5FA108B04010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Dashes",
+      "type": "checkbox",
+      "description": "Dash repeatedly without running out of charges.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8E6908",
+          "on": "909090909090",
+          "off": "FF8B30010000",
+          "expected": "FF8B30010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Dash Cooldown",
+      "type": "checkbox",
+      "description": "Dash again without waiting for the cooldown.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8E68E0",
+          "on": "9090909090909090",
+          "off": "C5FA588324010000",
+          "expected": "C5FA588324010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8E7A2A",
+          "on": "0F57C99090909090",
+          "off": "C5FA108B24010000",
+          "expected": "C5FA108B24010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Invincible While Dashing",
+      "type": "checkbox",
+      "description": "Avoid damage while dashing. Turn on or off while standing still.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8E6915",
+          "on": "9090",
+          "off": "751D",
+          "expected": "751D",
+          "absolute": false
+        },
+        {
+          "offset": "0x8E6BED",
+          "on": "9090",
+          "off": "751D",
+          "expected": "751D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Chariot - Rapid Fire",
+      "type": "checkbox",
+      "description": "Fire Asterix's bow again without waiting between shots.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D6DEA",
+          "on": "0F57C09090909090",
+          "off": "C5FA108398010000",
+          "expected": "C5FA108398010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Chariot - No Damage",
+      "type": "checkbox",
+      "description": "Protects you from damage and instant death during the chariot chase.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D7D80",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D7B70",
+          "on": "C3909090",
+          "off": "488B7F68",
+          "expected": "488B7F68",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Chariot - Speed x2",
+      "type": "checkbox",
+      "description": "Doubles Obelix's running speed. Enable before the chase.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D7B61",
+          "on": "F30F108310010000F30F58C0C39090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D7751",
+          "on": "E80B040000909090",
+          "off": "C5FA108310010000",
+          "expected": "C5FA108310010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmets x10",
+      "type": "checkbox",
+      "description": "Get ten times as many helmets from pickups.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98F4A1",
+          "on": "6B4B280A014848C390909090909090",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x98F50C",
+          "on": "E890FFFFFF90",
+          "off": "8B4B28014848",
+          "expected": "8B4B28014848",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Helmet Loss",
+      "type": "checkbox",
+      "description": "Keep your helmets when you would normally lose them.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98EEAF",
+          "on": "90909090",
+          "off": "41295E48",
+          "expected": "41295E48",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Level Helmets on Save",
+      "type": "checkbox",
+      "description": "Permanently saves the maximum helmet count for the level when you finish it.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x98E3BC",
+          "on": "90909090",
+          "off": "410F4CF4",
+          "expected": "410F4CF4",
+          "absolute": false
+        },
+        {
+          "offset": "0x98E3C3",
+          "on": "90909090",
+          "off": "410F48F5",
+          "expected": "410F48F5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Tablets",
+      "type": "checkbox",
+      "description": "Counts all 18 tablets as collected. May affect saves and trophies.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EB620",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x9EB8E0",
+          "on": "6A1258C3",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Laurel Wreaths",
+      "type": "checkbox",
+      "description": "Counts all 54 laurel wreaths as collected. May affect saves and trophies.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EBA20",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x9EBCE0",
+          "on": "6A3658C3",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Half Hearts",
+      "type": "checkbox",
+      "description": "Counts all six half hearts as collected. Reload the level to gain the extra health.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EBE20",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Parth Timer",
+      "type": "checkbox",
+      "description": "Stops the challenge clock. Hits still add time. May affect saved records.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x997241",
+          "on": "9090909090909090",
+          "off": "C5FA1183C8010000",
+          "expected": "C5FA1183C8010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Parth Hit Penalty",
+      "type": "checkbox",
+      "description": "Taking damage no longer adds time to your challenge.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x99D853",
+          "on": "0F57C09090",
+          "off": "C5FA104064",
+          "expected": "C5FA104064",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Extended Parth Time Limit",
+      "type": "checkbox",
+      "description": "Gives you an hour to beat each challenge in solo or co-op.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4BFC00",
+          "on": "B800006145660F6EC0C390",
+          "off": "554889E553504889FB31FF",
+          "expected": "554889E553504889FB31FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Skins",
+      "type": "checkbox",
+      "description": "Makes every outfit available. Reopen the outfit menu.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EC7C0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Levels Completed",
+      "type": "checkbox",
+      "description": "Counts all normal levels as complete. May affect saves and trophies.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EC150",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Parth Challenges Completed",
+      "type": "checkbox",
+      "description": "Counts all Parth challenges as complete. May affect saves and trophies.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EC2E0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mark Cinematics as Seen",
+      "type": "checkbox",
+      "description": "Marks cutscenes as watched while enabled. Some may be skipped.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9EC9B0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Temporary Level Menu",
+      "type": "checkbox",
+      "description": "[Experimental] Opens the level menu after certain stages. Turn off before leaving the menu.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42B638",
+          "on": "EB33",
+          "off": "7533",
+          "expected": "7533",
+          "absolute": false
+        },
+        {
+          "offset": "0x439D5C",
+          "on": "EB33",
+          "off": "7533",
+          "expected": "7533",
+          "absolute": false
+        },
+        {
+          "offset": "0x43C74C",
+          "on": "EB33",
+          "off": "7533",
+          "expected": "7533",
+          "absolute": false
+        },
+        {
+          "offset": "0x44526C",
+          "on": "EB33",
+          "off": "7533",
+          "expected": "7533",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Controller Debug Display",
+      "type": "checkbox",
+      "description": "[Experimental] Shows connected controllers on screen.",
+      "module_name": "Il2cppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x871842",
+          "on": "9090",
+          "off": "757E",
+          "expected": "757E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Delta Time",
+      "type": "checkbox",
+      "description": "[Experimental] Speeds up parts of the game. Menus and movement may also run faster.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x52D9D1",
+          "on": "F30F58C0C3",
+          "off": "C3CCCCCCCC",
+          "expected": "C3CCCCCCCC",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

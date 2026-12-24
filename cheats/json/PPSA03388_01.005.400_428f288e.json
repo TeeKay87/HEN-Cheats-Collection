@@ -1,0 +1,25 @@
+{
+  "name": "Atlas Fallen: Reign of Sand",
+  "id": "PPSA03388",
+  "version": "01.005.400",
+  "process": "eboot.bin",
+  "credits": [
+    "ToKaMaK0 / Codex"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Air Jumps / Бесконечные прыжки в воздухе",
+      "hint": "Classic 118886 only. Press X again in midair for each extra jump. / Только Classic 118886. Для каждого нового прыжка в воздухе нажимай крестик ещё раз.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "0x30AC145",
+          "on": "0F8513000000",
+          "off": "0F85AE000000",
+          "section": 0,
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}
