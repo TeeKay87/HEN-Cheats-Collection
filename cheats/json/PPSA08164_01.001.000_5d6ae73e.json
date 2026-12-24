@@ -1,0 +1,1322 @@
+{
+  "name": "Asterix & Obelix XXL 2",
+  "id": "PPSA08164",
+  "version": "01.001.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Health & Shields]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E810F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Keeps your hearts from draining when hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B762F",
+          "on": "90909090",
+          "off": "41894F5C",
+          "expected": "41894F5C",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B77C4",
+          "on": "9090909090",
+          "off": "41894C245C",
+          "expected": "41894C245C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Shields",
+      "type": "checkbox",
+      "description": "Keeps your existing shields from breaking.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B7626",
+          "on": "90909090",
+          "off": "41897F60",
+          "expected": "41897F60",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B77BA",
+          "on": "9090909090",
+          "off": "41897C2460",
+          "expected": "41897C2460",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "[Experimental] Skips normal damage and its hit effects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B75BA",
+          "on": "31F6",
+          "off": "85F6",
+          "expected": "85F6",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B773B",
+          "on": "31F6",
+          "off": "85F6",
+          "expected": "85F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Half Damage",
+      "type": "checkbox",
+      "description": "Reduces incoming damage to half. Choose one damage setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B75F2",
+          "on": "0FB6DBC1EB01909090909090909090909090909090909090909090",
+          "off": "E82924E2FF83F802740885C0750DB301EB090FB6C38D5C4001D1EB",
+          "expected": "E82924E2FF83F802740885C0750DB301EB090FB6C38D5C4001D1EB",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7778",
+          "on": "0FB6DBC1EB01909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "E8A322E2FF83F802741485C075190FB6C34584FFBB010000000F45D8EB090FB6C38D5C4001D1EB",
+          "expected": "E8A322E2FF83F802741485C075190FB6C34584FFBB010000000F45D8EB090FB6C38D5C4001D1EB",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Quarter Damage",
+      "type": "checkbox",
+      "description": "Reduces incoming damage to a quarter. Choose one damage setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B75F2",
+          "on": "0FB6DBC1EB02909090909090909090909090909090909090909090",
+          "off": "E82924E2FF83F802740885C0750DB301EB090FB6C38D5C4001D1EB",
+          "expected": "E82924E2FF83F802740885C0750DB301EB090FB6C38D5C4001D1EB",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7778",
+          "on": "0FB6DBC1EB02909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "E8A322E2FF83F802741485C075190FB6C34584FFBB010000000F45D8EB090FB6C38D5C4001D1EB",
+          "expected": "E8A322E2FF83F802741485C075190FB6C34584FFBB010000000F45D8EB090FB6C38D5C4001D1EB",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Health on Pickup",
+      "type": "checkbox",
+      "description": "One health pickup restores all hearts.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B78F1",
+          "on": "909090",
+          "off": "0F43C1",
+          "expected": "0F43C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Shields on Pickup",
+      "type": "checkbox",
+      "description": "One shield pickup fills all three shields.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B796E",
+          "on": "909090",
+          "off": "0F42D1",
+          "expected": "0F42D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Health on Respawn",
+      "type": "checkbox",
+      "description": "Restores all unlocked hearts when you respawn.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8ADF63",
+          "on": "EB20",
+          "off": "85C0",
+          "expected": "85C0",
+          "absolute": false
+        },
+        {
+          "offset": "0x8AE16F",
+          "on": "EB20",
+          "off": "85C0",
+          "expected": "85C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Shields on Respawn",
+      "type": "checkbox",
+      "description": "Gives you three shields when you respawn.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8ADF54",
+          "on": "41BD0C00000090",
+          "off": "448BA8D4010000",
+          "expected": "448BA8D4010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8AE160",
+          "on": "41BF0C00000090",
+          "off": "448BB8D4010000",
+          "expected": "448BB8D4010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Magic Potion]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E8E4F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magic Potion",
+      "type": "checkbox",
+      "description": "Freezes the potion timer after you drink it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6F34B6",
+          "on": "C5F857C090",
+          "off": "C5FA104620",
+          "expected": "C5FA104620",
+          "absolute": false
+        },
+        {
+          "offset": "0x6F4730",
+          "on": "C5F857C09090",
+          "off": "C4C17A104620",
+          "expected": "C4C17A104620",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Potion Cooldown",
+      "type": "checkbox",
+      "description": "[Experimental] Lets you use another potion as soon as the effect ends.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6F25F1",
+          "on": "9090",
+          "off": "721B",
+          "expected": "721B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Roman Helmets]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E8F6F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Helmets on Pickup",
+      "type": "checkbox",
+      "description": "Collect a helmet to reach 999,999.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B79F0",
+          "on": "909090",
+          "off": "0F42D1",
+          "expected": "0F42D1",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7B53",
+          "on": "909090",
+          "off": "0F42CA",
+          "expected": "0F42CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7A5F",
+          "on": "909090",
+          "off": "0F42CE",
+          "expected": "0F42CE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Helmet Loss",
+      "type": "checkbox",
+      "description": "Prevents helmet deductions outside the shop.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B7CEF",
+          "on": "9090",
+          "off": "29D1",
+          "expected": "29D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Helmets",
+      "type": "checkbox",
+      "description": "Keeps your balance when spending or losing helmets. You still need enough to buy.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B7AC9",
+          "on": "9090",
+          "off": "29F1",
+          "expected": "29F1",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7CF1",
+          "on": "909090",
+          "off": "894868",
+          "expected": "894868",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E8FE0",
+          "on": "39C1",
+          "off": "29C1",
+          "expected": "29C1",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E91CE",
+          "on": "39C1",
+          "off": "29C1",
+          "expected": "29C1",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E9813",
+          "on": "39C1",
+          "off": "29C1",
+          "expected": "29C1",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E9C75",
+          "on": "39C1",
+          "off": "29C1",
+          "expected": "29C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Pickups x2",
+      "type": "checkbox",
+      "description": "Multiplies normal and mega helmet pickups by 2. Choose one pickup rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B79D1",
+          "on": "0FB7486485C97502FFC16BC90290909090",
+          "off": "8B4864BA010000006685C90F45D10FB7CA",
+          "expected": "8B4864BA010000006685C90F45D10FB7CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7B31",
+          "on": "0FB7506485D27502FFC269D21400000090909090",
+          "off": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "expected": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Pickups x5",
+      "type": "checkbox",
+      "description": "Multiplies normal and mega helmet pickups by 5. Choose one pickup rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B79D1",
+          "on": "0FB7486485C97502FFC16BC90590909090",
+          "off": "8B4864BA010000006685C90F45D10FB7CA",
+          "expected": "8B4864BA010000006685C90F45D10FB7CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7B31",
+          "on": "0FB7506485D27502FFC269D23200000090909090",
+          "off": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "expected": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Pickups x10",
+      "type": "checkbox",
+      "description": "Multiplies normal and mega helmet pickups by 10. Choose one pickup rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B79D1",
+          "on": "0FB7486485C97502FFC16BC90A90909090",
+          "off": "8B4864BA010000006685C90F45D10FB7CA",
+          "expected": "8B4864BA010000006685C90F45D10FB7CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7B31",
+          "on": "0FB7506485D27502FFC269D26400000090909090",
+          "off": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "expected": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Pickups x100",
+      "type": "checkbox",
+      "description": "Multiplies normal and mega helmet pickups by 100. Choose one pickup rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B79D1",
+          "on": "0FB7486485C97502FFC16BC96490909090",
+          "off": "8B4864BA010000006685C90F45D10FB7CA",
+          "expected": "8B4864BA010000006685C90F45D10FB7CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x8B7B31",
+          "on": "0FB7506485D27502FFC269D2E803000090909090",
+          "off": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "expected": "0FB748648D140985C98D0C92BA0A0000000F45D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Multiplier on Pickup",
+      "type": "checkbox",
+      "description": "One multiplier bonus gives you x9.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8B7BD2",
+          "on": "909090",
+          "off": "0F42CA",
+          "expected": "0F42CA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Helmet Multiplier",
+      "type": "checkbox",
+      "description": "Keeps the current multiplier from expiring.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8A798C",
+          "on": "909090909090",
+          "off": "66C740640000",
+          "expected": "66C740640000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8A79A9",
+          "on": "909090909090",
+          "off": "66C740640000",
+          "expected": "66C740640000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8AA368",
+          "on": "909090909090",
+          "off": "66C740640000",
+          "expected": "66C740640000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Start with x9 Multiplier",
+      "type": "checkbox",
+      "description": "Starts you at x9 when loading or respawning.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8ADA69",
+          "on": "66C741640900",
+          "off": "66C741640000",
+          "expected": "66C741640000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8ADF40",
+          "on": "6641C74424640900",
+          "off": "6641C74424640000",
+          "expected": "6641C74424640000",
+          "absolute": false
+        },
+        {
+          "offset": "0x8AE14E",
+          "on": "66C747640900",
+          "off": "66C747640000",
+          "expected": "66C747640000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Shop]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EA39F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Consumables",
+      "type": "checkbox",
+      "description": "Buy consumables for free. The shop may still show the price.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E8FD6",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Fighting Techniques",
+      "type": "checkbox",
+      "description": "Buy fighting techniques for free. The shop may still show the price.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E91B6",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Upgrades",
+      "type": "checkbox",
+      "description": "Buy upgrades for free. The shop may still show the price.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E97FB",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Figurines",
+      "type": "checkbox",
+      "description": "Buy figurines for free. The shop may still show the price.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E9C6B",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox",
+      "description": "Buy all shop items for free. Use instead of the four individual options.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8282A9",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E8FD6",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E91B6",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E97FB",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E9C6B",
+          "on": "31C090",
+          "off": "FF5040",
+          "expected": "FF5040",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Technique Requirements",
+      "type": "checkbox",
+      "description": "Buy techniques without owning the previous one.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828526",
+          "on": "B0019090909090",
+          "off": "8A840160010000",
+          "expected": "8A840160010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x82D600",
+          "on": "9090",
+          "off": "7514",
+          "expected": "7514",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Upgrade Requirements",
+      "type": "checkbox",
+      "description": "Buy upgrades without owning the previous one.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8285DC",
+          "on": "B0019090909090",
+          "off": "8A84016D010000",
+          "expected": "8A84016D010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x82D584",
+          "on": "909090909090",
+          "off": "0F858C000000",
+          "expected": "0F858C000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Skills & Upgrades]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EB65F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All 13 Techniques",
+      "type": "checkbox",
+      "description": "[Experimental] Open the techniques shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x82842D",
+          "on": "488BBD48FFFFFF4881C760010000B90D000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "expected": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Potion Techniques",
+      "type": "checkbox",
+      "description": "[Experimental] Open the techniques shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x82842D",
+          "on": "488BBD48FFFFFF4881C760010000B903000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "expected": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Fighting Techniques",
+      "type": "checkbox",
+      "description": "[Experimental] Open the techniques shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x82842D",
+          "on": "488BBD48FFFFFF4881C763010000B90A000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "expected": "488D15F07B5600488D0DADF55600BF0D00000089DE4531C0C6855BFFFFFF01E88F7180FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All 8 Upgrades",
+      "type": "checkbox",
+      "description": "[Experimental] Open the upgrades shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828538",
+          "on": "488BBD48FFFFFF4881C76D010000B908000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "expected": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Health Upgrades",
+      "type": "checkbox",
+      "description": "[Experimental] Open the upgrades shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828538",
+          "on": "488BBD48FFFFFF4881C76D010000B903000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "expected": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Fury Upgrades",
+      "type": "checkbox",
+      "description": "[Experimental] Open the upgrades shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828538",
+          "on": "488BBD48FFFFFF4881C770010000B903000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "expected": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Health Drops",
+      "type": "checkbox",
+      "description": "[Experimental] Open the upgrades shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828538",
+          "on": "488BBD48FFFFFF4881C773010000B901000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "expected": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Enhanced Stun",
+      "type": "checkbox",
+      "description": "[Experimental] Open the upgrades shop tab and reload after saving. Choose one unlock per tab.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x828538",
+          "on": "488BBD48FFFFFF4881C774010000B901000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "expected": "488D15E57A5600488D0DA2F45600BF0800000089DE4531C0C6855BFFFFFF01E8847080FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Collections & Challenges]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EB6AF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All 23 Figurines",
+      "type": "checkbox",
+      "description": "[Experimental] Open the figurines shop tab and reload after saving. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x8285EB",
+          "on": "488BBD48FFFFFF4881C775010000B917000000B001F3AAC6855BFFFFFF01909090909090",
+          "off": "488D15327A5600488D0DEFF35600BF1700000089DE4531C0C6855BFFFFFF01E8D16F80FF",
+          "expected": "488D15327A5600488D0DEFF35600BF1700000089DE4531C0C6855BFFFFFF01E8D16F80FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All 24 Postcards",
+      "type": "checkbox",
+      "description": "[Experimental] Open Progression to mark the postcards as owned. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EF67B",
+          "on": "41C60400019090",
+          "off": "41803C000074BE",
+          "expected": "41803C000074BE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Collect All 30 Diamond Helmets",
+      "type": "checkbox",
+      "description": "[Experimental] Open Progression to mark the diamond helmets as collected. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EF6C0",
+          "on": "C64020019090",
+          "off": "8078200074EA",
+          "expected": "8078200074EA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Gold Rank All 12 Challenges",
+      "type": "checkbox",
+      "description": "[Experimental] Marks all three medals when challenge data loads. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E5F05",
+          "on": "41C6442420019090",
+          "off": "4531C0E8D39694FF",
+          "expected": "4531C0E8D39694FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E5FD8",
+          "on": "41C6442420019090",
+          "off": "4531C0E8009694FF",
+          "expected": "4531C0E8009694FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x6E5D68",
+          "on": "41C6442420019090",
+          "off": "4531C0E8709894FF",
+          "expected": "4531C0E8709894FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Challenge Rules & Rewards]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EBD1F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Three Kills for Gold",
+      "type": "checkbox",
+      "description": "[Experimental] Sets medal targets to 1, 2 and 3 Romans. Restart the game to clear.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EC85C",
+          "on": "4989F631DBB801000000898250010000FFC0898254010000FFC08982580100009090",
+          "off": "488D15C1376A00488D0D7EB16A00BF030000004989F631DB31F64531C0E8622D94FF",
+          "expected": "488D15C1376A00488D0D7EB16A00BF030000004989F631DB31F64531C0E8622D94FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Repeat Rewards",
+      "type": "checkbox",
+      "description": "Earn the full helmet reward when repeating a medal. Choose one reward option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE5D7",
+          "on": "89C190",
+          "off": "0F4FC8",
+          "expected": "0F4FC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Challenge Rewards x2",
+      "type": "checkbox",
+      "description": "Earn 2 times the base medal reward. Choose one reward option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE5BA",
+          "on": "416B8C9C5C010000029090909090909090909090909090909090909090909090",
+          "off": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "expected": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Challenge Rewards x5",
+      "type": "checkbox",
+      "description": "Earn 5 times the base medal reward. Choose one reward option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE5BA",
+          "on": "416B8C9C5C010000059090909090909090909090909090909090909090909090",
+          "off": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "expected": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Challenge Rewards x10",
+      "type": "checkbox",
+      "description": "Earn 10 times the base medal reward. Choose one reward option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE5BA",
+          "on": "416B8C9C5C0100000A9090909090909090909090909090909090909090909090",
+          "off": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "expected": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Challenge Reward",
+      "type": "checkbox",
+      "description": "Sets the medal payout to 999,999. Choose one reward option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE5BA",
+          "on": "B93F420F00909090909090909090909090909090909090909090909090909090",
+          "off": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "expected": "418B849C5C0100004439FBC4E1FA2AC0C5FA5905FABD6700C4E1FA2CC80F4FC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Challenge Payout",
+      "type": "checkbox",
+      "description": "Pays the remaining helmet reward immediately.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EE608",
+          "on": "8B4720909090909090909090909090909090909090909090909090909090909090",
+          "off": "8B4720C4E1F22AC8C5F259C8C5EA5CC0C5E857D2C5FA59C2C5FA58C1C4E1FA2CC0",
+          "expected": "8B4720C4E1F22AC8C5F259C8C5EA5CC0C5E857D2C5FA59C2C5FA58C1C4E1FA2CC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Fast Travel & Debug]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EBF1F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enable Built-in Cheats",
+      "type": "checkbox",
+      "description": "[Experimental] Enables the built-in cheat shortcuts and extra travel options.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x367810",
+          "on": "B00190909090",
+          "off": "8A8709050000",
+          "expected": "8A8709050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Hidden Travel Levels",
+      "type": "checkbox",
+      "description": "[Experimental] Lists hidden stages in Fast Travel. Some destinations may be unfinished.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x83034B",
+          "on": "909090909090909090909090",
+          "off": "4C89F731F631D2E8F99BADFF",
+          "expected": "4C89F731F631D2E8F99BADFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x8311D4",
+          "on": "9090",
+          "off": "75DA",
+          "expected": "75DA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Debug Spawn Points",
+      "type": "checkbox",
+      "description": "[Experimental] Adds extra spawn points to Fast Travel.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x82E1E7",
+          "on": "909090909090",
+          "off": "0F84EB050000",
+          "expected": "0F84EB050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Fast Travel Points",
+      "type": "checkbox",
+      "description": "[Experimental] Allows travel to undiscovered destinations. May skip story events.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x82DE66",
+          "on": "909090909090",
+          "off": "0F84FE020000",
+          "expected": "0F84FE020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x82DF15",
+          "on": "B001909090",
+          "off": "E886AFEBFF",
+          "expected": "E886AFEBFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Difficulty & Movement]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EF5BF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Easy Difficulty",
+      "type": "checkbox",
+      "description": "Uses easy gameplay rules. Choose one difficulty.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6D9A2E",
+          "on": "B80000000090",
+          "off": "8B8008080000",
+          "expected": "8B8008080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Normal Difficulty",
+      "type": "checkbox",
+      "description": "Uses normal gameplay rules. Choose one difficulty.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6D9A2E",
+          "on": "B80100000090",
+          "off": "8B8008080000",
+          "expected": "8B8008080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Hard Difficulty",
+      "type": "checkbox",
+      "description": "Uses hard gameplay rules. Choose one difficulty.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6D9A2E",
+          "on": "B80200000090",
+          "off": "8B8008080000",
+          "expected": "8B8008080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x0.5",
+      "type": "checkbox",
+      "description": "[Experimental] Changes movement speed. Choose one speed setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E2BF0",
+          "on": "C5FA1005084A6800",
+          "off": "C5FA1087F4080000",
+          "expected": "C5FA1087F4080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x1.5",
+      "type": "checkbox",
+      "description": "[Experimental] Changes movement speed. Choose one speed setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E2BF0",
+          "on": "C5FA100578786800",
+          "off": "C5FA1087F4080000",
+          "expected": "C5FA1087F4080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x2",
+      "type": "checkbox",
+      "description": "[Experimental] Changes movement speed. Choose one speed setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E2BF0",
+          "on": "C5FA10058C4A6800",
+          "off": "C5FA1087F4080000",
+          "expected": "C5FA1087F4080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x3",
+      "type": "checkbox",
+      "description": "[Experimental] Changes movement speed. Choose one speed setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6E2BF0",
+          "on": "C5FA100558516800",
+          "off": "C5FA1087F4080000",
+          "expected": "C5FA1087F4080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat Statistics]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6F4AEF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Romans Defeated - 2,500",
+      "type": "checkbox",
+      "description": "Defeat one Roman to set the counter to 2,500. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6ECCF6",
+          "on": "B8C4090000909090",
+          "off": "8B8330010000FFC0",
+          "expected": "8B8330010000FFC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Romans Thrown at Targets - 100",
+      "type": "checkbox",
+      "description": "Throw a Roman at a target to set the counter to 100. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6EF4F9",
+          "on": "B864000000909090",
+          "off": "8B8334010000FFC0",
+          "expected": "8B8334010000FFC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Potion Kills - 100",
+      "type": "checkbox",
+      "description": "Defeat a Roman while using a potion to set the counter to 100. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6ECD5B",
+          "on": "B864000000909090",
+          "off": "8B8338010000FFC0",
+          "expected": "8B8338010000FFC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fury Kills - 30",
+      "type": "checkbox",
+      "description": "Defeat a Roman in Fury mode to set the counter to 30. May persist.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6ECD92",
+          "on": "B81E000000909090",
+          "off": "8B8360010000FFC0",
+          "expected": "8B8360010000FFC0",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

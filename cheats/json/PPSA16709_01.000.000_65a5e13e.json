@@ -1,0 +1,3729 @@
+{
+  "name": "Asterix & Obelix: Heroes",
+  "id": "PPSA16709",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Battle Results]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4327A1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Win",
+      "type": "checkbox",
+      "description": "Win at the next battle check while a hero is standing.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4226DA",
+          "on": "31C0909090",
+          "off": "E841000000",
+          "expected": "E841000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Defeat",
+      "type": "checkbox",
+      "description": "Lose at the next battle check. Turn off Instant Win first.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4226C8",
+          "on": "31C0909090",
+          "off": "E853000000",
+          "expected": "E853000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Health & Defense]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x433591",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Protect heroes from damage and motivation loss in battle.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4353C1",
+          "on": "807F3C000F84B6660000E9511C0000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x437021",
+          "on": "85F6790231F6E9554A0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x43BA81",
+          "on": "448945A4894DACE9B2F53000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B038",
+          "on": "E984A3CEFF9090",
+          "off": "448945A4894DAC",
+          "expected": "448945A4894DAC",
+          "absolute": false
+        },
+        {
+          "offset": "0x43DB91",
+          "on": "807F3C000F84E6530000E9813E0000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x441A21",
+          "on": "85F6790231F6E955150000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x442F81",
+          "on": "89F34989FCE9F5EB2F00",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x741B7B",
+          "on": "E911C0CFFF",
+          "off": "89F34989FC",
+          "expected": "89F34989FC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Heroes take no damage. Armor stays intact.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x443ED1",
+          "on": "807F3C000F84C6E20000E9B1AC0000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x44EB91",
+          "on": "85F6790231F6E905360000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4521A1",
+          "on": "554889E54157E97A8E2F00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B020",
+          "on": "E9AC8ECFFF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Healing x5",
+      "type": "checkbox",
+      "description": "Heroes recover five times as much health.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4539A1",
+          "on": "807F3C000F84E60C0000E9610B0000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x454511",
+          "on": "85F67E036BF605E974010000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x454691",
+          "on": "415641554154E990692F00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B026",
+          "on": "E97689D0FF90",
+          "off": "415641554154",
+          "expected": "415641554154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Armor",
+      "type": "checkbox",
+      "description": "Heroes keep armor when hit and between turns.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x456681",
+          "on": "807F3C000F8486090000E9A1050000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x456C31",
+          "on": "85F6790231F6E9D5030000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x457011",
+          "on": "554889E54157E9DA3B2F00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74ABF0",
+          "on": "E98CBAD0FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Armor Between Turns",
+      "type": "checkbox",
+      "description": "Heroes carry remaining armor into their next turn.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x458511",
+          "on": "41807F3C00E9261C0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x45A141",
+          "on": "0F85A2202F00E945680000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x460991",
+          "on": "31F6412B7734E945B82E00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74C1DB",
+          "on": "E931C3D0FF90",
+          "off": "31F6412B7734",
+          "expected": "31F6412B7734",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Armor Gain x5",
+      "type": "checkbox",
+      "description": "Heroes gain five times as much armor.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x460A01",
+          "on": "807F3C000F84A63B0000E971070000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x461181",
+          "on": "85F67E036BF605E924340000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4645B1",
+          "on": "4156415453E940662E00",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x74ABF6",
+          "on": "E9065ED1FF",
+          "off": "4156415453",
+          "expected": "4156415453",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Half Damage Taken",
+      "type": "checkbox",
+      "description": "Halve incoming damage to heroes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4650A1",
+          "on": "41807F3C00E9A6250000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x467651",
+          "on": "0F845A070000E9A5050000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x467C01",
+          "on": "85DB7902D1FBE9A5010000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x467DB1",
+          "on": "458B672C85DBE9AB332E00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B161",
+          "on": "E93B9FD1FF90",
+          "off": "458B672C85DB",
+          "expected": "458B672C85DB",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Map Health Loss",
+      "type": "checkbox",
+      "description": "Prevent health loss while traveling.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x46B8A1",
+          "on": "85F6790231F6E945470000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x46FFF1",
+          "on": "554889E54156E9BAB30100",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x48B3B0",
+          "on": "E9EC04FEFF90",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Attack & Enemies]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4725C1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Critical Hit",
+      "type": "checkbox",
+      "description": "[Experimental] Set hero critical chance to 100% when motivation is applied.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x476501",
+          "on": "41C7453400000000E9330F0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x477441",
+          "on": "84C0740541C6455064E9D1272D00",
+          "off": "6666666666662E0F1F8400000000",
+          "expected": "6666666666662E0F1F8400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x749C18",
+          "on": "E9E4C8D2FF909090",
+          "off": "41C7453400000000",
+          "expected": "41C7453400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x477B81",
+          "on": "41C7463400000000E9030F0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x478A91",
+          "on": "84C0740541C6465064E9791B2D00",
+          "off": "6666666666662E0F1F8400000000",
+          "expected": "6666666666662E0F1F8400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74A610",
+          "on": "E96CD5D2FF909090",
+          "off": "41C7463400000000",
+          "expected": "41C7463400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4796E1",
+          "on": "48C1E920807B3C00E993540000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x47EB81",
+          "on": "7402B164E9D7070000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x47F361",
+          "on": "480FBAE028E9A3C82C00",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x74BC05",
+          "on": "E9D7DAD2FF90909090",
+          "off": "48C1E920480FBAE028",
+          "expected": "48C1E920480FBAE028",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heroes Act First",
+      "type": "checkbox",
+      "description": "Give heroes a large initiative bonus each round.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x47F7D1",
+          "on": "8B7860807E3C00E9F4360000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x482ED1",
+          "on": "7405BFE80300008B7620E96802FAFF",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x423142",
+          "on": "E98AC6050090",
+          "off": "8B78608B7620",
+          "expected": "8B78608B7620",
+          "absolute": false
+        },
+        {
+          "offset": "0x483001",
+          "on": "8B7860807E3C00E9844B0000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x487B91",
+          "on": "7405BFE80300008B7620E9F8B5F9FF",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x423192",
+          "on": "E96AFE050090",
+          "off": "8B78608B7620",
+          "expected": "8B78608B7620",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "type": "checkbox",
+      "description": "Deal overwhelming damage to enemies on hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x48CE61",
+          "on": "807F3C000F8516290000E901260000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x48F471",
+          "on": "85F67905BE6079FEFFE902030000",
+          "off": "6666666666662E0F1F8400000000",
+          "expected": "6666666666662E0F1F8400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x48F781",
+          "on": "89F34989FFE9BFB82B00",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B045",
+          "on": "E9171ED4FF",
+          "off": "89F34989FF",
+          "expected": "89F34989FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Damage x5",
+      "type": "checkbox",
+      "description": "Multiply damage dealt to enemies by five.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x49CBC1",
+          "on": "41807F3C00E906B50000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x4A80D1",
+          "on": "0F85EA070000E9F5030000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4A84D1",
+          "on": "6BDB05E9E8030000",
+          "off": "6666666666662E0F",
+          "expected": "6666666666662E0F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4A88C1",
+          "on": "4584F6E9E8030000",
+          "off": "6666666666662E0F",
+          "expected": "6666666666662E0F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4A8CB1",
+          "on": "0F8413292A00E91D282A00",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B4D0",
+          "on": "E9EC16D5FF90909090",
+          "off": "4584F60F84F1000000",
+          "expected": "4584F60F84F1000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Heal",
+      "type": "checkbox",
+      "description": "Prevent enemies from recovering health.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4A90A1",
+          "on": "41807F3C00E9E6310000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x4AC291",
+          "on": "0F852A720000E9954D0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B1031",
+          "on": "31DBE989240000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x4B34C1",
+          "on": "4401E341895F2CE9B07C2900",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B176",
+          "on": "E926DFD5FF9090",
+          "off": "4401E341895F2C",
+          "expected": "4401E341895F2C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Enemy Armor",
+      "type": "checkbox",
+      "description": "Remove enemy armor when it changes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4B35B1",
+          "on": "438D043489C1E905AA0100",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4CDFC1",
+          "on": "41807F3C00750231C9E94CCD2700",
+          "off": "6666666666662E0F1F8400000000",
+          "expected": "6666666666662E0F1F8400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74AD15",
+          "on": "E99788D6FF90",
+          "off": "438D043489C1",
+          "expected": "438D043489C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Act",
+      "type": "checkbox",
+      "description": "[Experimental] Enemies fail the action check.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D4201",
+          "on": "807F3C00E9B70A0000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D4CC1",
+          "on": "0F850A170000E915050000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D51E1",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D63D1",
+          "on": "554889E54156E9EA452700",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74A9C0",
+          "on": "E93C98D8FF90",
+          "off": "554889E54156",
+          "expected": "554889E54156",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Energy & Motivation]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D6501",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Energy",
+      "type": "checkbox",
+      "description": "Heroes spend no energy on actions.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4D8C51",
+          "on": "807F3C000F84C6120000E991010000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D8DF1",
+          "on": "85F6790231F6E925110000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4D9F21",
+          "on": "554889E54157E93A102700",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x74AF60",
+          "on": "E9ECDCD8FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Start Turns with 99 Energy",
+      "type": "checkbox",
+      "description": "Heroes start each turn with 99 energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4DAB61",
+          "on": "8B404841807F3C00E9B32D0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4DD921",
+          "on": "7405B863000000E934140000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4DED61",
+          "on": "41894738E951D42600",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x74C1B4",
+          "on": "E9A8E9D8FF9090",
+          "off": "8B404841894738",
+          "expected": "8B404841894738",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Enemy Energy",
+      "type": "checkbox",
+      "description": "[Experimental] Enemies start turns without energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4DF101",
+          "on": "41807F3C00E9D6000000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x4DF1E1",
+          "on": "750841C7473800000000E931010000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4DF321",
+          "on": "4180BFB400000000E995CE2600",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74C1BB",
+          "on": "E9412FD9FF909090",
+          "off": "4180BFB400000000",
+          "expected": "4180BFB400000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Unstoppable",
+      "type": "checkbox",
+      "description": "Set hero motivation to 150 when it changes in battle.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4DFFD1",
+          "on": "41894538418B765CE913040000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E03F1",
+          "on": "807DD400E907060000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E0A01",
+          "on": "7405BE96000000E903922600",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x749C08",
+          "on": "E9C463D9FF909090",
+          "off": "41894538418B765C",
+          "expected": "41894538418B765C",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E1B01",
+          "on": "41894638418B7724E9A3050000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E20B1",
+          "on": "807DD400E9C70B0000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E2C81",
+          "on": "7405BE96000000E97B792600",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x74A600",
+          "on": "E9FC74D9FF909090",
+          "off": "41894638418B7724",
+          "expected": "41894638418B7724",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E3111",
+          "on": "01C38945ACE9D6050000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E36F1",
+          "on": "41807C243C00E905110000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E4801",
+          "on": "7405BB96000000E952D42500",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x741C5A",
+          "on": "E9B214DAFF",
+          "off": "01C38945AC",
+          "expected": "01C38945AC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Motivation Loss",
+      "type": "checkbox",
+      "description": "Prevent motivation loss in battle and on the map.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E4C81",
+          "on": "807F3C000F84E60D0000E931010000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E4DC1",
+          "on": "85F6790231F6E9A50C0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E5A71",
+          "on": "554889E54157E9EAC02500",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x741B60",
+          "on": "E91C31DAFF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E5C41",
+          "on": "85F6790231F6E9F50F0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4E6C41",
+          "on": "037724B895000000E92A45FAFF",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x48B170",
+          "on": "E9CCAA0500909090",
+          "off": "037724B895000000",
+          "expected": "037724B895000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Map Motivation",
+      "type": "checkbox",
+      "description": "Set motivation to 149 on the next map change.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x48B17E",
+          "on": "909090",
+          "off": "0F4CC6",
+          "expected": "0F4CC6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Devastate Enemies",
+      "type": "checkbox",
+      "description": "Drop enemy motivation to zero when it changes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4E7EA1",
+          "on": "807F3C000F85F6720000E9F1340000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4EB3A1",
+          "on": "84D27505BE18FCFFFFE9F23D0000",
+          "off": "6666666666662E0F1F8400000000",
+          "expected": "6666666666662E0F1F8400000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4EF1A1",
+          "on": "415641554154E9C0292500",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x741B66",
+          "on": "E93663DAFF90",
+          "off": "415641554154",
+          "expected": "415641554154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Hero Status Effects]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F12F1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Block",
+      "type": "checkbox",
+      "description": "Keep the block effect active for heroes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F4601",
+          "on": "488B471080783C00E9B3140000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4F5AC1",
+          "on": "0F841A170000E9A50F0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4F6A71",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x4F71E1",
+          "on": "554889E5415741564154E97A174300",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928960",
+          "on": "E99CBCBCFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Status Immunity",
+      "type": "checkbox",
+      "description": "Protect heroes from negative status effects.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4F7491",
+          "on": "488B471080783C00E943250000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4F99E1",
+          "on": "0F845A1E0000E945170000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4FB131",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x4FB841",
+          "on": "554889E5415741564154E90ABE4200",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x927650",
+          "on": "E93CFEBCFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Invigorated",
+      "type": "checkbox",
+      "description": "Keep the invigorated defense bonus active.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4FCE51",
+          "on": "488B471080783C00E9E30C0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4FDB41",
+          "on": "0F84BA130000E9350F0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x4FEA81",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x4FEF01",
+          "on": "554889E5415741564154E92AA24200",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929130",
+          "on": "E91C3DBDFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Invisible",
+      "type": "checkbox",
+      "description": "[Experimental] Give heroes the invisibility effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x500E01",
+          "on": "488B471080783C00E9C3AE0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x50BCD1",
+          "on": "0F84DAC50000E9A5340000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x50F181",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x5182B1",
+          "on": "554889E5415741564154E90A104100",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9292C0",
+          "on": "E93C7BBDFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Reflect",
+      "type": "checkbox",
+      "description": "[Experimental] Reflect eligible attacks back at the attacker.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x518451",
+          "on": "488B471080783C00E933130000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x519791",
+          "on": "0F848A1C0000E9B51B0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x51B351",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x51B421",
+          "on": "554889E5415741564154E92AE04000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929450",
+          "on": "E9FCEFBEFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Strengthened",
+      "type": "checkbox",
+      "description": "Keep the strength bonus active for heroes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x51B4F1",
+          "on": "488B471080783C00E9C3000000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x51B5C1",
+          "on": "0F849A460000E9F5090000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x51BFC1",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x51FC61",
+          "on": "554889E5415741564154E90A9B4000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929770",
+          "on": "E97C1DBFFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Dodge",
+      "type": "checkbox",
+      "description": "Heroes dodge every attack that can be dodged.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5209E1",
+          "on": "488B471080783C00E923040000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x520E11",
+          "on": "0F840A1C0000E985180000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5226A1",
+          "on": "B001C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x522A21",
+          "on": "554889E5415741564154E95A624000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928C80",
+          "on": "E95C7DBFFF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        },
+        {
+          "offset": "0x523711",
+          "on": "41807F3C00E9C6000000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5237E1",
+          "on": "0F85847D2200E9C5000000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5238B1",
+          "on": "BE64000000E9657C2200",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x74B51B",
+          "on": "E9F181DDFF",
+          "off": "BE64000000",
+          "expected": "BE64000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Stun",
+      "type": "checkbox",
+      "description": "Heroes ignore stuns.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x523981",
+          "on": "488B471080783C00E9A3180000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x525231",
+          "on": "0F84EA2D0000E935150000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x526771",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x528021",
+          "on": "554889E5415741564154E90A7D3F00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x91FD30",
+          "on": "E94C3CC0FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Sleep",
+      "type": "checkbox",
+      "description": "Heroes ignore sleep.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x528EB1",
+          "on": "488B471080783C00E9B3070000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x529671",
+          "on": "0F84AA500100E9F54C0100",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x53E371",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x53E721",
+          "on": "554889E5415741564154E97A143E00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x91FBA0",
+          "on": "E90C93C0FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Fear",
+      "type": "checkbox",
+      "description": "Heroes ignore fear.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x53F1F1",
+          "on": "488B471080783C00E9A34D0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x543FA1",
+          "on": "0F84AA230000E925120000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5451D1",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x546351",
+          "on": "554889E5415741564154E9BA2A3E00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928E10",
+          "on": "E9DC63C1FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Confusion",
+      "type": "checkbox",
+      "description": "Heroes ignore confusion.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x549411",
+          "on": "488B471080783C00E9B31B0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x54AFD1",
+          "on": "0F841ABE0000E9D5400000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x54F0B1",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x556DF1",
+          "on": "554889E5415741564154E9FA1C3D00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928AF0",
+          "on": "E91C09C2FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Inaccuracy",
+      "type": "checkbox",
+      "description": "Heroes ignore inaccuracy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x558C51",
+          "on": "488B471080783C00E953230000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x55AFB1",
+          "on": "0F84FA2E0000E985120000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x55C241",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x55DEB1",
+          "on": "554889E5415741564154E9EAB03C00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928FA0",
+          "on": "E9ACFCC2FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Rust",
+      "type": "checkbox",
+      "description": "Heroes ignore rust.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5633D1",
+          "on": "488B471080783C00E913060000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5639F1",
+          "on": "0F847A7D0000E9A55A0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5694A1",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x56B771",
+          "on": "554889E5415741564154E96ADE3B00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9295E0",
+          "on": "E9EC9DC3FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Weakness",
+      "type": "checkbox",
+      "description": "Heroes ignore weakness.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x56DA71",
+          "on": "488B471080783C00E9E30B0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x56E661",
+          "on": "0F845A2F0000E9D5040000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x56EB41",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x5715C1",
+          "on": "554889E5415741564154E95A863B00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929C20",
+          "on": "E94C3EC4FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Vulnerability",
+      "type": "checkbox",
+      "description": "Heroes ignore vulnerability.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5735E1",
+          "on": "488B471080783C00E923020000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x573811",
+          "on": "0F845A150000E925030000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x573B41",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x574D71",
+          "on": "554889E5415741564154E91A4D3B00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929A90",
+          "on": "E94C9BC4FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Wrecked",
+      "type": "checkbox",
+      "description": "Heroes ignore the wrecked effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x575551",
+          "on": "488B471080783C00E9A38D0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x57E301",
+          "on": "0F846A2B0000E9E5060000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x57E9F1",
+          "on": "31C0C3",
+          "off": "666666",
+          "expected": "666666",
+          "absolute": false
+        },
+        {
+          "offset": "0x580E71",
+          "on": "554889E5415741564154E93A8F3A00",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929DB0",
+          "on": "E99CB7C4FF9090909090",
+          "off": "554889E5415741564154",
+          "expected": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Enemy Status Effects]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x581F41",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Vulnerable",
+      "type": "checkbox",
+      "description": "Enemies take extra damage.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x586521",
+          "on": "488B431080783C00E9830D0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5872B1",
+          "on": "0F851A280000E9550A0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x587D11",
+          "on": "BB01000000E936000000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x587D51",
+          "on": "E9231E3A00E9761D0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x589AD1",
+          "on": "488B73184885F6E92B003A00",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929B01",
+          "on": "E91BCAC5FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Weakened",
+      "type": "checkbox",
+      "description": "Enemies deal less damage.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x589EA1",
+          "on": "488B431080783C00E953240000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x58C301",
+          "on": "0F85BA510000E995080000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x58CBA1",
+          "on": "BB01000000E9E6100000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x58DC91",
+          "on": "E973C03900E926380000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5914C1",
+          "on": "488B73184885F6E9CB873900",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929C91",
+          "on": "E90B02C6FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Stunned",
+      "type": "checkbox",
+      "description": "[Experimental] Enemies lose turns to stun.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x592CE1",
+          "on": "488B431080783C00E973200000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x594D61",
+          "on": "0F851A900000E9150E0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x595B81",
+          "on": "BB01000000E986080000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x596411",
+          "on": "E9039A3800E966790000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x59DD81",
+          "on": "488B73184885F6E91B203800",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x91FDA1",
+          "on": "E93B2FC7FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Confused",
+      "type": "checkbox",
+      "description": "Enemies risk acting in confusion.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5BD941",
+          "on": "488B431080783C00E9D3210000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5BFB21",
+          "on": "0F855A320000E9C52C0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C27F1",
+          "on": "BB01000000E9C6020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C2AC1",
+          "on": "E913613600E9B6020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C2D81",
+          "on": "488B73184885F6E9DB5D3600",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928B61",
+          "on": "E9DB4DC9FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Inaccurate",
+      "type": "checkbox",
+      "description": "Enemies have a chance to miss.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5C2E31",
+          "on": "488B431080783C00E903030000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C3141",
+          "on": "0F852A0B0000E995000000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C31E1",
+          "on": "BB01000000E946080000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C3A31",
+          "on": "E953563600E936020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C3C71",
+          "on": "488B73184885F6E99B533600",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929011",
+          "on": "E91B9EC9FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Rusty",
+      "type": "checkbox",
+      "description": "Enemies suffer the rust penalty.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5C4A91",
+          "on": "488B431080783C00E9D3030000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C4E71",
+          "on": "0F859A200000E915080000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C5691",
+          "on": "BB01000000E9060A0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C60A1",
+          "on": "E923363600E9660E0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C6F11",
+          "on": "488B73184885F6E93B273600",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929651",
+          "on": "E93BB4C9FF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Afraid",
+      "type": "checkbox",
+      "description": "Enemies suffer from fear.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5C92F1",
+          "on": "488B431080783C00E9E3040000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5C97E1",
+          "on": "0F85DA100000E9C5080000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CA0B1",
+          "on": "BB01000000E946050000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CA601",
+          "on": "E9F3E83500E9B6020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CA8C1",
+          "on": "488B73184885F6E9BBE53500",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928E81",
+          "on": "E96B04CAFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Asleep",
+      "type": "checkbox",
+      "description": "[Experimental] Enemies stay asleep.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5CA971",
+          "on": "488B431080783C00E903040000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CAD81",
+          "on": "0F85EA080000E945030000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CB0D1",
+          "on": "BB01000000E9C6020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CB3A1",
+          "on": "E9E3483500E9C6020000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CB671",
+          "on": "488B73184885F6E99B453500",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x91FC11",
+          "on": "E95BADCAFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Block",
+      "type": "checkbox",
+      "description": "Prevent enemies from gaining block.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5CB941",
+          "on": "488B431080783C00E923080000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CC171",
+          "on": "0F853AD60000E905090000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CCA81",
+          "on": "31DBE969100000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x5CDAF1",
+          "on": "E953AF3500E9B6BC0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5D97B1",
+          "on": "488B73184885F6E91BF23400",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9289D1",
+          "on": "E96B2FCAFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Dodge",
+      "type": "checkbox",
+      "description": "Prevent enemies from gaining dodge.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5DDE01",
+          "on": "488B431080783C00E9A3600000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E3EB1",
+          "on": "0F857A490000E9452E0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E6D01",
+          "on": "31DBE9F90B0000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E7901",
+          "on": "E963143400E9260F0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E8831",
+          "on": "488B73184885F6E9BB043400",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x928CF1",
+          "on": "E90B51CBFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Reflect Damage",
+      "type": "checkbox",
+      "description": "Prevent enemies from gaining reflection.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5EA4C1",
+          "on": "488B431080783C00E933110000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5EB601",
+          "on": "0F858A9E0000E9856B0000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F2191",
+          "on": "31DBE9290E0000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F2FC1",
+          "on": "E973653300E9C6240000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F5491",
+          "on": "488B73184885F6E92B403300",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9294C1",
+          "on": "E9FB0FCCFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Turn Invisible",
+      "type": "checkbox",
+      "description": "Prevent enemies from gaining invisibility.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5F5521",
+          "on": "488B431080783C00E9D3030000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F5901",
+          "on": "0F855A310000E985000000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F5991",
+          "on": "31DBE9D9080000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F6271",
+          "on": "E933313300E9E6270000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F8A61",
+          "on": "488B73184885F6E9CB083300",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x929331",
+          "on": "E9EBC1CCFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Resist Status Effects",
+      "type": "checkbox",
+      "description": "Prevent enemies from resisting negative effects.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5F9AA1",
+          "on": "488B431080783C00E9D3010000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5F9C81",
+          "on": "0F851A430100E975350100",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x60D201",
+          "on": "31DBE909010000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x60D311",
+          "on": "E923A43100E9860C0000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x60DFA1",
+          "on": "488B73184885F6E91B973100",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9276C1",
+          "on": "E9DB23CDFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Gain Strength",
+      "type": "checkbox",
+      "description": "Prevent enemies from gaining strength.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x611A81",
+          "on": "488B431080783C00E9E3040000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x611F71",
+          "on": "0F85AA830000E905270000",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x614681",
+          "on": "31DBE909550000",
+          "off": "6666666666662E",
+          "expected": "6666666666662E",
+          "absolute": false
+        },
+        {
+          "offset": "0x619B91",
+          "on": "E9C3FC3000E986070000",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x61A321",
+          "on": "488B73184885F6E9BBF43000",
+          "off": "6666666666662E0F1F840000",
+          "expected": "6666666666662E0F1F840000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9297E1",
+          "on": "E99B82CEFF9090",
+          "off": "488B73184885F6",
+          "expected": "488B73184885F6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Cards & Skills]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61A641",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Zero Energy Cost",
+      "type": "checkbox",
+      "description": "Play cards without spending energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xC3A0D0",
+          "on": "31C0C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Hero Skill Cooldown",
+      "type": "checkbox",
+      "description": "Use hero skills again without waiting.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xC3F360",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Skill Requirements",
+      "type": "checkbox",
+      "description": "[Experimental] Use skills without meeting their usual conditions.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xC42310",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Blocked Cards",
+      "type": "checkbox",
+      "description": "Keep cards available after blocking effects.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x749840",
+          "on": "C3",
+          "off": "FF",
+          "expected": "FF",
+          "absolute": false
+        },
+        {
+          "offset": "0xC3F320",
+          "on": "C3",
+          "off": "C6",
+          "expected": "C6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Draw 7 Fighter Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Refill the fighter hand to seven cards.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x74A931",
+          "on": "BE07000000",
+          "off": "BE05000000",
+          "expected": "BE05000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Draw 5 Supporter Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Refill the supporter hand to five cards.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x426136",
+          "on": "BE05000000",
+          "off": "BE03000000",
+          "expected": "BE03000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reuse Played Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Keep played cards in hand for another use.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61F97C",
+          "on": "E96502000090",
+          "off": "0F8564020000",
+          "expected": "0F8564020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Cards at Turn End",
+      "type": "checkbox",
+      "description": "[Experimental] Keep cards normally discarded at the end of a turn.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x425933",
+          "on": "9090909090",
+          "off": "E848A51F00",
+          "expected": "E848A51F00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Cards After Automatic Effects",
+      "type": "checkbox",
+      "description": "[Experimental] Keep cards after their start-of-turn effects activate.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x74C2DF",
+          "on": "9090909090",
+          "off": "E89C3BEDFF",
+          "expected": "E89C3BEDFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Card Exhaustion",
+      "type": "checkbox",
+      "description": "Send exhausted cards to the discard pile instead.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x62350B",
+          "on": "909090909090",
+          "off": "0F841C010000",
+          "expected": "0F841C010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Card Exile",
+      "type": "checkbox",
+      "description": "Send exiled cards to the discard pile instead.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x623514",
+          "on": "909090909090",
+          "off": "0F841C010000",
+          "expected": "0F841C010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reusable One-Time Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Return one-time cards to the discard pile.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x623522",
+          "on": "909090909090",
+          "off": "0F8413010000",
+          "expected": "0F8413010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Deck Building]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61AB21",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "40-Card Attacker Deck",
+      "type": "checkbox",
+      "description": "[Experimental] Build a 40-card attacker deck instead of 30.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x938A97",
+          "on": "28",
+          "off": "1E",
+          "expected": "1E",
+          "absolute": false
+        },
+        {
+          "offset": "0x938ECC",
+          "on": "28",
+          "off": "1E",
+          "expected": "1E",
+          "absolute": false
+        },
+        {
+          "offset": "0x938F6B",
+          "on": "28",
+          "off": "1E",
+          "expected": "1E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "30-Card Supporter Deck",
+      "type": "checkbox",
+      "description": "[Experimental] Build a 30-card supporter deck instead of 20.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x938A9C",
+          "on": "1E",
+          "off": "14",
+          "expected": "14",
+          "absolute": false
+        },
+        {
+          "offset": "0x938ED1",
+          "on": "1E",
+          "off": "14",
+          "expected": "14",
+          "absolute": false
+        },
+        {
+          "offset": "0x938F5F",
+          "on": "1E",
+          "off": "14",
+          "expected": "14",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Smaller Decks",
+      "type": "checkbox",
+      "description": "[Experimental] Finish editing a deck below its usual size.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x938EDD",
+          "on": "C6437801",
+          "off": "0F944378",
+          "expected": "0F944378",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Shop & Sesterces]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61B9C1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 100000 Sesterces",
+      "type": "checkbox",
+      "description": "[Experimental] Gain 100,000 sesterces when the shop loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61BB91",
+          "on": "575652BEA086010031D2E9C1360000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x61F261",
+          "on": "E8CA2212005A5E5FE9D3220000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x621541",
+          "on": "554889E54157E97A323900",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x9B47C0",
+          "on": "E9CC73C6FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Sesterces",
+      "type": "checkbox",
+      "description": "Shopping no longer spends sesterces.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x97957C",
+          "on": "9090909090",
+          "off": "E81F21CAFF",
+          "expected": "E81F21CAFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox",
+      "description": "Buy without enough sesterces and pay nothing.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x979577",
+          "on": "31D290",
+          "off": "4489E2",
+          "expected": "4489E2",
+          "absolute": false
+        },
+        {
+          "offset": "0x9794C2",
+          "on": "EB40",
+          "off": "7D40",
+          "expected": "7D40",
+          "absolute": false
+        },
+        {
+          "offset": "0x978FD9",
+          "on": "EB0B",
+          "off": "7D0B",
+          "expected": "7D0B",
+          "absolute": false
+        },
+        {
+          "offset": "0x978FF4",
+          "on": "B30190",
+          "off": "0F9DC3",
+          "expected": "0F9DC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refresh Shop Inventory",
+      "type": "checkbox",
+      "description": "[Experimental] Roll new stock when the shop loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9B099C",
+          "on": "E92401000090",
+          "off": "0F8423010000",
+          "expected": "0F8423010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9B0AC5",
+          "on": "E8F6160000",
+          "off": "E886030000",
+          "expected": "E886030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Shop Purchases",
+      "type": "checkbox",
+      "description": "[Experimental] Buy the same shop offer repeatedly.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9795BB",
+          "on": "E979000000909090",
+          "off": "498B3FE81D3A5500",
+          "expected": "498B3FE81D3A5500",
+          "absolute": false
+        },
+        {
+          "offset": "0x97965F",
+          "on": "EB2B9090",
+          "off": "488B7B28",
+          "expected": "488B7B28",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Buy 10 Items at Once",
+      "type": "checkbox",
+      "description": "Receive ten copies for the price of one.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9795AF",
+          "on": "BA0A000000",
+          "off": "BA01000000",
+          "expected": "BA01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Selling Price x5",
+      "type": "checkbox",
+      "description": "Receive five times as many sesterces per sale.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x621601",
+          "on": "8B55D4BE01000000E9E3370000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x624DF1",
+          "on": "6BD205E96C493500",
+          "off": "6666666666662E0F",
+          "expected": "6666666666662E0F",
+          "absolute": false
+        },
+        {
+          "offset": "0x97975D",
+          "on": "E99F7ECAFF909090",
+          "off": "8B55D4BE01000000",
+          "expected": "8B55D4BE01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Sell Without Losing Items",
+      "type": "checkbox",
+      "description": "Keep the item and its sale proceeds.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9797B3",
+          "on": "9090909090",
+          "off": "E8E81ECAFF",
+          "expected": "E8E81ECAFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x9797BB",
+          "on": "9090",
+          "off": "FFCE",
+          "expected": "FFCE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Legendary Shop Rolls",
+      "type": "checkbox",
+      "description": "[Experimental] Favor legendary items when new stock is generated.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9B14AF",
+          "on": "B864000000EB0D90",
+          "off": "B90300000083F83D",
+          "expected": "B90300000083F83D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Heroes & Collection]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x625D71",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get All Hero Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Gain 50 of each hero card when the hero collection loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6265C1",
+          "on": "575652BE3200000031D2E9310D0000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x627301",
+          "on": "E8EAAE11005A5E5FE923420000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x62B531",
+          "on": "554889E54157E90AFB3700",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x9AB040",
+          "on": "E97CB5C7FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get All Skill Cards",
+      "type": "checkbox",
+      "description": "[Experimental] Gain each skill card when deck management loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6344E1",
+          "on": "575652BE0100000031D2E931010000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x634621",
+          "on": "E8CADF10005A5E5FE9D3010000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x634801",
+          "on": "554889E54157E93A9DF4FF",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x57E540",
+          "on": "E99C5F0B0090",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get All Snacks",
+      "type": "checkbox",
+      "description": "[Experimental] Gain each snack when the buy menu first loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x634851",
+          "on": "575652BE0100000031D2E941000000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6348A1",
+          "on": "E83AE110005A5E5FE943000000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6348F1",
+          "on": "554889E54157E92AC03700",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x9B0920",
+          "on": "E92C3FC8FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get All Lucky Charms",
+      "type": "checkbox",
+      "description": "[Experimental] Gain each lucky charm when the sell menu first loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x634A21",
+          "on": "575652BE0100000031D2E901010000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x634B31",
+          "on": "E8AAE210005A5E5FE9E37B0000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x63C721",
+          "on": "554889E54157E92A703700",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x9B3750",
+          "on": "E9CC12C8FF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 1000 XP to All Unlocked Heroes",
+      "type": "checkbox",
+      "description": "[Experimental] Give unlocked heroes 1,000 XP when team selection loads.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6405C1",
+          "on": "575652BEE803000031D2E9A1850000",
+          "off": "6666666666662E0F1F840000000000",
+          "expected": "6666666666662E0F1F840000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x648B71",
+          "on": "E89AA70F005A5E5FE973170000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x64A2F1",
+          "on": "554889E55350E96A9FF3FF",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x584260",
+          "on": "E95CC30B0090",
+          "off": "554889E55350",
+          "expected": "554889E55350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Battle XP x5",
+      "type": "checkbox",
+      "description": "Earn five times as much hero XP from battles.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x635D79",
+          "on": "416BF60590",
+          "off": "4489F631D2",
+          "expected": "4489F631D2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Hero Unlocks",
+      "type": "checkbox",
+      "description": "Unlock heroes individually without spending cards.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x63550D",
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0",
+          "absolute": false
+        },
+        {
+          "offset": "0x635653",
+          "on": "909090909090",
+          "off": "0F8C36010000",
+          "expected": "0F8C36010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x635787",
+          "on": "9090909090",
+          "off": "E8145FFEFF",
+          "expected": "E8145FFEFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x635792",
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Star Upgrades",
+      "type": "checkbox",
+      "description": "Raise hero stars without needing or spending cards.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9AE6BC",
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0",
+          "absolute": false
+        },
+        {
+          "offset": "0x635A82",
+          "on": "EB48",
+          "off": "7D48",
+          "expected": "7D48",
+          "absolute": false
+        },
+        {
+          "offset": "0x635BD8",
+          "on": "9090909090",
+          "off": "E8C35AFEFF",
+          "expected": "E8C35AFEFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Hero Level",
+      "type": "checkbox",
+      "description": "[Experimental] Use the highest hero level when loading hero stats.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x636023",
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Stars on Upgrade",
+      "type": "checkbox",
+      "description": "Reach five stars with the next star upgrade.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x48B57D",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Breakthroughs on Upgrade",
+      "type": "checkbox",
+      "description": "Reach nine breakthroughs with the next breakthrough.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x48B55D",
+          "on": "909090",
+          "off": "0F4CC8",
+          "expected": "0F4CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Snacks & Loot]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x64AEB1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Item Rewards x5",
+      "type": "checkbox",
+      "description": "Receive five times the normal quantity from item drops.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x64CCB1",
+          "on": "456BFF05E9A7000000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x64CD61",
+          "on": "498B7C2428E98322FDFF",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x61EFE9",
+          "on": "E9C3DC0200",
+          "off": "498B7C2428",
+          "expected": "498B7C2428",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Loot XP x5",
+      "type": "checkbox",
+      "description": "Multiply experience in loot bundles by five.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x64D061",
+          "on": "456BFF05E9C7400000",
+          "off": "6666666666662E0F1F",
+          "expected": "6666666666662E0F1F",
+          "absolute": false
+        },
+        {
+          "offset": "0x651131",
+          "on": "45017C2430E9A2DEFCFF",
+          "off": "6666666666662E0F1F84",
+          "expected": "6666666666662E0F1F84",
+          "absolute": false
+        },
+        {
+          "offset": "0x61EFD8",
+          "on": "E984E00200",
+          "off": "45017C2430",
+          "expected": "45017C2430",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Up to 10 Loot Items",
+      "type": "checkbox",
+      "description": "[Experimental] Allow up to ten different items in a reward bundle.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61F00D",
+          "on": "83F809",
+          "off": "83F803",
+          "expected": "83F803",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Snacks",
+      "type": "checkbox",
+      "description": "Use owned snacks without using them up.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x88DC0C",
+          "on": "9090909090",
+          "off": "E88FDAD8FF",
+          "expected": "E88FDAD8FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Snack Requirements",
+      "type": "checkbox",
+      "description": "Let any hero use class-restricted snacks.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x88D870",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Loot Unlock Requirements",
+      "type": "checkbox",
+      "description": "[Experimental] Allow locked items to appear in reward rolls.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x61E460",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Adventures & Talent Checks]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6535A1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Adventures",
+      "type": "checkbox",
+      "description": "Open all adventures on the world map.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9B8066",
+          "on": "85C09090",
+          "off": "80790100",
+          "expected": "80790100",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Chapters",
+      "type": "checkbox",
+      "description": "Select locked chapters from the adventure map.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x9B7C3F",
+          "on": "909090909090",
+          "off": "0F8483010000",
+          "expected": "0F8483010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9B97BB",
+          "on": "909090909090",
+          "off": "0F8451060000",
+          "expected": "0F8451060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Pass Talent Checks",
+      "type": "checkbox",
+      "description": "Pass talent checks regardless of the roll.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x551C03",
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Critical Talent Success",
+      "type": "checkbox",
+      "description": "Make successful talent checks critical.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x551BEF",
+          "on": "C60001",
+          "off": "0F9D00",
+          "expected": "0F9D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Hero Requirements",
+      "type": "checkbox",
+      "description": "Pass obstacles without the required hero.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x550F90",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Hero Level Requirements",
+      "type": "checkbox",
+      "description": "Pass hero level checks with any team.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x551440",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Missing Talents",
+      "type": "checkbox",
+      "description": "Pass checks for talents your team lacks.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x551C30",
+          "on": "B001C3",
+          "off": "554889",
+          "expected": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Skip Tutorial Prompts",
+      "type": "checkbox",
+      "description": "[Experimental] Skip tutorial prompts as they appear.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x89DA94",
+          "on": "E97902000090",
+          "off": "0F8578020000",
+          "expected": "0F8578020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Developer Options]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x654DB1",
+          "on": "66",
+          "off": "66",
+          "expected": "66",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "type": "checkbox",
+      "description": "[Experimental] Start battles at double speed. Pausing may reset it.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x656941",
+          "on": "575652BE02000000E923260000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x658F71",
+          "on": "E86A920E005A5E5FE933930000",
+          "off": "6666666666662E0F1F84000000",
+          "expected": "6666666666662E0F1F84000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6622B1",
+          "on": "554889E54157E98A3F1400",
+          "off": "6666666666662E0F1F8400",
+          "expected": "6666666666662E0F1F8400",
+          "absolute": false
+        },
+        {
+          "offset": "0x7A6240",
+          "on": "E9FC06EBFF90",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Treasure",
+      "type": "checkbox",
+      "description": "[Experimental] Open the test treasure if the debug controls are loaded.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x984FB2",
+          "on": "9090",
+          "off": "7416",
+          "expected": "7416",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Loot Bundle",
+      "type": "checkbox",
+      "description": "[Experimental] Open the test reward bundle if the debug controls are loaded.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x984F5F",
+          "on": "9090",
+          "off": "740B",
+          "expected": "740B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Debug Buttons",
+      "type": "checkbox",
+      "description": "[Experimental] Show battle and collection debug buttons where available.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x741301",
+          "on": "6A015E99",
+          "off": "31F631D2",
+          "expected": "31F631D2",
+          "absolute": false
+        },
+        {
+          "offset": "0x741322",
+          "on": "6A015E99",
+          "off": "31F631D2",
+          "expected": "31F631D2",
+          "absolute": false
+        },
+        {
+          "offset": "0x74437C",
+          "on": "6A015E99",
+          "off": "31F631D2",
+          "expected": "31F631D2",
+          "absolute": false
+        },
+        {
+          "offset": "0x7442E0",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

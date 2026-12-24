@@ -122,6 +122,14 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-24 | UPDATE | CUSA23755 | 01.03 | [Asterix & Obelix: Slap Them All!](https://hencheats.vercel.app/game/CUSA23755/01.03) |
+| 2026-12-24 | UPDATE | PPSA30490 | 01.000.000 | [Asterix & Obelix: Mission Babylon](https://hencheats.vercel.app/game/PPSA30490/01.000.000) |
+| 2026-12-24 | ADDED | PPSA08448 | 01.002.000 | [Asterix & Obelix XXXL: The Ram From Hibernia](https://hencheats.vercel.app/game/PPSA08448/01.002.000) |
+| 2026-12-24 | ADDED | PPSA08576 | 01.000.000 | [Asterix & Obelix: Slap Them All!](https://hencheats.vercel.app/game/PPSA08576/01.000.000) |
+| 2026-12-24 | ADDED | PPSA16709 | 01.000.000 | [Asterix & Obelix: Heroes](https://hencheats.vercel.app/game/PPSA16709/01.000.000) |
+| 2026-12-24 | ADDED | PPSA16746 | 01.000.004 | [Asterix & Obelix: Slap Them All! 2](https://hencheats.vercel.app/game/PPSA16746/01.000.004) |
+| 2026-12-24 | UPDATE | PPSA07498 | 02.000.000 | [Asterix & Obelix XXL 3: The Crystal Menhir](https://hencheats.vercel.app/game/PPSA07498/02.000.000) |
+| 2026-12-24 | UPDATE | PPSA08164 | 01.001.000 | [Asterix & Obelix XXL 2](https://hencheats.vercel.app/game/PPSA08164/01.001.000) |
 | 2026-12-24 | UPDATE | PPSA08162 | 01.001.000 | [Asterix & Obelix XXL: Romastered](https://hencheats.vercel.app/game/PPSA08162/01.001.000) |
 | 2026-12-24 | UPDATE | PPSA03388 | 01.005.400 | [Atlas Fallen: Reign of Sand](https://hencheats.vercel.app/game/PPSA03388/01.005.400) |
 | 2026-12-24 | UPDATE | PPSA30490 | 01.000.000 | [Asterix & Obelix - Mission Babylon](https://hencheats.vercel.app/game/PPSA30490/01.000.000) |

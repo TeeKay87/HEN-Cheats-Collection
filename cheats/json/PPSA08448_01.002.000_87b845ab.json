@@ -1,0 +1,2465 @@
+{
+  "name": "Asterix & Obelix XXXL: The Ram From Hibernia",
+  "id": "PPSA08448",
+  "version": "01.002.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Health & Protection]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF4FB81",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Protects Asterix and Obelix from damage, including the AI partner.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF4B6D1",
+          "on": "4D399A400300000F94C084C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B641",
+          "on": "4C8D1DF8C2EBFFE984000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B5C1",
+          "on": "4C8B53204D8B12E974000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B531",
+          "on": "80BF00010000007401C3E981000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE2AB08",
+          "on": "E8240A12009090",
+          "off": "80BF0001000000",
+          "expected": "80BF0001000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Restores both heroes to full health when hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF4B4B1",
+          "on": "75068B9310010000899314010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B451",
+          "on": "4D399A40030000E954000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B351",
+          "on": "4C8D1DE8C5EBFFE9F4000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B2C1",
+          "on": "4C8B53204D8B12E984000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE2AB86",
+          "on": "E83607120090",
+          "off": "899314010000",
+          "expected": "899314010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Stagger",
+      "type": "checkbox",
+      "description": "Keeps hits from interrupting your controls.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0216D",
+          "on": "41C685750E000000",
+          "off": "41C685750E000001",
+          "expected": "41C685750E000001",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Weapon When Hit",
+      "type": "checkbox",
+      "description": "Stops enemy hits from knocking items out of your hands.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE02154",
+          "on": "EB14",
+          "off": "7C14",
+          "expected": "7C14",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Hits Taken",
+      "type": "checkbox",
+      "description": "Stops hits from counting against your team and individual results.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE28A26",
+          "on": "909090909090",
+          "off": "FF87F8030000",
+          "expected": "FF87F8030000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28AA6",
+          "on": "909090909090",
+          "off": "FF83D8020000",
+          "expected": "FF83D8020000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28AC4",
+          "on": "909090909090",
+          "off": "FF87D8020000",
+          "expected": "FF87D8020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF4B241",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "type": "checkbox",
+      "description": "Defeats regular enemies with one damaging hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF4B1B1",
+          "on": "418B450085C00F4FC8C3",
+          "off": "CCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B131",
+          "on": "4D399A400300007401C3E971000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF4B0A1",
+          "on": "4C8D1D688FF0FFE984000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF499A1",
+          "on": "4C8B53204D8B12E9F4160000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF49621",
+          "on": "8B8B14010000E975030000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE2AB5F",
+          "on": "E8BDEA110090",
+          "off": "8B8B14010000",
+          "expected": "8B8B14010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemy Damage Taken x4",
+      "type": "checkbox",
+      "description": "Regular enemies take four times as much damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF492F1",
+          "on": "412B4D008B8310010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF43DE1",
+          "on": "7E0629C129C129C1E903550000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF42FE1",
+          "on": "410FAF450085C0E9F40D0000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF42F51",
+          "on": "0F94C00FB6C0E985000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF42A51",
+          "on": "4D399A40030000E9F4040000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF429F1",
+          "on": "4C8D1D1816F1FFE954000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF42941",
+          "on": "4C8B53204D8B12E9A4000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE2AB65",
+          "on": "E8D77D11009090909090",
+          "off": "412B4D008B8310010000",
+          "expected": "412B4D008B8310010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Attack Recovery",
+      "type": "checkbox",
+      "description": "Almost eliminates recovery time after attacking.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE1105E",
+          "on": "C5FA10056A627A0590",
+          "off": "C5FA10848F94080000",
+          "expected": "C5FA10848F94080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Maximum Heavy Attack Reach",
+      "type": "checkbox",
+      "description": "Applies the full range bonus even with a short charge.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE097D4",
+          "on": "909090909090909090",
+          "off": "C4C15A59A2E00C0000",
+          "expected": "C4C15A59A2E00C0000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE11F30",
+          "on": "90909090909090909090",
+          "off": "C4C172598C24E00C0000",
+          "expected": "C4C172598C24E00C0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Knockback x2",
+      "type": "checkbox",
+      "description": "Doubles horizontal knockback from melee strikes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF428B1",
+          "on": "C4C17A108688080000C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0ED9B",
+          "on": "E8113B130090909090",
+          "off": "C4C17A108688080000",
+          "expected": "C4C17A108688080000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Easy Stun",
+      "type": "checkbox",
+      "description": "Stuns susceptible enemies even at full health.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE5B646",
+          "on": "909090909090",
+          "off": "0F8F78010000",
+          "expected": "0F8F78010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Long Stun",
+      "type": "checkbox",
+      "description": "Keeps stunned enemies dazed for 15 seconds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE5B664",
+          "on": "C5FA10050C5B750590",
+          "off": "C4C17A108520070000",
+          "expected": "C4C17A108520070000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Heavy Attack Charge",
+      "type": "checkbox",
+      "description": "Fully charges heavy attacks almost instantly.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE06572",
+          "on": "C5FA10050EA67A05",
+          "off": "C5FA5C8388100000",
+          "expected": "C5FA5C8388100000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Quick Attack Chaining",
+      "type": "checkbox",
+      "description": "[Experimental] Allows follow-up strikes earlier in a combo.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0BC8C",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Move Freely While Charging",
+      "type": "checkbox",
+      "description": "Removes the slowdown when charging attacks, throws and dashes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE05D5F",
+          "on": "C5F828D3",
+          "off": "C5E25CD2",
+          "expected": "C5E25CD2",
+          "absolute": false
+        },
+        {
+          "offset": "0xE065D3",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9",
+          "expected": "C5EA5CC9",
+          "absolute": false
+        },
+        {
+          "offset": "0xE07217",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9",
+          "expected": "C5EA5CC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Special Attacks]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF40DD1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Special Meter",
+      "type": "checkbox",
+      "description": "[Experimental] Fills the meter when points change. May affect combo scoring.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF38931",
+          "on": "C5F8298540FFFFFFC3",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF388A1",
+          "on": "C5FA2A87680C0000E983000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0731B",
+          "on": "E881151300909090",
+          "off": "C5F8298540FFFFFF",
+          "expected": "C5F8298540FFFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Passive Points Loss",
+      "type": "checkbox",
+      "description": "Stops special points from draining over time.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE04C61",
+          "on": "909090909090",
+          "off": "0F8512040000",
+          "expected": "0F8512040000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE05073",
+          "on": "90E992010000",
+          "off": "0F8492010000",
+          "expected": "0F8492010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Points Loss On Hit",
+      "type": "checkbox",
+      "description": "Keeps special points when you take damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0209A",
+          "on": "EB5B",
+          "off": "755B",
+          "expected": "755B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always On Fire",
+      "type": "checkbox",
+      "description": "Keeps the On Fire state active after a meter update.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE149D0",
+          "on": "9090",
+          "off": "7265",
+          "expected": "7265",
+          "absolute": false
+        },
+        {
+          "offset": "0xE14A35",
+          "on": "EB9B",
+          "off": "739B",
+          "expected": "739B",
+          "absolute": false
+        },
+        {
+          "offset": "0xE14A79",
+          "on": "90E981000000",
+          "off": "0F8381000000",
+          "expected": "0F8381000000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE14AE4",
+          "on": "9090",
+          "off": "7299",
+          "expected": "7299",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Master Use Without Charge",
+      "type": "checkbox",
+      "description": "Allows weapon specials without a full meter.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE153D2",
+          "on": "EB10",
+          "off": "7510",
+          "expected": "7510",
+          "absolute": false
+        },
+        {
+          "offset": "0xE1139C",
+          "on": "EB14",
+          "off": "7514",
+          "expected": "7514",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Maximum Master Use Stage",
+      "type": "checkbox",
+      "description": "Uses the higher loop count on supported specials.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE132BB",
+          "on": "B00190",
+          "off": "0F96C0",
+          "expected": "0F96C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Extended Master Use",
+      "type": "checkbox",
+      "description": "[Experimental] Repeats supported special attacks up to eight times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE132BE",
+          "on": "B808000000909090",
+          "off": "418B848518090000",
+          "expected": "418B848518090000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Master Use Loops",
+      "type": "checkbox",
+      "description": "[Experimental] Keeps looping specials active. Turn off to finish.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE1355E",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Master Use Movement Speed x2",
+      "type": "checkbox",
+      "description": "Doubles movement speed during mobile specials.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF37021",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE12F99",
+          "on": "E883401200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Master Use Slow Motion",
+      "type": "checkbox",
+      "description": "Keeps normal game speed during specials.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE1334B",
+          "on": "EB3C",
+          "off": "743C",
+          "expected": "743C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Master Use Meter Cap Loss",
+      "type": "checkbox",
+      "description": "Keeps the special meter limit from shrinking during loops.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE13579",
+          "on": "909090909090909090",
+          "off": "C4C17A5C87340D0000",
+          "expected": "C4C17A5C87340D0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement & Dash]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF36DD1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x2",
+      "type": "checkbox",
+      "description": "Doubles normal movement speed after a dash or attack.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF369F1",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0430E",
+          "on": "E8DE261300909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF36641",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE06473",
+          "on": "E8C9011300909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF36361",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0A746",
+          "on": "E816BC1200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF35B51",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0ABC4",
+          "on": "E888AF1200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF35851",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0BAC1",
+          "on": "E88B9D1200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF35111",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0C299",
+          "on": "E8738E1200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F7A1",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0DD6D",
+          "on": "E82F1A1200909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F741",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE10A99",
+          "on": "E8A3EC1100909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F6C1",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE129B1",
+          "on": "E80BCD1100909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F631",
+          "on": "C5FA58C0C5FA11808C010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE14BC3",
+          "on": "E869AA1100909090",
+          "off": "C5FA11808C010000",
+          "expected": "C5FA11808C010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Acceleration x2",
+      "type": "checkbox",
+      "description": "Doubles normal acceleration after movement resets.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2F5A1",
+          "on": "C5FA58C0C5FA1180A0010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE042FC",
+          "on": "E8A0B21200909090",
+          "off": "C5FA1180A0010000",
+          "expected": "C5FA1180A0010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F541",
+          "on": "C5FA58C0C5FA1180A0010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE06463",
+          "on": "E8D9901200909090",
+          "off": "C5FA1180A0010000",
+          "expected": "C5FA1180A0010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F491",
+          "on": "C5FA58C0C5FA1180A0010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0BAB1",
+          "on": "E8DB391200909090",
+          "off": "C5FA1180A0010000",
+          "expected": "C5FA1180A0010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F401",
+          "on": "C5FA58C0C5FA1180A0010000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE14BB3",
+          "on": "E849A81100909090",
+          "off": "C5FA1180A0010000",
+          "expected": "C5FA1180A0010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Dash Cooldown",
+      "type": "checkbox",
+      "description": "Dash again as soon as the previous dash ends.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0A559",
+          "on": "9090",
+          "off": "777D",
+          "expected": "777D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Dash Charge",
+      "type": "checkbox",
+      "description": "Quickly reaches the highest available dash stage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE05CEE",
+          "on": "C5FA102D92AE7A05",
+          "off": "C5FA5CAB8C100000",
+          "expected": "C5FA5CAB8C100000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Dash Start",
+      "type": "checkbox",
+      "description": "Removes most of the delay before a dash.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0A91A",
+          "on": "C5FA1005AEC97A05",
+          "off": "C5FA1083A0050000",
+          "expected": "C5FA1083A0050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash Speed x2",
+      "type": "checkbox",
+      "description": "Doubles the speed limit during dashes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2F381",
+          "on": "C5FA104C0108C5F258C9C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0B287",
+          "on": "E8F540120090",
+          "off": "C5FA104C0108",
+          "expected": "C5FA104C0108",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash Duration x2",
+      "type": "checkbox",
+      "description": "Dashes last twice as long and travel farther.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2F2F1",
+          "on": "C5FA1054010CC5EA58D2C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0B28D",
+          "on": "E85F40120090",
+          "off": "C5FA1054010C",
+          "expected": "C5FA1054010C",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F271",
+          "on": "C5FA1044080CC5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE05E4B",
+          "on": "E82194120090",
+          "off": "C5FA1044080C",
+          "expected": "C5FA1044080C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash Acceleration x2",
+      "type": "checkbox",
+      "description": "Reaches dash speed faster.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2F1E1",
+          "on": "C5FA10440104C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0B281",
+          "on": "E85B3F120090",
+          "off": "C5FA10440104",
+          "expected": "C5FA10440104",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Improved Dash Steering",
+      "type": "checkbox",
+      "description": "[Experimental] Gives you more time to steer a dash.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2F131",
+          "on": "C5FA108398050000C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0B66F",
+          "on": "E8BD3A1200909090",
+          "off": "C5FA108398050000",
+          "expected": "C5FA108398050000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2F0A1",
+          "on": "C4C172588C2498050000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2CB91",
+          "on": "C4C172588C2498050000E901250000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE05F4D",
+          "on": "E83F6C12009090909090",
+          "off": "C4C172588C2498050000",
+          "expected": "C4C172588C2498050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash With Any Object",
+      "type": "checkbox",
+      "description": "Lets Asterix charge a dash with heavy objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0A46B",
+          "on": "90E935FFFFFF",
+          "off": "0F8535FFFFFF",
+          "expected": "0F8535FFFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0A4D7",
+          "on": "EBE3",
+          "off": "75E3",
+          "expected": "75E3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Extended Coyote Time",
+      "type": "checkbox",
+      "description": "Allows airborne dashes for longer after leaving a ledge.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE08448",
+          "on": "C5FA100534887A0590",
+          "off": "C4C17A108650050000",
+          "expected": "C4C17A108650050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Weapons & Throwing]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2C8D1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Weapon Durability",
+      "type": "checkbox",
+      "description": "[Experimental] Protects throwable objects, including enemy items. Disable for puzzles that require breaking objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2C481",
+          "on": "4D399A400300000F94C084C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2C211",
+          "on": "4C8D1D0833F9FFE964020000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2C011",
+          "on": "4C8B53204D8B12E9F4010000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF2BCE1",
+          "on": "80BB02010000007401C3E921030000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE2AB15",
+          "on": "E8C71110009090",
+          "off": "80BB0201000000",
+          "expected": "80BB0201000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Asterix Can Carry Heavy Objects",
+      "type": "checkbox",
+      "description": "[Experimental] Lets Asterix pick up more objects, including heavy ones.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE057CC",
+          "on": "90E9CF000000",
+          "off": "0F85CF000000",
+          "expected": "0F85CF000000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0CF11",
+          "on": "90E90AFDFFFF",
+          "off": "0F850AFDFFFF",
+          "expected": "0F850AFDFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Obelix Pickup Override",
+      "type": "checkbox",
+      "description": "[Experimental] Lets Obelix grab normally restricted objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0589B",
+          "on": "909090909090",
+          "off": "0F844EFFFFFF",
+          "expected": "0F844EFFFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0xE0CC1B",
+          "on": "909090909090",
+          "off": "0F84F6020000",
+          "expected": "0F84F6020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Throw Charge",
+      "type": "checkbox",
+      "description": "Fully charges throws almost instantly.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE07193",
+          "on": "C5FA1005ED997A05",
+          "off": "C5FA5C83B8070000",
+          "expected": "C5FA5C83B8070000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Volley Charge",
+      "type": "checkbox",
+      "description": "[Experimental] Shortens the charge time when catching and returning objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0D14D",
+          "on": "C5FA10051B397A05",
+          "off": "C5FA1083E4070000",
+          "expected": "C5FA1083E4070000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Throw Damage x4",
+      "type": "checkbox",
+      "description": "Quadruples the base damage of thrown objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2B6D1",
+          "on": "C1E00241898774040000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC5F37",
+          "on": "E8955706009090",
+          "off": "41898774040000",
+          "expected": "41898774040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Throw Speed x2",
+      "type": "checkbox",
+      "description": "Doubles the speed of thrown objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2B3C1",
+          "on": "C5FA104CFA0CC5F258C9C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC5F1D",
+          "on": "E89F54060090",
+          "off": "C5FA104CFA0C",
+          "expected": "C5FA104CFA0C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rebound Damage x2",
+      "type": "checkbox",
+      "description": "Doubles the damage bonus on qualifying rebounds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF2AF81",
+          "on": "C5FA598000030000C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC6CE1",
+          "on": "E89B420600909090",
+          "off": "C5FA598000030000",
+          "expected": "C5FA598000030000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF29FC1",
+          "on": "C5FA598000030000C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC71C9",
+          "on": "E8F32D0600909090",
+          "off": "C5FA598000030000",
+          "expected": "C5FA598000030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rebound Points x2",
+      "type": "checkbox",
+      "description": "Doubles the points gained from qualifying rebounds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF29F61",
+          "on": "C5FA598000030000C5FA58C0C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC74EF",
+          "on": "E86D2A0600909090",
+          "off": "C5FA598000030000",
+          "expected": "C5FA598000030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Throw Range x2",
+      "type": "checkbox",
+      "description": "Doubles the travel range of charged throws.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF29EB1",
+          "on": "C5FA58C0C4C17A118768040000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC5FEE",
+          "on": "E8BE3E060090909090",
+          "off": "C4C17A118768040000",
+          "expected": "C4C17A118768040000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF29E21",
+          "on": "C5FA108998000000C5F258C9C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE09763",
+          "on": "E8B9061200909090",
+          "off": "C5FA108998000000",
+          "expected": "C5FA108998000000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF28721",
+          "on": "C5FA1091A0000000C5EA58D2C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE09720",
+          "on": "E8FCEF1100909090",
+          "off": "C5FA1091A0000000",
+          "expected": "C5FA1091A0000000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF286C1",
+          "on": "C5FA10899C000000C5F258C9C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE09718",
+          "on": "E8A4EF1100909090",
+          "off": "C5FA10899C000000",
+          "expected": "C5FA10899C000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Throw Wear",
+      "type": "checkbox",
+      "description": "Stops normal throws from wearing out the object.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC7487",
+          "on": "9090909090",
+          "off": "E85436F6FF",
+          "expected": "E85436F6FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Melee Weapon Wear",
+      "type": "checkbox",
+      "description": "Prevents weapon wear from regular melee hits.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE0FFAC",
+          "on": "9090909090",
+          "off": "E82FAB0100",
+          "expected": "E82FAB0100",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Golden Drops",
+      "type": "checkbox",
+      "description": "[Experimental] Makes eligible newly spawned fragments golden.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC8044",
+          "on": "90E99D000000",
+          "off": "0F869D000000",
+          "expected": "0F869D000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Fragile Objects",
+      "type": "checkbox",
+      "description": "[Experimental] Removes fragile behavior from supported items. Reload the level for full effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC0D50",
+          "on": "9090",
+          "off": "750C",
+          "expected": "750C",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC11D9",
+          "on": "9090",
+          "off": "7506",
+          "expected": "7506",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC1B9D",
+          "on": "9090",
+          "off": "7509",
+          "expected": "7509",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC841A",
+          "on": "9090",
+          "off": "7509",
+          "expected": "7509",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC317B",
+          "on": "EB1F",
+          "off": "741F",
+          "expected": "741F",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC4466",
+          "on": "EB1E",
+          "off": "741E",
+          "expected": "741E",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC5B4D",
+          "on": "90E9CF060000",
+          "off": "0F84CF060000",
+          "expected": "0F84CF060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Objects Can Block",
+      "type": "checkbox",
+      "description": "[Experimental] Lets held objects act as shields.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE151B9",
+          "on": "909090909090",
+          "off": "0F8444010000",
+          "expected": "0F8444010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "360 Degree Shield",
+      "type": "checkbox",
+      "description": "Blocks attacks from any direction with a shield.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE152DB",
+          "on": "9090",
+          "off": "7626",
+          "expected": "7626",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Object Spawns",
+      "type": "checkbox",
+      "description": "[Experimental] Removes the active item limit at object dispensers.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE97166",
+          "on": "9090",
+          "off": "7D16",
+          "expected": "7D16",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Rebound Wear",
+      "type": "checkbox",
+      "description": "Stops bouncing weapons from losing durability on rebounds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC3792",
+          "on": "9090909090",
+          "off": "E84973F6FF",
+          "expected": "E84973F6FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Shield Wear",
+      "type": "checkbox",
+      "description": "Blocking attacks no longer wears down a shield.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE152FA",
+          "on": "9090909090",
+          "off": "E8E1570100",
+          "expected": "E8E1570100",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Piercing Throws",
+      "type": "checkbox",
+      "description": "[Experimental] Lets thrown objects pass through targets. May affect puzzle objects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC2D12",
+          "on": "909090909090",
+          "off": "0F847D010000",
+          "expected": "0F847D010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC3A1A",
+          "on": "909090909090",
+          "off": "0F8493000000",
+          "expected": "0F8493000000",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC3A79",
+          "on": "9090",
+          "off": "7407",
+          "expected": "7407",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC448D",
+          "on": "909090909090",
+          "off": "0F841F010000",
+          "expected": "0F841F010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC4588",
+          "on": "9090",
+          "off": "7407",
+          "expected": "7407",
+          "absolute": false
+        },
+        {
+          "offset": "0xEC7465",
+          "on": "9090",
+          "off": "7407",
+          "expected": "7407",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Enemies]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF28611",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Reinforcement Calls",
+      "type": "checkbox",
+      "description": "Stops squad leaders from calling reinforcements.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE520B6",
+          "on": "90E97D050000",
+          "off": "0F847D050000",
+          "expected": "0F847D050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Squad Boosts",
+      "type": "checkbox",
+      "description": "Stops squad leaders from boosting nearby troops.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE51398",
+          "on": "90E9F5060000",
+          "off": "0F84F5060000",
+          "expected": "0F84F5060000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE51E12",
+          "on": "90E97E000000",
+          "off": "0F8E7E000000",
+          "expected": "0F8E7E000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Enemy Melee Damage",
+      "type": "checkbox",
+      "description": "[Experimental] Stops regular enemy strikes from dealing damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE57505",
+          "on": "9090909090",
+          "off": "E8D635FDFF",
+          "expected": "E8D635FDFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Speed Boosts",
+      "type": "checkbox",
+      "description": "Removes the movement bonus from enemy buffs. Toggle between fights.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE504E9",
+          "on": "C5FA1005B70276059090",
+          "off": "C4C17A1084245C060000",
+          "expected": "C4C17A1084245C060000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE5DDFB",
+          "on": "C5FA1005A5297505",
+          "off": "C5FA10875C060000",
+          "expected": "C5FA10875C060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slow Enemy Walking",
+      "type": "checkbox",
+      "description": "[Experimental] Slows enemies when they return to walking speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE5AD3A",
+          "on": "C5FA1005CE647505",
+          "off": "C5FA108310060000",
+          "expected": "C5FA108310060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Weak Enemy Throws",
+      "type": "checkbox",
+      "description": "Limits supported enemy throws to 1 damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEC6D45",
+          "on": "41BE0100000090",
+          "off": "448BB018030000",
+          "expected": "448BB018030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Score & Combo]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF28581",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Score x10",
+      "type": "checkbox",
+      "description": "Multiplies points earned from positive combo gains by ten.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF26861",
+          "on": "4401B3E8030000C3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF26801",
+          "on": "456BF60AE957000000",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B64",
+          "on": "E898DC0F009090",
+          "off": "4401B3E8030000",
+          "expected": "4401B3E8030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Combo",
+      "type": "checkbox",
+      "description": "[Experimental] Prevents your combo counter from decreasing.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF26721",
+          "on": "89B3E4030000C3",
+          "off": "CCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xF26691",
+          "on": "3BB3E40300007D01C3E982000000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B71",
+          "on": "E81BDB0F0090",
+          "off": "89B3E4030000",
+          "expected": "89B3E4030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "High Best Combo",
+      "type": "checkbox",
+      "description": "Sets your best combo to 9999 when it updates.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE28C44",
+          "on": "C5FA1005284E7905",
+          "off": "C5F82E87F4030000",
+          "expected": "C5F82E87F4030000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28C4C",
+          "on": "9090",
+          "off": "7608",
+          "expected": "7608",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Challenges & Statistics]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF24941",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemy Kills x10",
+      "type": "checkbox",
+      "description": "Counts ten kills for each regular enemy defeated.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF23E31",
+          "on": "418386F00300000AC3",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE5B99B",
+          "on": "E891840C009090",
+          "off": "41FF86F0030000",
+          "expected": "41FF86F0030000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF1F951",
+          "on": "418386F00300000AC3",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE5BB1C",
+          "on": "E8303E0C009090",
+          "off": "41FF86F0030000",
+          "expected": "41FF86F0030000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemy Hits x10",
+      "type": "checkbox",
+      "description": "Counts each recorded hit on enemies ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF1F8C1",
+          "on": "418386000400000AC3",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE5B93B",
+          "on": "E8813F0C009090",
+          "off": "41FF8600040000",
+          "expected": "41FF8600040000",
+          "absolute": false
+        },
+        {
+          "offset": "0xF1E271",
+          "on": "418386000400000AC3",
+          "off": "CCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE5BB05",
+          "on": "E867270C009090",
+          "off": "41FF8600040000",
+          "expected": "41FF8600040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hits With Romans x10",
+      "type": "checkbox",
+      "description": "Counts ten hits when using a Roman as a weapon.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF19601",
+          "on": "8387040400000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28AE4",
+          "on": "E8180B0F0090",
+          "off": "FF8704040000",
+          "expected": "FF8704040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Throw Hits x10",
+      "type": "checkbox",
+      "description": "Counts each successful throw hit ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF19571",
+          "on": "8387080400000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28AF4",
+          "on": "E8780A0F0090",
+          "off": "FF8708040000",
+          "expected": "FF8708040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Stakes Destroyed x10",
+      "type": "checkbox",
+      "description": "Counts each destroyed stake ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF153C1",
+          "on": "83870C0400000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B04",
+          "on": "E8B8C80E0090",
+          "off": "FF870C040000",
+          "expected": "FF870C040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ham Eaten x10",
+      "type": "checkbox",
+      "description": "Counts each ham ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF14AA1",
+          "on": "8387100400000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B14",
+          "on": "E888BF0E0090",
+          "off": "FF8710040000",
+          "expected": "FF8710040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Passes Caught x10",
+      "type": "checkbox",
+      "description": "Counts each caught pass ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF149B1",
+          "on": "8387180400000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B44",
+          "on": "E868BE0E0090",
+          "off": "FF8718040000",
+          "expected": "FF8718040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Buoy Hits x10",
+      "type": "checkbox",
+      "description": "Counts ten hits when throwing buoys at Romans.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF138F1",
+          "on": "8387DC0200000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE4ED64",
+          "on": "E8884B0C0090",
+          "off": "FF87DC020000",
+          "expected": "FF87DC020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Thrower Interruptions x10",
+      "type": "checkbox",
+      "description": "Counts each interrupted thrower ten times.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF13891",
+          "on": "8387E80200000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE4ED74",
+          "on": "E8184B0C0090",
+          "off": "FF87E8020000",
+          "expected": "FF87E8020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dead Zone Kills x10",
+      "type": "checkbox",
+      "description": "Counts ten kills for each Roman knocked out of bounds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF137E1",
+          "on": "8387E40200000AC3",
+          "off": "CCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE4ED94",
+          "on": "E8484A0C0090",
+          "off": "FF87E4020000",
+          "expected": "FF87E4020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Roman Points x10",
+      "type": "checkbox",
+      "description": "Multiplies challenge points earned with Romans by ten.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF13751",
+          "on": "6BF60A01B7E0020000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE4ED84",
+          "on": "E8C8490C0090",
+          "off": "01B7E0020000",
+          "expected": "01B7E0020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Dash Distance Counter x10",
+      "type": "checkbox",
+      "description": "Multiplies the distance credited for dashes by ten.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF094A1",
+          "on": "6BC00A898714040000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCC",
+          "expected": "CCCCCCCCCCCCCCCCCCCC",
+          "absolute": false
+        },
+        {
+          "offset": "0xE28B34",
+          "on": "E868090E0090",
+          "off": "898714040000",
+          "expected": "898714040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Timer & Badges]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF09131",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Level Timer",
+      "type": "checkbox",
+      "description": "Stops the level clock while you play.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE50334",
+          "on": "9090909090909090",
+          "off": "C5FA1187D0020000",
+          "expected": "C5FA1187D0020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Gold Time Badge",
+      "type": "checkbox",
+      "description": "Awards gold for time regardless of your finish time.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE9A256",
+          "on": "909090",
+          "off": "0F42C1",
+          "expected": "0F42C1",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9B483",
+          "on": "909090",
+          "off": "0F42C1",
+          "expected": "0F42C1",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9C689",
+          "on": "909090",
+          "off": "0F47C1",
+          "expected": "0F47C1",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9E75A",
+          "on": "909090",
+          "off": "0F42C1",
+          "expected": "0F42C1",
+          "absolute": false
+        },
+        {
+          "offset": "0xEA1EF0",
+          "on": "909090",
+          "off": "0F47C1",
+          "expected": "0F47C1",
+          "absolute": false
+        },
+        {
+          "offset": "0xEA2153",
+          "on": "909090",
+          "off": "0F42C1",
+          "expected": "0F42C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Gold Score Badge",
+      "type": "checkbox",
+      "description": "Awards gold regardless of your score.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE99094",
+          "on": "909090",
+          "off": "0F47C1",
+          "expected": "0F47C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Gold Hit Badge",
+      "type": "checkbox",
+      "description": "Awards gold regardless of how many hits you take.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE98FA2",
+          "on": "909090",
+          "off": "0F4CC1",
+          "expected": "0F4CC1",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9A69C",
+          "on": "909090",
+          "off": "0F4CC2",
+          "expected": "0F4CC2",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9B8B8",
+          "on": "909090",
+          "off": "0F4CC2",
+          "expected": "0F4CC2",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9D31D",
+          "on": "909090",
+          "off": "0F4CC1",
+          "expected": "0F4CC1",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9F3FF",
+          "on": "909090",
+          "off": "0F4CC2",
+          "expected": "0F4CC2",
+          "absolute": false
+        },
+        {
+          "offset": "0xEA35E2",
+          "on": "909090",
+          "off": "0F4CC1",
+          "expected": "0F4CC1",
+          "absolute": false
+        },
+        {
+          "offset": "0xEA3CD4",
+          "on": "909090",
+          "off": "0F4CC2",
+          "expected": "0F4CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Easy Special Badges",
+      "type": "checkbox",
+      "description": "[Experimental] Treats supported level challenges as completed when results are checked.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE9942E",
+          "on": "EB03",
+          "off": "7D03",
+          "expected": "7D03",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99552",
+          "on": "EB03",
+          "off": "7D03",
+          "expected": "7D03",
+          "absolute": false
+        },
+        {
+          "offset": "0xE9965D",
+          "on": "EB03",
+          "off": "7D03",
+          "expected": "7D03",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99781",
+          "on": "EB03",
+          "off": "7D03",
+          "expected": "7D03",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99ADC",
+          "on": "EB02",
+          "off": "7D02",
+          "expected": "7D02",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99B7C",
+          "on": "EB02",
+          "off": "7D02",
+          "expected": "7D02",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99C1C",
+          "on": "EB02",
+          "off": "7D02",
+          "expected": "7D02",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99CBC",
+          "on": "EB02",
+          "off": "7D02",
+          "expected": "7D02",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99D60",
+          "on": "EB02",
+          "off": "7602",
+          "expected": "7602",
+          "absolute": false
+        },
+        {
+          "offset": "0xE998A9",
+          "on": "9090",
+          "off": "7722",
+          "expected": "7722",
+          "absolute": false
+        },
+        {
+          "offset": "0xE99A2F",
+          "on": "B00190",
+          "off": "0F9FC0",
+          "expected": "0F9FC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Level Select & Collectibles]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xF07C71",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Saved Levels",
+      "type": "checkbox",
+      "description": "[Experimental] Lists all levels with existing save entries. Reopen level select.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xEB51AC",
+          "on": "9090",
+          "off": "74E2",
+          "expected": "74E2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show All Collectibles Found",
+      "type": "checkbox",
+      "description": "[Experimental] Marks all four slots as found in the level overview. May only affect the display.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE3ED72",
+          "on": "42C6043001",
+          "off": "42C6043000",
+          "expected": "42C6043000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE3ED9F",
+          "on": "C6041001",
+          "off": "C6041000",
+          "expected": "C6041000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE3EDC8",
+          "on": "C6041001",
+          "off": "C6041000",
+          "expected": "C6041000",
+          "absolute": false
+        },
+        {
+          "offset": "0xE3EDE4",
+          "on": "C6040801",
+          "off": "C6040800",
+          "expected": "C6040800",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

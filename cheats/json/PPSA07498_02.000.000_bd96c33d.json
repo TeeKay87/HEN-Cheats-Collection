@@ -1,0 +1,2370 @@
+{
+  "name": "Asterix & Obelix XXL 3: The Crystal Menhir",
+  "id": "PPSA07498",
+  "version": "02.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Health & Potions]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6001E3",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Blocks hit reactions and damage from enemy attacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7064FC",
+          "on": "E985050000909090909090",
+          "off": "84C0740F410A9D10420000",
+          "expected": "84C0740F410A9D10420000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "[Experimental] Prevents direct health loss from damage events.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7081BE",
+          "on": "C390909090",
+          "off": "E95D18F3FF",
+          "expected": "E95D18F3FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magic Potion",
+      "type": "checkbox",
+      "description": "Keeps your potions when you drink them.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7142B1",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x714345",
+          "on": "9090",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Full Potions",
+      "type": "checkbox",
+      "description": "Refills all available potion slots automatically.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70B6BC",
+          "on": "89C8E94D000000909090909090909090",
+          "off": "498B542420488B522080BA6D18000000",
+          "expected": "498B542420488B522080BA6D18000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Health on Level Reset",
+      "type": "checkbox",
+      "description": "[Experimental] Restores both heroes to full health during level resets.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x707FF1",
+          "on": "EB17",
+          "off": "7417",
+          "expected": "7417",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6005C8",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hero Speed x0.5",
+      "type": "checkbox",
+      "description": "Slows your hero to half speed. Use one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B80000003FC5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hero Speed x2",
+      "type": "checkbox",
+      "description": "Increases hero speed to 2 times normal. Use one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800000040C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hero Speed x4",
+      "type": "checkbox",
+      "description": "Increases hero speed to 4 times normal. Use one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800008040C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hero Speed x8",
+      "type": "checkbox",
+      "description": "Increases hero speed to 8 times normal. Use one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CF82",
+          "on": "B800000041C5F96EC0E927000000",
+          "off": "31C94180BC24F8460000000F94C2",
+          "expected": "31C94180BC24F8460000000F94C2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat & Idefix]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x60128A",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Combo Gauge",
+      "type": "checkbox",
+      "description": "Keeps the special attack gauge full after it changes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728802",
+          "on": "90909090",
+          "off": "C5EA5DC9",
+          "expected": "C5EA5DC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Combo Timer",
+      "type": "checkbox",
+      "description": "Stops your combo from expiring between hits.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70C065",
+          "on": "90909090",
+          "off": "C5F25C0E",
+          "expected": "C5F25C0E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Full Combo Gauge",
+      "type": "checkbox",
+      "description": "Fills the special attack gauge on a successful combo hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728BC6",
+          "on": "C5FA1083403C000090909090",
+          "off": "C5F2588B3C3C0000C5FA58C1",
+          "expected": "C5F2588B3C3C0000C5FA58C1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Gain x2",
+      "type": "checkbox",
+      "description": "Multiplies normal combo energy gain by 2. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D62F34C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Gain x5",
+      "type": "checkbox",
+      "description": "Multiplies normal combo energy gain by 5. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D66F44C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Gain x10",
+      "type": "checkbox",
+      "description": "Multiplies normal combo energy gain by 10. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728B9A",
+          "on": "C5FA100D22F34C00",
+          "off": "C5FA100D0A1A4D00",
+          "expected": "C5FA100D0A1A4D00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Idefix Gauge",
+      "type": "checkbox",
+      "description": "Calling Idefix no longer drains his gauge.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7294E9",
+          "on": "C787AC3500000000803FC5FA1087AC35000090909090909090909090",
+          "off": "C5FA100DF7114D00C5F25EC0C5FA5887AC350000C5FA1187AC350000",
+          "expected": "C5FA100DF7114D00C5F25EC0C5FA5887AC350000C5FA1187AC350000",
+          "absolute": false
+        },
+        {
+          "offset": "0x727CCE",
+          "on": "C783AC3500000000803FC5FA1083AC35000090909090909090909090",
+          "off": "C5FA100D122A4D00C5F25EC0C5FA5883AC350000C5FA1183AC350000",
+          "expected": "C5FA100D122A4D00C5F25EC0C5FA5883AC350000C5FA1183AC350000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Idefix Recharge",
+      "type": "checkbox",
+      "description": "Refills the Idefix gauge as soon as it starts recharging.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x70CE9F",
+          "on": "C5F828C8909090909090909090909090909090",
+          "off": "C4C17A5E942450350000C4C16A5917C5F259CA",
+          "expected": "C4C17A5E942450350000C4C16A5917C5F259CA",
+          "absolute": false
+        },
+        {
+          "offset": "0x70CE34",
+          "on": "C5F828D19090909090909090909090",
+          "off": "C4C1725E942458350000C4C16A5917",
+          "expected": "C4C1725E942458350000C4C16A5917",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Combo Multiplier",
+      "type": "checkbox",
+      "description": "Grants the highest available energy multiplier from the first hit.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728E6E",
+          "on": "9090",
+          "off": "77F0",
+          "expected": "77F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Helmets & Shop]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601497",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Helmets",
+      "type": "checkbox",
+      "description": "Keep your helmets after a purchase. You still need enough to buy.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x699CE8",
+          "on": "909090",
+          "off": "4429E2",
+          "expected": "4429E2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox",
+      "description": "Buy available items even with no helmets.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x695EBD",
+          "on": "39C090",
+          "off": "4139C5",
+          "expected": "4139C5",
+          "absolute": false
+        },
+        {
+          "offset": "0x699CE5",
+          "on": "4531E4",
+          "off": "4189C4",
+          "expected": "4189C4",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Multiplier x2",
+      "type": "checkbox",
+      "description": "Multiplies helmet gains by 2. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF6024189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Multiplier x5",
+      "type": "checkbox",
+      "description": "Multiplies helmet gains by 5. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF6054189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Helmet Multiplier x10",
+      "type": "checkbox",
+      "description": "Multiplies helmet gains by 10. Use one rate.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66F36D",
+          "on": "6BF60A4189F64889FB31C901F00F48C189C6",
+          "off": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "expected": "4189F64889FB01F089C1C1F91FC4E270F2F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Shop Items",
+      "type": "checkbox",
+      "description": "Makes techniques and upgrades available in the shop.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x695F3E",
+          "on": "B30190",
+          "off": "0F95C3",
+          "expected": "0F95C3",
+          "absolute": false
+        },
+        {
+          "offset": "0x696010",
+          "on": "B30190",
+          "off": "0F95C3",
+          "expected": "0F95C3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Menus & Progression]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601643",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enable Built-in Cheats",
+      "type": "checkbox",
+      "description": "Enables developer commands and the cheat save menu. Return to the main menu.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x3880C0",
+          "on": "B00190909090",
+          "off": "8A8709050000",
+          "expected": "8A8709050000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Show Cheat Save Menu",
+      "type": "checkbox",
+      "description": "Shows the developer save list when the main menu opens.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x67F6F1",
+          "on": "9090",
+          "off": "7459",
+          "expected": "7459",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Combo Debug Display",
+      "type": "checkbox",
+      "description": "Shows energy gains during combat.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x728AAD",
+          "on": "9090",
+          "off": "743F",
+          "expected": "743F",
+          "absolute": false
+        },
+        {
+          "offset": "0x728AC5",
+          "on": "9090",
+          "off": "7427",
+          "expected": "7427",
+          "absolute": false
+        },
+        {
+          "offset": "0x7F30BA",
+          "on": "909090909090",
+          "off": "0F84C9000000",
+          "expected": "0F84C9000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock World Map Destinations",
+      "type": "checkbox",
+      "description": "[Experimental] Makes visited and locked regions selectable on the map.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x68F443",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Fast Travel",
+      "type": "checkbox",
+      "description": "[Experimental] Allows travel from a locked region when other conditions are met.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x682057",
+          "on": "9090",
+          "off": "74CA",
+          "expected": "74CA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Allow Menhir",
+      "type": "checkbox",
+      "description": "[Experimental] Keeps the Menhir available when the game tries to hide it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x66EDB8",
+          "on": "9090",
+          "off": "7454",
+          "expected": "7454",
+          "absolute": false
+        },
+        {
+          "offset": "0x66EE6B",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Special Moves & Menhir Powers",
+      "type": "checkbox",
+      "description": "Enables special moves and elemental powers while active.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x671180",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x6712C0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Player]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601778",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Full Health",
+      "type": "checkbox",
+      "description": "Press Dash to restore all hearts. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72618B",
+          "on": "909090909090",
+          "off": "0F8499000000",
+          "expected": "0F8499000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9A8870000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add Health",
+      "type": "checkbox",
+      "description": "Press Dash to recover two health points. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72602B",
+          "on": "909090909090",
+          "off": "0F8499000000",
+          "expected": "0F8499000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E948860000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Remove Health",
+      "type": "checkbox",
+      "description": "Press Dash to lose two health points. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726108",
+          "on": "9090",
+          "off": "7449",
+          "expected": "7449",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E938870000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Kill Player",
+      "type": "checkbox",
+      "description": "Press Dash to drain your remaining health. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72A6E8",
+          "on": "9090",
+          "off": "7449",
+          "expected": "7449",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E918CD0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill Potions",
+      "type": "checkbox",
+      "description": "Press Dash to refill your potions. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726268",
+          "on": "909090909090",
+          "off": "0F84AB000000",
+          "expected": "0F84AB000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E998880000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Combo Gauge",
+      "type": "checkbox",
+      "description": "Press Dash to fill the special attack gauge. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x7265C8",
+          "on": "9090",
+          "off": "7445",
+          "expected": "7445",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9F88B0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Kill All Enemies",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to clear nearby enemies. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726B48",
+          "on": "9090",
+          "off": "7415",
+          "expected": "7415",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E978910000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Change Difficulty",
+      "type": "checkbox",
+      "description": "Press Dash to cycle through the difficulty levels. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726538",
+          "on": "9090",
+          "off": "746A",
+          "expected": "746A",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9688B0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Switch Solo or Co-op",
+      "type": "checkbox",
+      "description": "Press Dash to switch between solo and co-op. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72663C",
+          "on": "9090",
+          "off": "746F",
+          "expected": "746F",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9688C0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill Idefix Gauge",
+      "type": "checkbox",
+      "description": "Press Dash to refill the Idefix gauge as Obelix. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "80BFE1220000007405E9BFACFEFFC39090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Toggle HUD",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to hide or show the main HUD. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742A4883BFF00A0000007420488BBF380B00004885FF741431F6F6871402000010400F95C631D2E9A2DFC0FFC39090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to bring back the Menhir in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740FBE01000000BA01000000E9AD00F5FFC39090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Difficulty - Easy",
+      "type": "checkbox",
+      "description": "Press Dash to switch to Easy difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE00000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Difficulty - Medium",
+      "type": "checkbox",
+      "description": "Press Dash to switch to Medium difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE01000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Difficulty - Hard",
+      "type": "checkbox",
+      "description": "Press Dash to switch to Hard difficulty. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE02000000E9C22AF5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Helmets & Shop]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6018A3",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 1,000 Helmets",
+      "type": "checkbox",
+      "description": "Press Dash to gain 1,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABEE8030000E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 10,000 Helmets",
+      "type": "checkbox",
+      "description": "Press Dash to gain 10,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABE10270000E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Add 100,000 Helmets",
+      "type": "checkbox",
+      "description": "Press Dash to gain 100,000 helmets. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000740ABEA0860100E99219F5FFC390909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set 999,999 Helmets",
+      "type": "checkbox",
+      "description": "Press Dash to set your helmet balance to 999,999. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007411C787601800003F420F0031F6E98B19F5FFC3909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Open Shop Anywhere",
+      "type": "checkbox",
+      "description": "Press Dash to open the shop. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x72673D",
+          "on": "909090909090",
+          "off": "0F8484000000",
+          "expected": "0F8484000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9588D0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Teleportation]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601956",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Teleport Forward",
+      "type": "checkbox",
+      "description": "Press Dash to move forward. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726E00",
+          "on": "909090909090",
+          "off": "0F846C010000",
+          "expected": "0F846C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E918940000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Teleport to Hint",
+      "type": "checkbox",
+      "description": "Press Dash to reach the current hint. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726BA2",
+          "on": "909090909090",
+          "off": "0F8403020000",
+          "expected": "0F8403020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9B8910000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Teleport to Collectible",
+      "type": "checkbox",
+      "description": "Press Dash to reach the tracked collectible. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x726A90",
+          "on": "9090",
+          "off": "7476",
+          "expected": "7476",
+          "absolute": false
+        },
+        {
+          "offset": "0x71D9B3",
+          "on": "E9A8900000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Teleport to Secondary Quest",
+      "type": "checkbox",
+      "description": "Press Dash to cycle through side quests. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "E9388E0000909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Story Abilities]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601E95",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Rock Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Rock Menhir in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE02000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Ice Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Ice Menhir in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE03000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Magnetic Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Magnetic Menhir in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE04000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Fire Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Fire Menhir in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE05000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Power Charge",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix Power Charge in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE06000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Carry Enemy",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix Carry Enemy in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE07000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Uppercut",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix Uppercut in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE08000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix 360",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix 360 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE09000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Power Charge",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix Power Charge in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0A000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Carry Enemy",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix Carry Enemy in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0B000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Swing",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix Swing in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0C000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix 360",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix 360 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0D000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Special Combo Gauge",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Special Combo Gauge in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007414BE0E000000BA0100000031C94531C0E988FFF4FFC3909090909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Menhir Powers",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all four Menhir powers in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742B4889FA488DBFDE170000B904000000B001F3AA4889D7BE05000000BA0100000031C96A014158E971FFF4FFC390",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Fighting Abilities & Menhir",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all special moves and Menhir powers in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC405000000742B4889FA488DBFDE170000B90D000000B001F3AA4889D7BE05000000BA0100000031C96A014158E971FFF4FFC390",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Progression]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601EF6",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Chapters",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to open all six regions in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF3F180000B906000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Thule",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to unlock Thule in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF40180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Tyre",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to unlock Tyre in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF41180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Crete",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to unlock Crete in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF42180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Rome",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to unlock Rome in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF43180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Crete 2",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to unlock Crete 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074174889FA488DBF44180000B901000000B001F3AA4889D7C3C3909090909090909090909090909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Collectible Counts]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601F62",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Gaul",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Gaul in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6B80100004881C794170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Thule",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Thule in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6D00100004881C7A0170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Tyre",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Tyre in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6E80100004881C7AC170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Crete",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Crete in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6000200004881C7B8170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Rome",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Rome in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6180200004881C7C4170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - Crete 2",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for Crete 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6300200004881C7D0170000B90100000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Collectible Counts - All Regions",
+      "type": "checkbox",
+      "description": "[Experimental] Press Dash to fill collectible totals for all regions in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC4050000007428488BB7B80800004885F6741C4881C6B80100004881C794170000B90600000048A5A54883C60CE2F7C390909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Shop Unlocks]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x601FA5",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Entire Shop",
+      "type": "checkbox",
+      "description": "Press Dash to make every technique and upgrade available in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074224889FA488DBFEB170000B916000000B001F3AA4889D74881C717180000B114F3AAC3C390909090909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Fighting Techniques",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all fighting techniques in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF01180000B916000000B001F3AA4889D7BE15000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Upgrades]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x6022B1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Upgrades",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all upgrades in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B914000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Health Upgrades",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all health upgrades in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B905000000B001F3AA4889D7BE04000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Health Upgrade 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock health upgrade 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2B180000B901000000B001F3AA4889D7BE00000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Health Upgrade 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock health upgrade 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2C180000B901000000B001F3AA4889D7BE01000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Health Upgrade 3",
+      "type": "checkbox",
+      "description": "Press Dash to unlock health upgrade 3 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2D180000B901000000B001F3AA4889D7BE02000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Health Upgrade 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock health upgrade 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2E180000B901000000B001F3AA4889D7BE03000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Health Upgrade 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock health upgrade 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF2F180000B901000000B001F3AA4889D7BE04000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Magic Potion Upgrades",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all magic potion upgrades in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF30180000B905000000B001F3AA4889D7BE09000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Potion Upgrade 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock magic potion upgrade 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF30180000B901000000B001F3AA4889D7BE05000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Potion Upgrade 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock magic potion upgrade 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF31180000B901000000B001F3AA4889D7BE06000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Potion Upgrade 3",
+      "type": "checkbox",
+      "description": "Press Dash to unlock magic potion upgrade 3 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF32180000B901000000B001F3AA4889D7BE07000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Potion Upgrade 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock magic potion upgrade 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF33180000B901000000B001F3AA4889D7BE08000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Potion Upgrade 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock magic potion upgrade 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF34180000B901000000B001F3AA4889D7BE09000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Energy Upgrades",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all energy upgrades in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF35180000B905000000B001F3AA4889D7BE0E000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Upgrade 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock energy upgrade 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF35180000B901000000B001F3AA4889D7BE0A000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Upgrade 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock energy upgrade 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF36180000B901000000B001F3AA4889D7BE0B000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Upgrade 3",
+      "type": "checkbox",
+      "description": "Press Dash to unlock energy upgrade 3 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF37180000B901000000B001F3AA4889D7BE0C000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Upgrade 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock energy upgrade 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF38180000B901000000B001F3AA4889D7BE0D000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Energy Upgrade 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock energy upgrade 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF39180000B901000000B001F3AA4889D7BE0E000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Idefix Upgrades",
+      "type": "checkbox",
+      "description": "Press Dash to unlock all Idefix upgrades in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3A180000B905000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Idefix upgrade 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3A180000B901000000B001F3AA4889D7BE0F000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Idefix upgrade 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3B180000B901000000B001F3AA4889D7BE10000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 3",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Idefix upgrade 3 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3C180000B901000000B001F3AA4889D7BE11000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Idefix upgrade 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3D180000B901000000B001F3AA4889D7BE12000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Idefix Upgrade 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Idefix upgrade 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF3E180000B901000000B001F3AA4889D7BE13000000BA01000000E9E73AF5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Asterix Techniques]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x602455",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Combo 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's combo 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF01180000B901000000B001F3AA4889D7BE00000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Combo 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's combo 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF02180000B901000000B001F3AA4889D7BE01000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Dash",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's Dash in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF05180000B901000000B001F3AA4889D7BE04000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Uppercut Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's uppercut level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF07180000B901000000B001F3AA4889D7BE06000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Uppercut Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's uppercut level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF08180000B901000000B001F3AA4889D7BE07000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix 360 Attack Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's 360 attack level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF09180000B901000000B001F3AA4889D7BE08000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix 360 Attack Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's 360 attack level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0A180000B901000000B001F3AA4889D7BE09000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Grab Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's grab level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0B180000B901000000B001F3AA4889D7BE0A000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Grab Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's grab level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0C180000B901000000B001F3AA4889D7BE0B000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Power Dash Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's power Dash level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0D180000B901000000B001F3AA4889D7BE0C000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Asterix Power Dash Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Asterix's power Dash level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0E180000B901000000B001F3AA4889D7BE0D000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Dash - Obelix Techniques]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x602477",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Combo 4",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's combo 4 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF03180000B901000000B001F3AA4889D7BE02000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Combo 5",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's combo 5 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF04180000B901000000B001F3AA4889D7BE03000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Dash",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's Dash in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF06180000B901000000B001F3AA4889D7BE05000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Swing Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's swing level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF0F180000B901000000B001F3AA4889D7BE0E000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Swing Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's swing level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF10180000B901000000B001F3AA4889D7BE0F000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix 360 Attack Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's 360 attack level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF11180000B901000000B001F3AA4889D7BE10000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix 360 Attack Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's 360 attack level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF12180000B901000000B001F3AA4889D7BE11000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Grab Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's grab level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF13180000B901000000B001F3AA4889D7BE12000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Grab Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's grab level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF14180000B901000000B001F3AA4889D7BE13000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Power Dash Level 1",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's power Dash level 1 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF15180000B901000000B001F3AA4889D7BE14000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Obelix Power Dash Level 2",
+      "type": "checkbox",
+      "description": "Press Dash to unlock Obelix's power Dash level 2 in this save. Use one Dash option.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x71D9B3",
+          "on": "488B7F20488B7F2080BFC40500000074254889FA488DBF16180000B901000000B001F3AA4889D7BE15000000BA01000000E98739F5FFC390909090909090",
+          "off": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "expected": "488B9760090000488D359FB0FEFF4885D20F94C04883BF68090000000F94C14839F2750408C87512C5FA108728360000C5F057C9C5F82EC1763F488B5720",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}

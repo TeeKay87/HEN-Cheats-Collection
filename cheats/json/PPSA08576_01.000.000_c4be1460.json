@@ -1,0 +1,1232 @@
+{
+  "name": "Asterix & Obelix: Slap Them All!",
+  "id": "PPSA08576",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Health & Defense]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x323D8F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Stops hits from draining health.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4265C6",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Ignores incoming hits and their effects.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4263DC",
+          "on": "E93104000090",
+          "off": "0F8530040000",
+          "expected": "0F8530040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Health on Recovery",
+      "type": "checkbox",
+      "description": "Restores all health when recovery runs.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42B86B",
+          "on": "C5FA104018EB259090",
+          "off": "C5FA10401CC5F057C9",
+          "expected": "C5FA10401CC5F057C9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Daze",
+      "type": "checkbox",
+      "description": "Prevents hits from making you dizzy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x426736",
+          "on": "C6403000",
+          "off": "C6403001",
+          "expected": "C6403001",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Knockback",
+      "type": "checkbox",
+      "description": "Stops the launch from normal hits. You can still take damage.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FDA60",
+          "on": "C7401800000000",
+          "off": "C740180000803F",
+          "expected": "C740180000803F",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Blocking",
+      "type": "checkbox",
+      "description": "Hold guard without the usual time limit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FBE0F",
+          "on": "9090",
+          "off": "736B",
+          "expected": "736B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Ignore Player",
+      "type": "checkbox",
+      "description": "Stops enemies from targeting you. Some fights may stall.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x428940",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Energy & Power]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x323E0F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Energy",
+      "type": "checkbox",
+      "description": "Refills energy during normal play.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42B8B9",
+          "on": "C5FA104018EB259090",
+          "off": "C5FA10401CC5F057C9",
+          "expected": "C5FA10401CC5F057C9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Power",
+      "type": "checkbox",
+      "description": "Keeps the power gauge full during recovery.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42B7C1",
+          "on": "90909090",
+          "off": "C5FA5DC1",
+          "expected": "C5FA5DC1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Energy on Hit",
+      "type": "checkbox",
+      "description": "Refills energy when you land a hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42D0A7",
+          "on": "9090",
+          "off": "7605",
+          "expected": "7605",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Power on Hit",
+      "type": "checkbox",
+      "description": "Fills the power gauge when you land a hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42D0FD",
+          "on": "9090",
+          "off": "7605",
+          "expected": "7605",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat & Special Moves]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3335EF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "type": "checkbox",
+      "description": "Drains actor health in one damaging hit. May affect allies.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92BC4C",
+          "on": "C5F057C9",
+          "off": "C5EA5FC9",
+          "expected": "C5EA5FC9",
+          "absolute": false
+        },
+        {
+          "offset": "0x92CBEF",
+          "on": "C5F057C9",
+          "off": "C5EA5FC9",
+          "expected": "C5EA5FC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Damage",
+      "type": "checkbox",
+      "description": "Doubles damage to actors, including friendly targets.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92BC3F",
+          "on": "0F1049100F58C00F57D20F5CC8",
+          "off": "C5FA104910C5E857D2C5F25CC8",
+          "expected": "C5FA104910C5E857D2C5F25CC8",
+          "absolute": false
+        },
+        {
+          "offset": "0x92CBE2",
+          "on": "0F1049100F58C00F57D20F5CC8",
+          "off": "C5FA104910C5E857D2C5F25CC8",
+          "expected": "C5FA104910C5E857D2C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Attacks",
+      "type": "checkbox",
+      "description": "Uses twice the base attack speed for player strikes.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBAFF7E",
+          "on": "C5FA58C09090",
+          "off": "C4C17A594728",
+          "expected": "C4C17A594728",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Shield Break",
+      "type": "checkbox",
+      "description": "Breaks an enemy shield on impact.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92B6FA",
+          "on": "C5F857C0",
+          "off": "C5EA5FC0",
+          "expected": "C5EA5FC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Enemy Daze",
+      "type": "checkbox",
+      "description": "Forces struck actors into a daze when possible.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92BB5A",
+          "on": "9090",
+          "off": "720A",
+          "expected": "720A",
+          "absolute": false
+        },
+        {
+          "offset": "0x92BB60",
+          "on": "9090",
+          "off": "7604",
+          "expected": "7604",
+          "absolute": false
+        },
+        {
+          "offset": "0x92CBB4",
+          "on": "9090",
+          "off": "720A",
+          "expected": "720A",
+          "absolute": false
+        },
+        {
+          "offset": "0x92CBBA",
+          "on": "9090",
+          "off": "7604",
+          "expected": "7604",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Auto Block",
+      "type": "checkbox",
+      "description": "Stops automatic blocks against incoming attacks.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6A8D50",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Invulnerability",
+      "type": "checkbox",
+      "description": "Lets hits bypass actor invulnerability. May affect allies.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92CC90",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Strikes",
+      "type": "checkbox",
+      "description": "Stops normal actor strikes from landing. Projectiles may still hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82DB80",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Enemy Skill Cooldown",
+      "type": "checkbox",
+      "description": "Enemies can reuse skills without waiting.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x827189",
+          "on": "9090",
+          "off": "7736",
+          "expected": "7736",
+          "absolute": false
+        },
+        {
+          "offset": "0x91724E",
+          "on": "31C090",
+          "off": "0F97C0",
+          "expected": "0F97C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Player Hit Freeze",
+      "type": "checkbox",
+      "description": "Removes brief player freezes during combat.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42C560",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Charge",
+      "type": "checkbox",
+      "description": "Removes the charge time limit and energy drain.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB8CF2",
+          "on": "909090909090",
+          "off": "0F83D4010000",
+          "expected": "0F83D4010000",
+          "absolute": false
+        },
+        {
+          "offset": "0xBB8DBF",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Whirlwind",
+      "type": "checkbox",
+      "description": "Keeps Whirlwind from using energy while held.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FF3EF",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Grabbing",
+      "type": "checkbox",
+      "description": "Holding an enemy costs no energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB5F74",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Enemy Slaps",
+      "type": "checkbox",
+      "description": "Removes the forced finisher after repeated slaps.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB5221",
+          "on": "EB08",
+          "off": "7C08",
+          "expected": "7C08",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Throws",
+      "type": "checkbox",
+      "description": "Throw enemies without spending energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB79F9",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Smashes",
+      "type": "checkbox",
+      "description": "Smash grabbed enemies without spending energy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB631E",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Strike Attacks",
+      "type": "checkbox",
+      "description": "Removes the energy cost of standard strike hits.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x92CB06",
+          "on": "90909090",
+          "off": "C5F25CC8",
+          "expected": "C5F25CC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x33367F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Super Jump",
+      "type": "checkbox",
+      "description": "Increases jump height. Watch for stage boundaries.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB916D",
+          "on": "D94120D8C0D95820C6401C0131C09090",
+          "off": "C5FA104120C6401C01C5FA11402031C0",
+          "expected": "C5FA104120C6401C01C5FA11402031C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Low Gravity",
+      "type": "checkbox",
+      "description": "Halves gravity on player jumps. Avoid combining with Super Jump.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBB903F",
+          "on": "8B5044895138C5FB10483CC5F0590D926F1601C5FB114930",
+          "off": "C5FA104044C5FB10483CC5FB114930C5FA114138488B4348",
+          "expected": "C5FA104044C5FB10483CC5FB114930C5FA114138488B4348",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Movement",
+      "type": "checkbox",
+      "description": "Doubles movement from player motion, including some forced moves.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBAEE8B",
+          "on": "0F124B3C0F58C10F58C10F134310",
+          "off": "C5FB104B3CC5F858C1C5F8134310",
+          "expected": "C5FB104B3CC5F858C1C5F8134310",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Score & Pickups]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x33512F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "High Score on Hit",
+      "type": "checkbox",
+      "description": "Sets your score to 9,999,999 on a successful strike.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42D10D",
+          "on": "C747107F969800909090909090909090",
+          "off": "488B07488B90A0010000FF9098010000",
+          "expected": "488B07488B90A0010000FF9098010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Score x10",
+      "type": "checkbox",
+      "description": "Multiplies points added to the player score by ten.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBAF6E0",
+          "on": "6BF60A017710C3909090909090909090",
+          "off": "017710C3662E0F1F8400000000006690",
+          "expected": "017710C3662E0F1F8400000000006690",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "100 Points per Coin",
+      "type": "checkbox",
+      "description": "Makes each coin worth 100 points before multipliers.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x4232D6",
+          "on": "6A645E90",
+          "off": "418B7638",
+          "expected": "418B7638",
+          "absolute": false
+        },
+        {
+          "offset": "0x4232E7",
+          "on": "6A645E90",
+          "off": "418B7638",
+          "expected": "418B7638",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Combo",
+      "type": "checkbox",
+      "description": "Stops the strike bonus from timing out.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42B824",
+          "on": "EB0E",
+          "off": "720E",
+          "expected": "720E",
+          "absolute": false
+        },
+        {
+          "offset": "0x92EC4A",
+          "on": "EB0E",
+          "off": "720E",
+          "expected": "720E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Combo x10",
+      "type": "checkbox",
+      "description": "Adds ten hits per successful strike. Turn off 999 Hit Combo.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42D13C",
+          "on": "8343100990",
+          "off": "4885C07518",
+          "expected": "4885C07518",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "999 Hit Combo",
+      "type": "checkbox",
+      "description": "Sets the strike bonus counter to 999 on hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x42D132",
+          "on": "C74310E7030000EB0690",
+          "off": "FF4310488B059CFAF601",
+          "expected": "FF4310488B059CFAF601",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Health from Pickups",
+      "type": "checkbox",
+      "description": "Fills health with one matching pickup.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x423E21",
+          "on": "C5F828C1",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Energy from Pickups",
+      "type": "checkbox",
+      "description": "Fills energy with one matching pickup.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x423525",
+          "on": "C5F828C1",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Power from Pickups",
+      "type": "checkbox",
+      "description": "Fills power with one matching pickup.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x424125",
+          "on": "C5F828C1",
+          "off": "C5F25DC0",
+          "expected": "C5F25DC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Minigames]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3351BF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Destruction Time",
+      "type": "checkbox",
+      "description": "Freezes the countdown, including other shared countdowns.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x402018",
+          "on": "C5F828D9",
+          "off": "C5F25CD8",
+          "expected": "C5F25CD8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Finish Destruction in One Object",
+      "type": "checkbox",
+      "description": "Destroy one target to finish the challenge.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3369D4",
+          "on": "9090",
+          "off": "7506",
+          "expected": "7506",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Destroy Objects",
+      "type": "checkbox",
+      "description": "Breaks destructible objects in one damaging hit.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x333AB3",
+          "on": "C5F057C9",
+          "off": "C5EA5FC9",
+          "expected": "C5EA5FC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Hunting Time",
+      "type": "checkbox",
+      "description": "Keeps the hunt running. Switch off to finish.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x40287B",
+          "on": "E91B02000090",
+          "off": "0F821A020000",
+          "expected": "0F821A020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Hunting Movement x2",
+      "type": "checkbox",
+      "description": "Doubles player movement while hunting.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0xBBD182",
+          "on": "C5F014C00F58C00F58C20F13401090",
+          "off": "C4E37121C010C5F858C2C5F8134010",
+          "expected": "C4E37121C010C5F858C2C5F8134010",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Racing Speed",
+      "type": "checkbox",
+      "description": "Keeps your running speed at the race maximum.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FCE75",
+          "on": "C4C17A108780000000909090",
+          "off": "C4C17A104778C4C17A5F477C",
+          "expected": "C4C17A104778C4C17A5F477C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Racing Speed x2",
+      "type": "checkbox",
+      "description": "Doubles running speed during races.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FCEA4",
+          "on": "C5FA590DE0DB4501",
+          "off": "C5FA590DA8DB4501",
+          "expected": "C5FA590DA8DB4501",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Racing Speed Decay",
+      "type": "checkbox",
+      "description": "Keeps your boost from losing speed over time.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FCBD8",
+          "on": "90909090",
+          "off": "C5FA5CC2",
+          "expected": "C5FA5CC2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Race Finish",
+      "type": "checkbox",
+      "description": "Crosses the finish line as soon as the race allows it.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x8FD4EC",
+          "on": "EB29",
+          "off": "7329",
+          "expected": "7329",
+          "absolute": false
+        },
+        {
+          "offset": "0x8FD5A6",
+          "on": "B00190",
+          "off": "0F93C0",
+          "expected": "0F93C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Modes & Progress]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3358FF",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Free Mode",
+      "type": "checkbox",
+      "description": "Unlocks Free Mode. Choose the act, mission and difficulty there.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x411FF3",
+          "on": "EB28",
+          "off": "7428",
+          "expected": "7428",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Mode - Force Easy",
+      "type": "checkbox",
+      "description": "Starts Free Mode missions on Easy. Turn off Force Very Hard.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6B7CAB",
+          "on": "C7402464000000",
+          "off": "488B87B8000000",
+          "expected": "488B87B8000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6B7E3D",
+          "on": "C7402464000000",
+          "off": "488B87B8000000",
+          "expected": "488B87B8000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Mode - Force Very Hard",
+      "type": "checkbox",
+      "description": "Starts Free Mode missions on Very Hard. Turn off Force Easy.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6B7CB6",
+          "on": "C74024E8030000",
+          "off": "488B87B8000000",
+          "expected": "488B87B8000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x6B7E48",
+          "on": "C74024E8030000",
+          "off": "488B87B8000000",
+          "expected": "488B87B8000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Bypass Adventure Completion",
+      "type": "checkbox",
+      "description": "Passes the adventure completion check without replaying the story.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6CD810",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mission Complete Check",
+      "type": "checkbox",
+      "description": "Treats missions as cleared in the mission list.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x773920",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Mission Complete",
+      "type": "checkbox",
+      "description": "Turn on during a mission, then switch off before the next one.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3E895B",
+          "on": "909090909090",
+          "off": "0F84A8000000",
+          "expected": "0F84A8000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prevent Game Over",
+      "type": "checkbox",
+      "description": "Blocks the game over request. You may need to restart after a KO.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3E8A0E",
+          "on": "E9CF01000090",
+          "off": "0F84CE010000",
+          "expected": "0F84CE010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Time & Display]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x69C78F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "type": "checkbox",
+      "description": "Doubles normal game time. Turn off Slow Motion.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x9E96DE",
+          "on": "C5DA58E4C5FA102D8A73E800EB16909090",
+          "off": "C5DA582DAA75E800C4E27918350D74E800",
+          "expected": "C5DA582DAA75E800C4E27918350D74E800",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slow Motion",
+      "type": "checkbox",
+      "description": "Runs normal gameplay at half speed. Turn off Game Speed x2.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x9E9702",
+          "on": "C5DA5925DE69E80090909090909090909090",
+          "off": "C5FA103D167AE800C5F82EFD0F837BFEFFFF",
+          "expected": "C5FA103D167AE800C5F82EFD0F837BFEFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Game Time",
+      "type": "checkbox",
+      "description": "Pauses scaled game time. Some actions may still run.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x9E96C7",
+          "on": "C5D857E490909090",
+          "off": "C5FA10A7FC000000",
+          "expected": "C5FA10A7FC000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E96AE",
+          "on": "C5F057C990909090",
+          "off": "C5DA598FFC000000",
+          "expected": "C5DA598FFC000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E957A",
+          "on": "C5F057C990909090",
+          "off": "C5F2598FFC000000",
+          "expected": "C5F2598FFC000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x9E967B",
+          "on": "C5F057C990909090",
+          "off": "C5FA108FFC000000",
+          "expected": "C5FA108FFC000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Camera Zoom Out",
+      "type": "checkbox",
+      "description": "Widens the gameplay camera view by 30%.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x6AD922",
+          "on": "C4E279180D85CF6A01",
+          "off": "C4E279180DC1CF6A01",
+          "expected": "C4E279180DC1CF6A01",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Animation Speed x2",
+      "type": "checkbox",
+      "description": "Doubles newly applied animation speeds for players and enemies.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x862B19",
+          "on": "C5F258C9",
+          "off": "85C97508",
+          "expected": "85C97508",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "30 FPS Target",
+      "type": "checkbox",
+      "description": "Requests 30 FPS during startup. Restart with this off to reset.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x5E7549",
+          "on": "BF1E000000",
+          "off": "BF3C000000",
+          "expected": "BF3C000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E7574",
+          "on": "BF02000000",
+          "off": "BF01000000",
+          "expected": "BF01000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E7824",
+          "on": "BF1E000000",
+          "off": "BF3C000000",
+          "expected": "BF3C000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x5E784F",
+          "on": "BF02000000",
+          "off": "BF01000000",
+          "expected": "BF01000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Debug]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x82DB7F",
+          "on": "90",
+          "off": "90",
+          "expected": "90",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Keep Debug HUD",
+      "type": "checkbox",
+      "description": "Enable before loading a scene that contains the debug HUD.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x3328F0",
+          "on": "C3",
+          "off": "55",
+          "expected": "55",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Debug Spawn - F9",
+      "type": "checkbox",
+      "description": "Press F9 on a keyboard in scenes with an active debug spawner.",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x33313D",
+          "on": "BB22010000E9CA0000009090",
+          "off": "488B0D9CEA06024885C9751F",
+          "expected": "488B0D9CEA06024885C9751F",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
