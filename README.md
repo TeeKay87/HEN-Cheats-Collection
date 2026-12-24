@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-24 | ADDED | PPSA14002 | 01.800.905 | [Baldur's Gate 3 Deluxe Edition](https://hencheats.vercel.app/game/PPSA14002/01.800.905) |
 | 2026-12-24 | UPDATE | CUSA23755 | 01.03 | [Asterix & Obelix: Slap Them All!](https://hencheats.vercel.app/game/CUSA23755/01.03) |
 | 2026-12-24 | UPDATE | PPSA30490 | 01.000.000 | [Asterix & Obelix: Mission Babylon](https://hencheats.vercel.app/game/PPSA30490/01.000.000) |
 | 2026-12-24 | ADDED | PPSA08448 | 01.002.000 | [Asterix & Obelix XXXL: The Ram From Hibernia](https://hencheats.vercel.app/game/PPSA08448/01.002.000) |
