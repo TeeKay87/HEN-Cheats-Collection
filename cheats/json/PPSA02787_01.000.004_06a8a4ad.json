@@ -1,0 +1,3270 @@
+{
+  "name": "Monster Boy and the Cursed Kingdom",
+  "id": "PPSA02787",
+  "version": "01.000.004",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[Health & Defense]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xC1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Blocks the main player hit response and damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D2D80",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Keeps hits from taking away hearts.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D2F61",
+          "on": "909090",
+          "off": "4429F0",
+          "expected": "4429F0",
+          "absolute": false
+        },
+        {
+          "offset": "0x1D2FD9",
+          "on": "909090",
+          "off": "4429F0",
+          "expected": "4429F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Hearts on Pickup",
+      "type": "checkbox",
+      "description": "Sets your heart limit to 20 on the next heart container.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1A9126",
+          "on": "BEA0000000",
+          "off": "BE18000000",
+          "expected": "BE18000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1A9150",
+          "on": "909090",
+          "off": "0F4DF1",
+          "expected": "0F4DF1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Heal on Heart Pickup",
+      "type": "checkbox",
+      "description": "Restores all missing health with one heart.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1A942C",
+          "on": "BAA00000009090",
+          "off": "8D14C508000000",
+          "expected": "8D14C508000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Elixir",
+      "type": "checkbox",
+      "description": "Keeps your elixir after it revives you.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1AB27F",
+          "on": "90909090909090",
+          "off": "C6832831000000",
+          "expected": "C6832831000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heal While Walking",
+      "type": "checkbox",
+      "description": "Recover health as you walk.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2350F7",
+          "on": "B00290909090",
+          "off": "8A05BB3CB404",
+          "expected": "8A05BB3CB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heal While Reflecting Light",
+      "type": "checkbox",
+      "description": "Recover health while reflecting light.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23508A",
+          "on": "909090909090",
+          "off": "2205283DB404",
+          "expected": "2205283DB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heal on Counterattack",
+      "type": "checkbox",
+      "description": "Recover health with quick counterattacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235167",
+          "on": "B00490909090",
+          "off": "8A054B3CB404",
+          "expected": "8A054B3CB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Defense",
+      "type": "checkbox",
+      "description": "Applies the highest armor defense bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234C5F",
+          "on": "9090",
+          "off": "7406",
+          "expected": "7406",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Half Damage Taken",
+      "type": "checkbox",
+      "description": "Cuts incoming damage in half.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2343D7",
+          "on": "B00490909090",
+          "off": "8A05D349B404",
+          "expected": "8A05D349B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Half Bomb Damage",
+      "type": "checkbox",
+      "description": "Halves damage from explosions.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234E87",
+          "on": "B01090909090",
+          "off": "8A05243FB404",
+          "expected": "8A05243FB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Low Health Protection",
+      "type": "checkbox",
+      "description": "Limits hits to one heart when health is low.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2344D7",
+          "on": "B00890909090",
+          "off": "8A05D348B404",
+          "expected": "8A05D348B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fire Defense",
+      "type": "checkbox",
+      "description": "Raises your defense against fire.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234D56",
+          "on": "9090",
+          "off": "741C",
+          "expected": "741C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fire Resistance",
+      "type": "checkbox",
+      "description": "Applies the fire resistance bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234367",
+          "on": "B00290909090",
+          "off": "8A05434AB404",
+          "expected": "8A05434AB404",
+          "absolute": false
+        },
+        {
+          "offset": "0x234CC2",
+          "on": "9090",
+          "off": "7410",
+          "expected": "7410",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Poison Immunity",
+      "type": "checkbox",
+      "description": "Prevents poisoning.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2349DE",
+          "on": "9090",
+          "off": "7404",
+          "expected": "7404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Confusion Immunity",
+      "type": "checkbox",
+      "description": "Prevents confusion.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234A20",
+          "on": "9090",
+          "off": "7904",
+          "expected": "7904",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slow Immunity",
+      "type": "checkbox",
+      "description": "Prevents slowing effects.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23477C",
+          "on": "41B60190909090",
+          "off": "448A352E46B404",
+          "expected": "448A352E46B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Stun Immunity",
+      "type": "checkbox",
+      "description": "Prevents stuns.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23482C",
+          "on": "41B60290909090",
+          "off": "448A357E45B404",
+          "expected": "448A357E45B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Status Immunity",
+      "type": "checkbox",
+      "description": "Applies the full status protection bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2348DC",
+          "on": "41B60890909090",
+          "off": "448A35CE44B404",
+          "expected": "448A35CE44B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Revenge",
+      "type": "checkbox",
+      "description": "Damages enemies that hit you physically.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234F07",
+          "on": "B02090909090",
+          "off": "8A05A43EB404",
+          "expected": "8A05A43EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Status Guard",
+      "type": "checkbox",
+      "description": "Gives a 50% chance to block a status effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234F87",
+          "on": "B04090909090",
+          "off": "8A05243EB404",
+          "expected": "8A05243EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Damage Guard",
+      "type": "checkbox",
+      "description": "Gives a 20% chance to block damage.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235012",
+          "on": "B00190",
+          "off": "0F98C0",
+          "expected": "0F98C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Attack Power - Choose One]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1F1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Attack Power x2",
+      "type": "checkbox",
+      "description": "Multiplies player attack power by 2. Use one multiplier.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D7631",
+          "on": "596BC002",
+          "off": "4883C408",
+          "expected": "4883C408",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Attack Power x5",
+      "type": "checkbox",
+      "description": "Multiplies player attack power by 5. Use one multiplier.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D7631",
+          "on": "596BC005",
+          "off": "4883C408",
+          "expected": "4883C408",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Attack Power x10",
+      "type": "checkbox",
+      "description": "Multiplies player attack power by 10. Use one multiplier.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D7631",
+          "on": "596BC00A",
+          "off": "4883C408",
+          "expected": "4883C408",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Attack Power x100",
+      "type": "checkbox",
+      "description": "Multiplies player attack power by 100. Use one multiplier.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D7631",
+          "on": "596BC064",
+          "off": "4883C408",
+          "expected": "4883C408",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Combat]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4C6",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Critical Hit Chance 50%",
+      "type": "checkbox",
+      "description": "Applies the critical hit bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23583D",
+          "on": "B8010000009090",
+          "off": "488B058C35B404",
+          "expected": "488B058C35B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Critical",
+      "type": "checkbox",
+      "description": "Makes eligible hits critical.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23584E",
+          "on": "BB6400000085DB90",
+          "off": "8B5C812C85DB74E3",
+          "expected": "8B5C812C85DB74E3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Attack",
+      "type": "checkbox",
+      "description": "Speeds up attacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235912",
+          "on": "41B60290909090",
+          "off": "448A35B734B404",
+          "expected": "448A35B734B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Attack Up",
+      "type": "checkbox",
+      "description": "Applies the attack power bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235A70",
+          "on": "9090",
+          "off": "7506",
+          "expected": "7506",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Attack",
+      "type": "checkbox",
+      "description": "Applies the strongest base attack bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235AB9",
+          "on": "9090",
+          "off": "7406",
+          "expected": "7406",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Attack at Low Health",
+      "type": "checkbox",
+      "description": "Doubles attack power when health is low.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235A24",
+          "on": "89CA90",
+          "off": "0F45D1",
+          "expected": "0F45D1",
+          "absolute": false
+        },
+        {
+          "offset": "0x235B5E",
+          "on": "89CA90",
+          "off": "0F45D1",
+          "expected": "0F45D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Berserk",
+      "type": "checkbox",
+      "description": "Doubles attack power but raises incoming damage by 50%.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235A2A",
+          "on": "90909090",
+          "off": "440F49EA",
+          "expected": "440F49EA",
+          "absolute": false
+        },
+        {
+          "offset": "0x235B69",
+          "on": "909090",
+          "off": "0F49C2",
+          "expected": "0F49C2",
+          "absolute": false
+        },
+        {
+          "offset": "0x234D94",
+          "on": "9090",
+          "off": "741C",
+          "expected": "741C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fire Attack",
+      "type": "checkbox",
+      "description": "Adds the fire attack effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235D57",
+          "on": "B01090909090",
+          "off": "8A057330B404",
+          "expected": "8A057330B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ice Attack",
+      "type": "checkbox",
+      "description": "Adds the ice attack effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235DD7",
+          "on": "B02090909090",
+          "off": "8A05F32FB404",
+          "expected": "8A05F32FB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Shoot Fireballs",
+      "type": "checkbox",
+      "description": "Shoot fireballs even with missing hearts.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235E69",
+          "on": "B9C00000009090",
+          "off": "488B0D602FB404",
+          "expected": "488B0D602FB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ice Shards",
+      "type": "checkbox",
+      "description": "Enables ice shards without the usual gear combination.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235EFD",
+          "on": "B00290909090",
+          "off": "8A05A52EB404",
+          "expected": "8A05A52EB404",
+          "absolute": false
+        },
+        {
+          "offset": "0x235F07",
+          "on": "909090909090",
+          "off": "2205C42EB404",
+          "expected": "2205C42EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Spin Attack",
+      "type": "checkbox",
+      "description": "Enables the spin attack bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235F77",
+          "on": "B00290909090",
+          "off": "8A05542EB404",
+          "expected": "8A05542EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Shock Attack",
+      "type": "checkbox",
+      "description": "Makes lighter enemies bounce on impact.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235FE7",
+          "on": "B00490909090",
+          "off": "8A05E42DB404",
+          "expected": "8A05E42DB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Shockwave Attack",
+      "type": "checkbox",
+      "description": "Enables the shockwave attack bonus.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236067",
+          "on": "B00890909090",
+          "off": "8A05642DB404",
+          "expected": "8A05642DB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Poison Attack",
+      "type": "checkbox",
+      "description": "Adds poison to eligible attacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2360E7",
+          "on": "B01090909090",
+          "off": "8A05E42CB404",
+          "expected": "8A05E42CB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Long Range Attack",
+      "type": "checkbox",
+      "description": "Extends weapon reach.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236167",
+          "on": "B00290909090",
+          "off": "8A05652CB404",
+          "expected": "8A05652CB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Break Tough Objects",
+      "type": "checkbox",
+      "description": "Enables the heavy weapon breaking ability.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233CFF",
+          "on": "B30290909090",
+          "off": "8A1D9350B404",
+          "expected": "8A1D9350B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Shadow Warp",
+      "type": "checkbox",
+      "description": "Become invulnerable while standing still.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233D7A",
+          "on": "909090909090",
+          "off": "22052850B404",
+          "expected": "22052850B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Create Ice Blocks",
+      "type": "checkbox",
+      "description": "Enables the ice block ability.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233E36",
+          "on": "B00290909090",
+          "off": "8A056C4FB404",
+          "expected": "8A056C4FB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Fireballs",
+      "type": "checkbox",
+      "description": "Turn fireballs into ice blocks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233EA7",
+          "on": "B00490909090",
+          "off": "8A05FB4EB404",
+          "expected": "8A05FB4EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Fire Enemies",
+      "type": "checkbox",
+      "description": "Allows fire enemies to be frozen.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234057",
+          "on": "B31090909090",
+          "off": "8A1D4B4DB404",
+          "expected": "8A1D4B4DB404",
+          "absolute": false
+        },
+        {
+          "offset": "0x23427F",
+          "on": "9090",
+          "off": "74A3",
+          "expected": "74A3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Freeze Cooldown",
+      "type": "checkbox",
+      "description": "Removes the wait between freezing fire enemies.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x234197",
+          "on": "B02090909090",
+          "off": "8A050B4CB404",
+          "expected": "8A050B4CB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Magic & Staff]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x912",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magic Ammo",
+      "type": "checkbox",
+      "description": "Cast learned spells without spending ammo.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1AE85C",
+          "on": "9090909090909090",
+          "off": "4429B488E82E0000",
+          "expected": "4429B488E82E0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Cast Without Ammo",
+      "type": "checkbox",
+      "description": "[Experimental] Allows casting with empty reserves. Use with Infinite Magic Ammo.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1AE7CE",
+          "on": "EB35",
+          "off": "7D35",
+          "expected": "7D35",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Magic Damage",
+      "type": "checkbox",
+      "description": "Activates double magic power without doubling ammo use.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235CED",
+          "on": "9090",
+          "off": "7406",
+          "expected": "7406",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Town Portal",
+      "type": "checkbox",
+      "description": "Enables the Teleport Rod portal ability.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2351EA",
+          "on": "909090909090",
+          "off": "2205D03BB404",
+          "expected": "2205D03BB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Staff Projectiles",
+      "type": "checkbox",
+      "description": "Enables projectile attacks with the rod.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23528C",
+          "on": "41B60290909090",
+          "off": "448A352D3BB404",
+          "expected": "448A352D3BB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Staff Range Up",
+      "type": "checkbox",
+      "description": "Extends the range of rod projectiles.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235307",
+          "on": "B00490909090",
+          "off": "8A05B33AB404",
+          "expected": "8A05B33AB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Staff Auto Aim",
+      "type": "checkbox",
+      "description": "Makes rod projectiles seek enemies.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235387",
+          "on": "B00890909090",
+          "off": "8A05333AB404",
+          "expected": "8A05333AB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Magic Pickups",
+      "type": "checkbox",
+      "description": "Get twice as much ammo from magic pickups.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2355A7",
+          "on": "B00890909090",
+          "off": "8A051B38B404",
+          "expected": "8A051B38B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Magic Drop Bonus",
+      "type": "checkbox",
+      "description": "Increases magic ammo drop chance by 25%.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235631",
+          "on": "B00190",
+          "off": "0F98C0",
+          "expected": "0F98C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Magic Capacity",
+      "type": "checkbox",
+      "description": "[Experimental] Uses all six truffle bonuses per spell. Refill after enabling.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2E9C57",
+          "on": "B93F000000909090",
+          "off": "0FB68C0721540000",
+          "expected": "0FB68C0721540000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xDD4",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Jump",
+      "type": "checkbox",
+      "description": "[Experimental] Press jump again in midair for a second jump.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1C433A",
+          "on": "EB44909090",
+          "off": "BE01000000",
+          "expected": "BE01000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1ED5D9",
+          "on": "EB42909090",
+          "off": "E8E2CEE1FF",
+          "expected": "E8E2CEE1FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x1C393B",
+          "on": "B801000000",
+          "off": "E840790000",
+          "expected": "E840790000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "[Experimental] Press jump repeatedly in midair. Works on its own.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1C4337",
+          "on": "EB5190",
+          "off": "4C89EF",
+          "expected": "4C89EF",
+          "absolute": false
+        },
+        {
+          "offset": "0x1ED5D2",
+          "on": "EB539090909090",
+          "off": "488D3D0FBD6400",
+          "expected": "488D3D0FBD6400",
+          "absolute": false
+        },
+        {
+          "offset": "0x1C394C",
+          "on": "9090",
+          "off": "7D3B",
+          "expected": "7D3B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Glide",
+      "type": "checkbox",
+      "description": "Glide through the air after jumping.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2336F7",
+          "on": "B00890909090",
+          "off": "8A05E356B404",
+          "expected": "8A05E356B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "High Jump",
+      "type": "checkbox",
+      "description": "Enables the higher jump setting.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233777",
+          "on": "B80400000090",
+          "off": "8B056356B404",
+          "expected": "8B056356B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Walk on Clouds",
+      "type": "checkbox",
+      "description": "Stand on clouds.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233A1A",
+          "on": "B31090909090",
+          "off": "8A1D7053B404",
+          "expected": "8A1D7053B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Walk on Lava",
+      "type": "checkbox",
+      "description": "Cross lava on foot.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233A97",
+          "on": "B02090909090",
+          "off": "8A05F352B404",
+          "expected": "8A05F352B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Stand on Fireballs",
+      "type": "checkbox",
+      "description": "Use fireballs as platforms.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23393A",
+          "on": "B30890909090",
+          "off": "8A1D5054B404",
+          "expected": "8A1D5054B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Walk on Mud",
+      "type": "checkbox",
+      "description": "Move through mud without sinking.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23385A",
+          "on": "B30490909090",
+          "off": "8A1D3055B404",
+          "expected": "8A1D3055B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ice Grip",
+      "type": "checkbox",
+      "description": "Avoid sliding on ice.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233B5D",
+          "on": "B00290909090",
+          "off": "8A052D52B404",
+          "expected": "8A052D52B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Melt Ice",
+      "type": "checkbox",
+      "description": "Melt ice blocks underfoot.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233BCA",
+          "on": "909090909090",
+          "off": "2205C051B404",
+          "expected": "2205C051B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Water",
+      "type": "checkbox",
+      "description": "Make ice blocks on the water surface.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233F9F",
+          "on": "B30890909090",
+          "off": "8A1D034EB404",
+          "expected": "8A1D034EB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heavy Weight",
+      "type": "checkbox",
+      "description": "Applies the weight of heavy boots.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233C3A",
+          "on": "909090909090",
+          "off": "22055851B404",
+          "expected": "22055851B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Movement Speed - Choose One]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xDE1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slow Speed",
+      "type": "checkbox",
+      "description": "Uses the slow movement speed setting. Choose one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236916",
+          "on": "B8010000009090",
+          "off": "488B05CB24B404",
+          "expected": "488B05CB24B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Normal Speed",
+      "type": "checkbox",
+      "description": "Uses the normal movement speed setting. Choose one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236916",
+          "on": "B8020000009090",
+          "off": "488B05CB24B404",
+          "expected": "488B05CB24B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Speed",
+      "type": "checkbox",
+      "description": "Uses the max movement speed setting. Choose one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236916",
+          "on": "B8040000009090",
+          "off": "488B05CB24B404",
+          "expected": "488B05CB24B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ultra Speed",
+      "type": "checkbox",
+      "description": "Uses the ultra movement speed setting. Choose one speed.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236916",
+          "on": "B8080000009090",
+          "off": "488B05CB24B404",
+          "expected": "488B05CB24B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Shields & Light]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xDF1",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Fire",
+      "type": "checkbox",
+      "description": "Lets your shield reflect fire.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2362AA",
+          "on": "909090909090",
+          "off": "2205F02AB404",
+          "expected": "2205F02AB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Magic",
+      "type": "checkbox",
+      "description": "Lets your shield reflect magic.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236317",
+          "on": "B00290909090",
+          "off": "8A05832AB404",
+          "expected": "8A05832AB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Physical Projectiles",
+      "type": "checkbox",
+      "description": "Lets your shield reflect physical projectiles.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236387",
+          "on": "B00490909090",
+          "off": "8A05132AB404",
+          "expected": "8A05132AB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Light",
+      "type": "checkbox",
+      "description": "Lets your shield reflect light.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236487",
+          "on": "B00890909090",
+          "off": "8A051329B404",
+          "expected": "8A051329B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Ink",
+      "type": "checkbox",
+      "description": "Lets your shield reflect ink.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236507",
+          "on": "B04090909090",
+          "off": "8A059328B404",
+          "expected": "8A059328B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Poison",
+      "type": "checkbox",
+      "description": "Lets your shield reflect poison.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2365FA",
+          "on": "909090909090",
+          "off": "2205A127B404",
+          "expected": "2205A127B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Mud",
+      "type": "checkbox",
+      "description": "Lets your shield reflect mud.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236667",
+          "on": "B00290909090",
+          "off": "8A053427B404",
+          "expected": "8A053427B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Melee Attacks",
+      "type": "checkbox",
+      "description": "Lets your shield reflect melee attacks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236407",
+          "on": "B04090909090",
+          "off": "8A059429B404",
+          "expected": "8A059429B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect Spiderwebs",
+      "type": "checkbox",
+      "description": "Lets your shield reflect webs.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236591",
+          "on": "B00190",
+          "off": "0F98C0",
+          "expected": "0F98C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze on Reflection",
+      "type": "checkbox",
+      "description": "Gives reflections a 50% chance to freeze enemies.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23672B",
+          "on": "9090",
+          "off": "7505",
+          "expected": "7505",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Freeze on Reflection",
+      "type": "checkbox",
+      "description": "Freeze eligible targets whenever you reflect. Use with Freeze on Reflection.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23673E",
+          "on": "83F864",
+          "off": "83F832",
+          "expected": "83F832",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Shine",
+      "type": "checkbox",
+      "description": "Gives the full light bonus in dark areas.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236209",
+          "on": "B8020000009090",
+          "off": "488B05C82BB404",
+          "expected": "488B05C82BB404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Extra Shine",
+      "type": "checkbox",
+      "description": "Adds another 25% light.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236233",
+          "on": "90909090",
+          "off": "410F44C6",
+          "expected": "410F44C6",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Reflection Damage - Choose One]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE01",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect 50% Damage",
+      "type": "checkbox",
+      "description": "Sets reflected damage to 50%. Choose one value.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236850",
+          "on": "B8000400009090",
+          "off": "488B054925B404",
+          "expected": "488B054925B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect 100% Damage",
+      "type": "checkbox",
+      "description": "Sets reflected damage to 100%. Choose one value.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236850",
+          "on": "B8000800009090",
+          "off": "488B054925B404",
+          "expected": "488B054925B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect 150% Damage",
+      "type": "checkbox",
+      "description": "Sets reflected damage to 150%. Choose one value.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236850",
+          "on": "B8001000009090",
+          "off": "488B054925B404",
+          "expected": "488B054925B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reflect 200% Damage",
+      "type": "checkbox",
+      "description": "Sets reflected damage to 200%. Choose one value.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x236850",
+          "on": "B8002000009090",
+          "off": "488B054925B404",
+          "expected": "488B054925B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Drops & Pickups]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE11",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Coin Doubler",
+      "type": "checkbox",
+      "description": "Collect twice the usual gold from coins.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235419",
+          "on": "B00190909090",
+          "off": "8A05A939B404",
+          "expected": "8A05A939B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Coin Pickup Bonus",
+      "type": "checkbox",
+      "description": "Adds a second coin multiplier that stacks with Coin Doubler.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2356A9",
+          "on": "B01090909090",
+          "off": "8A051937B404",
+          "expected": "8A051937B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Item Magnet",
+      "type": "checkbox",
+      "description": "Attract nearby collectibles.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235729",
+          "on": "B02090909090",
+          "off": "8A059936B404",
+          "expected": "8A059936B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Lucky Drops",
+      "type": "checkbox",
+      "description": "Gives enemies a chance to drop Rainbow Drops.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2354B2",
+          "on": "41B60290909090",
+          "off": "448A350F39B404",
+          "expected": "448A350F39B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Drop Override",
+      "type": "checkbox",
+      "description": "[Experimental] Turns eligible enemy drops into Rainbow Drops.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C1FCD",
+          "on": "9090",
+          "off": "7311",
+          "expected": "7311",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Heart Drops at Low Health",
+      "type": "checkbox",
+      "description": "Favors hearts when your health is low.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x235539",
+          "on": "B00490909090",
+          "off": "8A058938B404",
+          "expected": "8A058938B404",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Shops & Forge]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE21",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Gold",
+      "type": "checkbox",
+      "description": "Keep your gold when buying items or paying for rewards.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33A1C3",
+          "on": "909090",
+          "off": "4C2930",
+          "expected": "4C2930",
+          "absolute": false
+        },
+        {
+          "offset": "0x1A8735",
+          "on": "909090",
+          "off": "480118",
+          "expected": "480118",
+          "absolute": false
+        },
+        {
+          "offset": "0x1A875C",
+          "on": "90909090909090",
+          "off": "48C70000000000",
+          "expected": "48C70000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x337BD0",
+          "on": "909090",
+          "off": "4129C4",
+          "expected": "4129C4",
+          "absolute": false
+        },
+        {
+          "offset": "0x340471",
+          "on": "909090",
+          "off": "4429F0",
+          "expected": "4429F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Rainbow Drops",
+      "type": "checkbox",
+      "description": "Keep Rainbow Drops when shopping or trading.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33A1D1",
+          "on": "90909090909090",
+          "off": "4428B3C1540000",
+          "expected": "4428B3C1540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x33940F",
+          "on": "90909090909090",
+          "off": "4428B3C1540000",
+          "expected": "4428B3C1540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x339524",
+          "on": "90909090909090",
+          "off": "4428B3C1540000",
+          "expected": "4428B3C1540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x33E64F",
+          "on": "90909090909090",
+          "off": "4428B3C1540000",
+          "expected": "4428B3C1540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x33E764",
+          "on": "90909090909090",
+          "off": "4428B3C1540000",
+          "expected": "4428B3C1540000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ore",
+      "type": "checkbox",
+      "description": "Keep ore when spending or trading it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33A1C8",
+          "on": "90909090909090",
+          "off": "4428B3C0540000",
+          "expected": "4428B3C0540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x3395F4",
+          "on": "90909090909090",
+          "off": "4428B3C0540000",
+          "expected": "4428B3C0540000",
+          "absolute": false
+        },
+        {
+          "offset": "0x33E834",
+          "on": "90909090909090",
+          "off": "4428B3C0540000",
+          "expected": "4428B3C0540000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Platinum Ore",
+      "type": "checkbox",
+      "description": "Keep Platinum Ore when paying for items.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33A1DA",
+          "on": "90909090909090",
+          "off": "4428B330570000",
+          "expected": "4428B330570000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Golden Ore",
+      "type": "checkbox",
+      "description": "Keep Golden Ore when forging or shopping.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33A1E3",
+          "on": "90909090909090",
+          "off": "4428B33A570000",
+          "expected": "4428B33A570000",
+          "absolute": false
+        },
+        {
+          "offset": "0x30ECD8",
+          "on": "9090909090909090",
+          "off": "41FE8C243A570000",
+          "expected": "41FE8C243A570000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Shopping",
+      "type": "checkbox",
+      "description": "[Experimental] Buy regular shop items without paying. Enable before entering.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x337A2D",
+          "on": "B83F420F00",
+          "off": "E82EBCCDFF",
+          "expected": "E82EBCCDFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x340232",
+          "on": "B83F420F00",
+          "off": "E82934CDFF",
+          "expected": "E82934CDFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x337BDE",
+          "on": "9090909090",
+          "off": "E8ADBACDFF",
+          "expected": "E8ADBACDFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x340477",
+          "on": "9090909090",
+          "off": "E81432CDFF",
+          "expected": "E81432CDFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Map Purchases",
+      "type": "checkbox",
+      "description": "[Experimental] Makes Loot Master map offers free. Enable before opening the shop.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2CED50",
+          "on": "31D290",
+          "off": "4489E2",
+          "expected": "4489E2",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Forging",
+      "type": "checkbox",
+      "description": "Sets regular forge costs to zero. Reopen the forge.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C8F05",
+          "on": "4531C0",
+          "off": "4589E8",
+          "expected": "4589E8",
+          "absolute": false
+        },
+        {
+          "offset": "0x300FC7",
+          "on": "31C99090909090",
+          "off": "8B8CC250090000",
+          "expected": "8B8CC250090000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Level on Forge",
+      "type": "checkbox",
+      "description": "[Experimental] Upgrades an item to level 3 for free at the regular forge. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x300FEF",
+          "on": "B003",
+          "off": "280A",
+          "expected": "280A",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Upgrade Purchases",
+      "type": "checkbox",
+      "description": "[Experimental] Removes payment and balance checks for upgrade purchases.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x33AAEE",
+          "on": "9090",
+          "off": "7275",
+          "expected": "7275",
+          "absolute": false
+        },
+        {
+          "offset": "0x33ACC6",
+          "on": "9090",
+          "off": "7263",
+          "expected": "7263",
+          "absolute": false
+        },
+        {
+          "offset": "0x33AEBC",
+          "on": "9090",
+          "off": "725F",
+          "expected": "725F",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B07C",
+          "on": "9090",
+          "off": "725F",
+          "expected": "725F",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B246",
+          "on": "9090",
+          "off": "7263",
+          "expected": "7263",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B406",
+          "on": "9090",
+          "off": "7263",
+          "expected": "7263",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B543",
+          "on": "9090",
+          "off": "7273",
+          "expected": "7273",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B693",
+          "on": "9090",
+          "off": "7273",
+          "expected": "7273",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B7E3",
+          "on": "9090",
+          "off": "7273",
+          "expected": "7273",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B94E",
+          "on": "9090",
+          "off": "7270",
+          "expected": "7270",
+          "absolute": false
+        },
+        {
+          "offset": "0x33AAF3",
+          "on": "9090909090",
+          "off": "E868F6FFFF",
+          "expected": "E868F6FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33ACCA",
+          "on": "9090909090",
+          "off": "E891F4FFFF",
+          "expected": "E891F4FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33AEC0",
+          "on": "9090909090",
+          "off": "E89BF2FFFF",
+          "expected": "E89BF2FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B080",
+          "on": "9090909090",
+          "off": "E8DBF0FFFF",
+          "expected": "E8DBF0FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B24A",
+          "on": "9090909090",
+          "off": "E811EFFFFF",
+          "expected": "E811EFFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B40A",
+          "on": "9090909090",
+          "off": "E851EDFFFF",
+          "expected": "E851EDFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B54B",
+          "on": "9090909090",
+          "off": "E810ECFFFF",
+          "expected": "E810ECFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B69B",
+          "on": "9090909090",
+          "off": "E8C0EAFFFF",
+          "expected": "E8C0EAFFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B7EB",
+          "on": "9090909090",
+          "off": "E870E9FFFF",
+          "expected": "E870E9FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x33B96B",
+          "on": "9090909090",
+          "off": "E8F0E7FFFF",
+          "expected": "E8F0E7FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Equipment Abilities",
+      "type": "checkbox",
+      "description": "Use all upgrade effects on equipped gear. Re-equip to refresh.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x23348A",
+          "on": "9090",
+          "off": "7443",
+          "expected": "7443",
+          "absolute": false
+        },
+        {
+          "offset": "0x2334D2",
+          "on": "9090",
+          "off": "7246",
+          "expected": "7246",
+          "absolute": false
+        },
+        {
+          "offset": "0x23351D",
+          "on": "909090909090",
+          "off": "0F824DFEFFFF",
+          "expected": "0F824DFEFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Bonus Without Upgrades",
+      "type": "checkbox",
+      "description": "Wear a matching set to gain its bonus at any upgrade level.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x233031",
+          "on": "9090",
+          "off": "7549",
+          "expected": "7549",
+          "absolute": false
+        },
+        {
+          "offset": "0x23303C",
+          "on": "9090",
+          "off": "753E",
+          "expected": "753E",
+          "absolute": false
+        },
+        {
+          "offset": "0x23304E",
+          "on": "9090",
+          "off": "752C",
+          "expected": "752C",
+          "absolute": false
+        },
+        {
+          "offset": "0x233060",
+          "on": "9090",
+          "off": "751A",
+          "expected": "751A",
+          "absolute": false
+        },
+        {
+          "offset": "0x233078",
+          "on": "4589FE90",
+          "off": "450F44F7",
+          "expected": "450F44F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Forms & Stamina]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE31",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina",
+      "type": "checkbox",
+      "description": "Stops stamina loss during special movement.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1BFAAD",
+          "on": "909090909090",
+          "off": "2998042F0000",
+          "expected": "2998042F0000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1EB47F",
+          "on": "909090909090",
+          "off": "2998042F0000",
+          "expected": "2998042F0000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1EB648",
+          "on": "909090909090",
+          "off": "2998042F0000",
+          "expected": "2998042F0000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1EB9DD",
+          "on": "909090909090",
+          "off": "2998042F0000",
+          "expected": "2998042F0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Air",
+      "type": "checkbox",
+      "description": "[Experimental] Stops the secondary stamina gauge from draining underwater.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CAF5A",
+          "on": "85C09090909090",
+          "off": "412B8764A90000",
+          "expected": "412B8764A90000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1BFDE3",
+          "on": "90909090909090",
+          "off": "412B8560E10000",
+          "expected": "412B8560E10000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Transform Anywhere",
+      "type": "checkbox",
+      "description": "[Experimental] Ignores forced form locks. Turn off before scripted transformations.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE31B",
+          "on": "EB0D",
+          "off": "740D",
+          "expected": "740D",
+          "absolute": false
+        },
+        {
+          "offset": "0x1E32E9",
+          "on": "909090909090",
+          "off": "0F852E030000",
+          "expected": "0F852E030000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1A1CC0",
+          "on": "EB19",
+          "off": "7419",
+          "expected": "7419",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Ignore Form Locks",
+      "type": "checkbox",
+      "description": "[Experimental] Prevents new scripted form locks. Disable for story sequences.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1D5C95",
+          "on": "90909090909090",
+          "off": "4489B348B10000",
+          "expected": "4489B348B10000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Cycle All Forms",
+      "type": "checkbox",
+      "description": "[Experimental] Cycle through all six forms. Use outside story scenes.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE4C7",
+          "on": "B03F",
+          "off": "8B00",
+          "expected": "8B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE67D",
+          "on": "B03F",
+          "off": "8B00",
+          "expected": "8B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE3EA",
+          "on": "B00190",
+          "off": "0F95C0",
+          "expected": "0F95C0",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE3B3",
+          "on": "EB19",
+          "off": "7519",
+          "expected": "7519",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Quick Transformation - Choose One]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE43",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Human Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become human. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A005A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A005A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Pig Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become pig. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A015A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A015A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Snake Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become snake. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A025A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A025A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Frog Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become frog. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A035A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A035A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Lion Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become lion. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A045A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A045A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Force Dragon Form",
+      "type": "checkbox",
+      "description": "[Experimental] Use the next or previous form button to become dragon. Choose one form.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x1CE56B",
+          "on": "6A055A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x1CE721",
+          "on": "6A055A31C9FFC1",
+          "off": "89DAB901000000",
+          "expected": "89DAB901000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Map & Camera]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE56",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prevent Map Locks",
+      "type": "checkbox",
+      "description": "Stops new scripted map zone locks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2CD0C0",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prevent Map Position Lock",
+      "type": "checkbox",
+      "description": "[Experimental] Prevents scripts from locking the last map position.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2CD1FE",
+          "on": "9090909090",
+          "off": "E81DF30900",
+          "expected": "E81DF30900",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Camera Look",
+      "type": "checkbox",
+      "description": "Keeps the camera free to look around when a scene tries to lock it.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C109A",
+          "on": "C680BA03000000",
+          "off": "C680BA03000001",
+          "expected": "C680BA03000001",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Right Stick Camera",
+      "type": "checkbox",
+      "description": "Ignores new right stick camera limits.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C0FD0",
+          "on": "E95B0000009090",
+          "off": "803DC1A1AB0400",
+          "expected": "803DC1A1AB0400",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Vertical Camera",
+      "type": "checkbox",
+      "description": "Allows vertical camera movement during scripted locks.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C10FD",
+          "on": "C680C402000000",
+          "off": "0F9480C4020000",
+          "expected": "0F9480C4020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Forced Blindness",
+      "type": "checkbox",
+      "description": "Blocks the scripted blindness effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2CF0C9",
+          "on": "9090909090",
+          "off": "E802F90C00",
+          "expected": "E802F90C00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Timers & Events]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0xE61",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Spectral World Timer",
+      "type": "checkbox",
+      "description": "Stops time from running out in the spectral world.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x271679",
+          "on": "E9D100000090",
+          "off": "0F85D0000000",
+          "expected": "0F85D0000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Reset Spectral World Timer",
+      "type": "checkbox",
+      "description": "Resets elapsed spectral time. Turn off to resume.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x271737",
+          "on": "C5F057C990",
+          "off": "C5F2584B60",
+          "expected": "C5F2584B60",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Challenge Timer",
+      "type": "checkbox",
+      "description": "[Experimental] Pauses the on-screen challenge clock. Turn off to let timed events finish.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x24257F",
+          "on": "909090909090909090",
+          "off": "C4C17A118F70060000",
+          "expected": "C4C17A118F70060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Allow Cutscene Skipping",
+      "type": "checkbox",
+      "description": "[Experimental] Lets you try skipping scenes that normally block skipping.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x2C86A0",
+          "on": "31C0C390909090",
+          "off": "488D0521B75600",
+          "expected": "488D0521B75600",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[Inventory - Choose One - Changes Can Save]-----",
+      "type": "checkbox",
+      "description": "Heading only. No gameplay effect.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x11B4",
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Equipment",
+      "type": "checkbox",
+      "description": "Adds all five gear types, including golden gear. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96802F0000B905000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock Golden Equipment",
+      "type": "checkbox",
+      "description": "Adds the five golden pieces. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96802F0000B905000000800A804883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Helmets",
+      "type": "checkbox",
+      "description": "Adds all helmets including the golden piece. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96802F0000B901000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Armor",
+      "type": "checkbox",
+      "description": "Adds all armor including the golden piece. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96882F0000B901000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Shields",
+      "type": "checkbox",
+      "description": "Adds all shields including the golden piece. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96902F0000B901000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapons",
+      "type": "checkbox",
+      "description": "Adds all weapons including the golden piece. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96982F0000B901000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Boots",
+      "type": "checkbox",
+      "description": "Adds all boots including the golden piece. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96A02F0000B901000000800AFE4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max All Equipment Upgrades",
+      "type": "checkbox",
+      "description": "Sets all 30 upgradable items to level 3. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96C3540000B905000000C7020303030366C7420403034883C210E2EE48BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Golden Parts",
+      "type": "checkbox",
+      "description": "[Experimental] Adds the parts for all five golden pieces. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96A82F0000B905000000800A1F4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Forms",
+      "type": "checkbox",
+      "description": "Adds all six forms without completing quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96702F0000B901000000800A3F4883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Transformation Rings",
+      "type": "checkbox",
+      "description": "[Experimental] Adds all five rings without advancing quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96D02F0000B905000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Music Sheets",
+      "type": "checkbox",
+      "description": "[Experimental] Adds the fragments for all seven sheets. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9630550000B907000000800A074883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Relics",
+      "type": "checkbox",
+      "description": "[Experimental] Adds the three relics. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9608310000B903000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Ingredients",
+      "type": "checkbox",
+      "description": "[Experimental] Adds all three quest ingredients. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96D0300000B903000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Percy's Flag",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Percy's Flag. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9670300000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Percy's Letter",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Percy's Letter. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9680300000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Forge Sword",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Forge Sword. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9688300000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Forge Ore",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Forge Ore. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9690300000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Fortune Cookie",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Fortune Cookie. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96B8300000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Get Percy's Bomb",
+      "type": "checkbox",
+      "description": "[Experimental] Adds Percy's Bomb. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9620310000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Jukebox Coin",
+      "type": "checkbox",
+      "description": "[Experimental] Adds a jukebox coin. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9678550000B901000000C602014883C208E2F748BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Leveratt and Percy Keys",
+      "type": "checkbox",
+      "description": "[Experimental] Adds keys. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9658300000B915000000D1E97303C602014883C20885C975F148BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Aztec, Sewers, Church and Falls Keys",
+      "type": "checkbox",
+      "description": "[Experimental] Adds keys. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9698300000B90F000000D1E97303C602014883C20885C975F148BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Prison, Maze Caves and Green Keys",
+      "type": "checkbox",
+      "description": "[Experimental] Adds keys. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96C0300000B943000000D1E97303C602014883C20885C975F148BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Mushroom King, Haunted House, Foximus and Graveyard Keys",
+      "type": "checkbox",
+      "description": "[Experimental] Adds keys. May affect quests. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D9628550000B9012B0000D1E97303C602014883C20885C975F148BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Gold to 999999",
+      "type": "checkbox",
+      "description": "Sets your gold balance to 999999. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "49C786582F00003F420F0048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Ore to 99",
+      "type": "checkbox",
+      "description": "Sets your Ore count to 99. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41C686C05400006348BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Rainbow Drops to 99",
+      "type": "checkbox",
+      "description": "Sets your Rainbow Drops count to 99. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41C686C15400006348BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Platinum Ore to 99",
+      "type": "checkbox",
+      "description": "Sets your Platinum Ore count to 99. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41C686305700006348BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Golden Ore to 99",
+      "type": "checkbox",
+      "description": "Sets your Golden Ore count to 99. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41C6863A5700006348BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set Elixir to 1",
+      "type": "checkbox",
+      "description": "Sets your Elixir count to 1. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41C686283100000148BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690909090909090909090909090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Magic Truffles",
+      "type": "checkbox",
+      "description": "Adds all 30 truffles. Refill spells afterward. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41818EA15400003F3F3F3F41808EA55400003F48BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Refill All Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Sets all five spells to full ammo, even locked ones. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498D96EC2E0000B91E000000890AC7420806000000894A0C894A10894A1C48BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Fire Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Adds six truffles and refills fire ammo. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41808EA15400003F41C786EC2E00001E00000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Boomerang Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Adds six truffles and refills boomerang ammo. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41808EA25400003F41C786F42E00000600000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Tornado Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Adds six truffles and refills tornado ammo. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41808EA35400003F41C786F82E00001E00000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Lightning Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Adds six truffles and refills lightning ammo. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41808EA45400003F41C786FC2E00001E00000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Bomb Magic",
+      "type": "checkbox",
+      "description": "[Experimental] Adds six truffles and refills bomb ammo. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "41808EA55400003F41C786082F00001E00000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Health",
+      "type": "checkbox",
+      "description": "Refills your current hearts. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498B96F87F00004885D2740C8B8A5C990000898A5899000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F6909090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Set 20 Full Hearts",
+      "type": "checkbox",
+      "description": "Sets current and maximum health to 20 hearts. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498B96F87F00004885D2741148B9A0000000A000000048898A5899000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F690",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Restore Stamina",
+      "type": "checkbox",
+      "description": "Refills the movement gauge. Select gear, then turn off. Can save.",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x311E2A",
+          "on": "498B96F87F00004885D2740D8B8A6422040041898E042F000048BE0E0B0C0D0F0000006BC80848D3EE400FB6F683F805720231F69090909090",
+          "off": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "expected": "85C0BA0E00000041B80C000000B90B000000BF0D0000000F44F283F802440F45C683F803BE0F000000410F45C883F8010F45F983F8040F45F7",
+          "absolute": false
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ]
+}
