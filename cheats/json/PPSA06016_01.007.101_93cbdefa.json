@@ -1,0 +1,604 @@
+{
+  "name": "Helldivers 2",
+  "id": "PPSA06016",
+  "version": "01.007.101",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "You take no damage.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "D26176",
+          "absolute": false,
+          "on": "E9392800006690",
+          "off": "488B05CBF63C02",
+          "expected": "488B05CBF63C02"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina",
+      "description": "Stamina does not drain.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "CCCD0C",
+          "absolute": false,
+          "on": "C5F828C1",
+          "off": "C5F25CC0",
+          "expected": "C5F25CC0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stims",
+      "description": "Using a stim does not reduce the count. Requires at least one.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "15DE99A",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "41FFC9",
+          "expected": "41FFC9"
+        }
+      ]
+    },
+    {
+      "name": "Start With 20 Stims",
+      "description": "Start with 20 stims on each spawn. Enable before dropping.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E6BDA3",
+          "absolute": false,
+          "on": "B814000000",
+          "off": "E858F5FFFF",
+          "expected": "E858F5FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Grenades",
+      "description": "Throwing a grenade does not reduce the count.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E320C0",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "FF0CF2",
+          "expected": "FF0CF2"
+        }
+      ]
+    },
+    {
+      "name": "Max Grenades 20",
+      "description": "Raises the grenade limit to 20. Applies on spawn or resupply.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E64F87",
+          "absolute": false,
+          "on": "B814000000595B5DC3",
+          "off": "89D84883C4085B5DC3",
+          "expected": "89D84883C4085B5DC3"
+        }
+      ]
+    },
+    {
+      "name": "No Limb Injuries",
+      "description": "Your limbs cannot be injured.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104800",
+          "absolute": false,
+          "on": "428B8C82F800000080BDBCFDFFFF0075032B4D18E9FC21C2FE",
+          "off": "428B8C82F800000080BDBCFDFFFF0075032B4D18E9FC21C2FE",
+          "expected": "428B8C82F800000080BDBCFDFFFF0075032B4D18E9FC21C2FE"
+        },
+        {
+          "offset": "D26A0A",
+          "absolute": false,
+          "on": "E9F1DD3D01909090909090",
+          "off": "428B8C82F80000002B4D18",
+          "expected": "428B8C82F80000002B4D18"
+        }
+      ]
+    },
+    {
+      "name": "No Ragdoll or Stagger",
+      "description": "Hits and explosions do not knock you down or stagger you.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104840",
+          "absolute": false,
+          "on": "575251488B3DFE95FF004885FF74363B35532D0001742E3B354397FF0074264881C7F8000000BA01000000E82094B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F3B35FAA11701E9630FCFFE",
+          "off": "575251488B3DFE95FF004885FF74363B35532D0001742E3B354397FF0074264881C7F8000000BA01000000E82094B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F3B35FAA11701E9630FCFFE",
+          "expected": "575251488B3DFE95FF004885FF74363B35532D0001742E3B354397FF0074264881C7F8000000BA01000000E82094B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F3B35FAA11701E9630FCFFE"
+        },
+        {
+          "offset": "21048C0",
+          "absolute": false,
+          "on": "575251488B3D7E95FF004885FF74363B35D32C0001742E3B35C396FF0074264881C7F8000000BA01000000E8A093B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F448B05992C0001E97310CFFE",
+          "off": "575251488B3D7E95FF004885FF74363B35D32C0001742E3B35C396FF0074264881C7F8000000BA01000000E8A093B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F448B05992C0001E97310CFFE",
+          "expected": "575251488B3D7E95FF004885FF74363B35D32C0001742E3B35C396FF0074264881C7F8000000BA01000000E8A093B9FF4885C074103930750C837804FF7406595A5F31C0C3595A5F448B05992C0001E97310CFFE"
+        },
+        {
+          "offset": "DF57F0",
+          "absolute": false,
+          "on": "E94BF0300190",
+          "off": "3B3592924802",
+          "expected": "3B3592924802"
+        },
+        {
+          "offset": "DF5980",
+          "absolute": false,
+          "on": "E93BEF30016690",
+          "off": "448B05211C3102",
+          "expected": "448B05211C3102"
+        }
+      ]
+    },
+    {
+      "name": "Status Effect Immunity",
+      "description": "Immune to fire, gas, stun and slow effects.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104940",
+          "absolute": false,
+          "on": "488D0589DBA0FE483904247271488D059CFCA0FE48390424736450515256574150415141524153488B3DDA94FF004885FF743E3B352F2C000174363B351F96FF00742E4881C7F8000000BA01000000E8FC92B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A5958C3415B415A415941585F5E5A5958554889E54157E92D86A0FE",
+          "off": "488D0589DBA0FE483904247271488D059CFCA0FE48390424736450515256574150415141524153488B3DDA94FF004885FF743E3B352F2C000174363B351F96FF00742E4881C7F8000000BA01000000E8FC92B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A5958C3415B415A415941585F5E5A5958554889E54157E92D86A0FE",
+          "expected": "488D0589DBA0FE483904247271488D059CFCA0FE48390424736450515256574150415141524153488B3DDA94FF004885FF743E3B352F2C000174363B351F96FF00742E4881C7F8000000BA01000000E8FC92B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A5958C3415B415A415941585F5E5A5958554889E54157E92D86A0FE"
+        },
+        {
+          "offset": "B0CFF0",
+          "absolute": false,
+          "on": "E94B795F0190",
+          "off": "554889E54157",
+          "expected": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Cannot Detect You",
+      "description": "Enemies do not see or hear you.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21049F0",
+          "absolute": false,
+          "on": "418B375256488B3D4C94FF004885FF74373B35A12B0001742F3B359195FF0074274881C7F8000000BA01000000E86E92B9FF4885C074113930750D837804FF74075E5AE9C86FC2FE5E5AC5F828C5E90070C2FE",
+          "off": "418B375256488B3D4C94FF004885FF74373B35A12B0001742F3B359195FF0074274881C7F8000000BA01000000E86E92B9FF4885C074113930750D837804FF74075E5AE9C86FC2FE5E5AC5F828C5E90070C2FE",
+          "expected": "418B375256488B3D4C94FF004885FF74373B35A12B0001742F3B359195FF0074274881C7F8000000BA01000000E86E92B9FF4885C074113930750D837804FF74075E5AE9C86FC2FE5E5AC5F828C5E90070C2FE"
+        },
+        {
+          "offset": "D2BA3C",
+          "absolute": false,
+          "on": "E9AF8F3D016690",
+          "off": "418B37C5F828C5",
+          "expected": "418B37C5F828C5"
+        }
+      ]
+    },
+    {
+      "name": "Fast Respawn",
+      "description": "Removes the 5 second respawn delay.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "F99F7D",
+          "absolute": false,
+          "on": "C5E857D2",
+          "off": "C5F25CD0",
+          "expected": "C5F25CD0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Firing does not use ammo. No reload needed.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104A70",
+          "absolute": false,
+          "on": "5152565741504151415241534489F6488B3D6291FF004885FF7451E870D58FFE89C6488B3DAF93FF004885FF743E3B35042B000174363B35F494FF00742E4881C7F8000000BA01000000E8D191B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A59EB0E415B415A415941585F5E5A59FFCE89C83401E9E3BA97FE",
+          "off": "5152565741504151415241534489F6488B3D6291FF004885FF7451E870D58FFE89C6488B3DAF93FF004885FF743E3B35042B000174363B35F494FF00742E4881C7F8000000BA01000000E8D191B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A59EB0E415B415A415941585F5E5A59FFCE89C83401E9E3BA97FE",
+          "expected": "5152565741504151415241534489F6488B3D6291FF004885FF7451E870D58FFE89C6488B3DAF93FF004885FF743E3B35042B000174363B35F494FF00742E4881C7F8000000BA01000000E8D191B9FF4885C0741839307514837804FF740E415B415A415941585F5E5A59EB0E415B415A415941585F5E5A59FFCE89C83401E9E3BA97FE"
+        },
+        {
+          "offset": "2104B20",
+          "absolute": false,
+          "on": "505152565741504151415241534489F6488B3DB190FF004885FF7455E8BFD48FFE89C6488B3DFE92FF004885FF74423B35532A0001743A3B354394FF0074324881C7F8000000BA01000000E82091B9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958E96ABC97FE415B415A415941585F5E5A595841FF4C9704E953BC97FE",
+          "off": "505152565741504151415241534489F6488B3DB190FF004885FF7455E8BFD48FFE89C6488B3DFE92FF004885FF74423B35532A0001743A3B354394FF0074324881C7F8000000BA01000000E82091B9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958E96ABC97FE415B415A415941585F5E5A595841FF4C9704E953BC97FE",
+          "expected": "505152565741504151415241534489F6488B3DB190FF004885FF7455E8BFD48FFE89C6488B3DFE92FF004885FF74423B35532A0001743A3B354394FF0074324881C7F8000000BA01000000E82091B9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958E96ABC97FE415B415A415941585F5E5A595841FF4C9704E953BC97FE"
+        },
+        {
+          "offset": "A805D0",
+          "absolute": false,
+          "on": "E99B44680190",
+          "off": "89C8FFCE3401",
+          "expected": "89C8FFCE3401"
+        },
+        {
+          "offset": "A807F6",
+          "absolute": false,
+          "on": "E925436801",
+          "off": "41FF4C9704",
+          "expected": "41FF4C9704"
+        }
+      ]
+    },
+    {
+      "name": "No Recoil",
+      "description": "Removes weapon recoil.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BEADCD",
+          "absolute": false,
+          "on": "C5F857C090",
+          "off": "C5FA1045D4",
+          "expected": "C5FA1045D4"
+        }
+      ]
+    },
+    {
+      "name": "No Spread",
+      "description": "Removes bullet spread.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BE9402",
+          "absolute": false,
+          "on": "C5E857D20F1F4000",
+          "off": "C5BA599514FBFFFF",
+          "expected": "C5BA599514FBFFFF"
+        },
+        {
+          "offset": "BE94AF",
+          "absolute": false,
+          "on": "C5F857C00F1F4000",
+          "off": "C5BA598518FBFFFF",
+          "expected": "C5BA598518FBFFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Weapon Sway",
+      "description": "Removes weapon sway while aiming.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BEA3BA",
+          "absolute": false,
+          "on": "C5D857E40F1F4000",
+          "off": "C5FA10A5E0F1FFFF",
+          "expected": "C5FA10A5E0F1FFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Weapon Overheat",
+      "description": "Heat-based weapons do not build up heat.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BF1933",
+          "absolute": false,
+          "on": "C5F828C3",
+          "off": "C5E258C0",
+          "expected": "C5E258C0"
+        }
+      ]
+    },
+    {
+      "name": "No Weapon Wind-up",
+      "description": "Removes the spin-up time before firing.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "C131DF",
+          "absolute": false,
+          "on": "EB19",
+          "off": "7319",
+          "expected": "7319"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Your attacks kill in one hit. Also affects friendly units.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104BD0",
+          "absolute": false,
+          "on": "488985D8FDFFFF80BDBCFDFFFF000F8594000000837D18000F8E8A0000004489E6488B3D5092FF004885FF74323B35A5290001742A3B359593FF0074224881C7F8000000BA01000000E87290B9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D0C92FF004885FF74373B3561290001742F3B355193FF0074274881C7F8000000BA01000000E82E90B9FF4885C074113930750D837804FF7407C7451840420F00E94F17C2FE",
+          "off": "488985D8FDFFFF80BDBCFDFFFF000F8594000000837D18000F8E8A0000004489E6488B3D5092FF004885FF74323B35A5290001742A3B359593FF0074224881C7F8000000BA01000000E87290B9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D0C92FF004885FF74373B3561290001742F3B355193FF0074274881C7F8000000BA01000000E82E90B9FF4885C074113930750D837804FF7407C7451840420F00E94F17C2FE",
+          "expected": "488985D8FDFFFF80BDBCFDFFFF000F8594000000837D18000F8E8A0000004489E6488B3D5092FF004885FF74323B35A5290001742A3B359593FF0074224881C7F8000000BA01000000E87290B9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D0C92FF004885FF74373B3561290001742F3B355193FF0074274881C7F8000000BA01000000E82E90B9FF4885C074113930750D837804FF7407C7451840420F00E94F17C2FE"
+        },
+        {
+          "offset": "D263C5",
+          "absolute": false,
+          "on": "E906E83D016690",
+          "off": "488985D8FDFFFF",
+          "expected": "488985D8FDFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Damage x5",
+      "description": "Your attacks deal 5x damage. Also affects friendly units.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104CA0",
+          "absolute": false,
+          "on": "48899D10FEFFFF80BDBCFDFFFF000F859D000000837D18000F8E930000004489E6488B3D8091FF004885FF74323B35D5280001742A3B35C592FF0074224881C7F8000000BA01000000E8A28FB9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D3C91FF004885FF74403B359128000174383B358192FF0074304881C7F8000000BA01000000E85E8FB9FF4885C0741A39307516837804FF74108B45183D00E1F50577068D0480894518E98616C2FE",
+          "off": "48899D10FEFFFF80BDBCFDFFFF000F859D000000837D18000F8E930000004489E6488B3D8091FF004885FF74323B35D5280001742A3B35C592FF0074224881C7F8000000BA01000000E8A28FB9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D3C91FF004885FF74403B359128000174383B358192FF0074304881C7F8000000BA01000000E85E8FB9FF4885C0741A39307516837804FF74108B45183D00E1F50577068D0480894518E98616C2FE",
+          "expected": "48899D10FEFFFF80BDBCFDFFFF000F859D000000837D18000F8E930000004489E6488B3D8091FF004885FF74323B35D5280001742A3B35C592FF0074224881C7F8000000BA01000000E8A28FB9FF4885C0740C39307508837804FF7402EB428BB5D8FDFFFF488B3D3C91FF004885FF74403B359128000174383B358192FF0074304881C7F8000000BA01000000E85E8FB9FF4885C0741A39307516837804FF74108B45183D00E1F50577068D0480894518E98616C2FE"
+        },
+        {
+          "offset": "D263D5",
+          "absolute": false,
+          "on": "E9C6E83D016690",
+          "off": "48899D10FEFFFF",
+          "expected": "48899D10FEFFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Jump Pack Cooldown",
+      "description": "Removes the jump pack cooldown.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E6E541",
+          "absolute": false,
+          "on": "C5F857C0",
+          "off": "C5FA1000",
+          "expected": "C5FA1000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Shield Backpack",
+      "description": "Your backpack shield takes no damage.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104D80",
+          "absolute": false,
+          "on": "50568B75D0488B3DB490FF004885FF74734883C720BA01000000E8F18EB9FF4885C074603930755C8B400483F8FF7454488D044048C1E004488B3D8190FF00480347408B7004488B3D7B90FF004885FF74323B35D0270001742A3B35C091FF0074224881C7F8000000BA01000000E89D8EB9FF4885C0740C39307508837804FF7402EB528B75D0488B3DDA8DFF004885FF7447E8E8D18FFE89C6488B3D2790FF004885FF74343B357C270001742C3B356C91FF0074244881C7F8000000BA01000000E8498EB9FF4885C0740E3930750A837804FF740431C9EB034489F95E58488B5058E931D39BFE",
+          "off": "50568B75D0488B3DB490FF004885FF74734883C720BA01000000E8F18EB9FF4885C074603930755C8B400483F8FF7454488D044048C1E004488B3D8190FF00480347408B7004488B3D7B90FF004885FF74323B35D0270001742A3B35C091FF0074224881C7F8000000BA01000000E89D8EB9FF4885C0740C39307508837804FF7402EB528B75D0488B3DDA8DFF004885FF7447E8E8D18FFE89C6488B3D2790FF004885FF74343B357C270001742C3B356C91FF0074244881C7F8000000BA01000000E8498EB9FF4885C0740E3930750A837804FF740431C9EB034489F95E58488B5058E931D39BFE",
+          "expected": "50568B75D0488B3DB490FF004885FF74734883C720BA01000000E8F18EB9FF4885C074603930755C8B400483F8FF7454488D044048C1E004488B3D8190FF00480347408B7004488B3D7B90FF004885FF74323B35D0270001742A3B35C091FF0074224881C7F8000000BA01000000E89D8EB9FF4885C0740C39307508837804FF7402EB528B75D0488B3DDA8DFF004885FF7447E8E8D18FFE89C6488B3D2790FF004885FF74343B357C270001742C3B356C91FF0074244881C7F8000000BA01000000E8498EB9FF4885C0740E3930750A837804FF740431C9EB034489F95E58488B5058E931D39BFE"
+        },
+        {
+          "offset": "AC2192",
+          "absolute": false,
+          "on": "E9E92B64016690",
+          "off": "4489F9488B5058",
+          "expected": "4489F9488B5058"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Supply Packs",
+      "description": "Supply packs and resupply pods do not run out.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "D2110E",
+          "absolute": false,
+          "on": "85C9",
+          "off": "29CE",
+          "expected": "29CE"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Vehicle Fuel",
+      "description": "Vehicles do not use fuel.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "F7BD64",
+          "absolute": false,
+          "on": "C5F828C1",
+          "off": "C5F25CC0",
+          "expected": "C5F25CC0"
+        },
+        {
+          "offset": "F7D343",
+          "absolute": false,
+          "on": "C5F828C3",
+          "off": "C5E25CC0",
+          "expected": "C5E25CC0"
+        }
+      ]
+    },
+    {
+      "name": "No Stratagem Cooldown",
+      "description": "Removes stratagem cooldowns, including Eagle rearm.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "197E0E3",
+          "absolute": false,
+          "on": "4C89E0",
+          "off": "4C01E0",
+          "expected": "4C01E0"
+        }
+      ]
+    },
+    {
+      "name": "Half Stratagem Cooldown",
+      "description": "Halves stratagem cooldowns.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "197E0D6",
+          "absolute": false,
+          "on": "C5FA5905CECC9F00",
+          "off": "C5FA5905C6D69F00",
+          "expected": "C5FA5905C6D69F00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stratagem Uses",
+      "description": "Stratagems with limited uses do not run out.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "197E157",
+          "absolute": false,
+          "on": "6690",
+          "off": "FFCA",
+          "expected": "FFCA"
+        }
+      ]
+    },
+    {
+      "name": "Instant Stratagem Call-in",
+      "description": "Removes the stratagem call-in time.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "B2BB50",
+          "absolute": false,
+          "on": "C5FA1005D0F48401",
+          "off": "C5FA5C8564FFFFFF",
+          "expected": "C5FA5C8564FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Fast Extraction",
+      "description": "Removes the extraction shuttle countdown.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "B2BC3E",
+          "absolute": false,
+          "on": "C5FA1005E2F38401",
+          "off": "C5FA5C8564FFFFFF",
+          "expected": "C5FA5C8564FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "More Reinforcements",
+      "description": "Raises the reinforcement budget to 99. Enable before the mission.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "DA504D",
+          "absolute": false,
+          "on": "83C363",
+          "off": "83C305",
+          "expected": "83C305"
+        }
+      ]
+    },
+    {
+      "name": "Fast Reinforcement Refill",
+      "description": "Removes the wait for a new reinforcement when the budget is empty.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "DA5338",
+          "absolute": false,
+          "on": "31C00F1F00",
+          "off": "C4E1FA2CC0",
+          "expected": "C4E1FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Mission Timer",
+      "description": "Stops the mission countdown.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E0453F",
+          "absolute": false,
+          "on": "C5F828C10F1F4000",
+          "off": "C5F25C85BCA9FFFF",
+          "expected": "C5F25C85BCA9FFFF"
+        }
+      ]
+    },
+    {
+      "name": "No New Enemy Spawns",
+      "description": "Stops new enemies from spawning. Disable if an objective gets stuck.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "D07F8D",
+          "absolute": false,
+          "on": "E945030000",
+          "off": "F6C143741F",
+          "expected": "F6C143741F"
+        }
+      ]
+    },
+    {
+      "name": "No Enemy Encounters",
+      "description": "Stops new enemy encounters from starting. Disable if an objective gets stuck.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "DA9FD0",
+          "absolute": false,
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5"
+        }
+      ]
+    }
+  ]
+}

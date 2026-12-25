@@ -122,6 +122,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-25 | UPDATE | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
+| 2026-12-25 | ADDED | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
 | 2026-12-25 | ADDED | PPSA02787 | 01.000.004 | [Monster Boy and the Cursed Kingdom](https://hencheats.vercel.app/game/PPSA02787/01.000.004) |
 | 2026-12-24 | ADDED | PPSA14002 | 01.800.905 | [Baldur's Gate 3 Deluxe Edition](https://hencheats.vercel.app/game/PPSA14002/01.800.905) |
 | 2026-12-24 | UPDATE | CUSA23755 | 01.03 | [Asterix & Obelix: Slap Them All!](https://hencheats.vercel.app/game/CUSA23755/01.03) |
