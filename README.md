@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-27 | ADDED | CUSA18779 | 01.29 | [Minecraft Dungeons](https://hencheats.vercel.app/game/CUSA18779/01.29) |
 | 2026-12-27 | ADDED | PPSA25717 | 01.019.000 | [End of Abyss](https://hencheats.vercel.app/game/PPSA25717/01.019.000) |
 | 2026-12-27 | ADDED | CUSA31580 | 01.15 | [Sea of Stars](https://hencheats.vercel.app/game/CUSA31580/01.15) |
 | 2026-12-27 | UPDATE | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
