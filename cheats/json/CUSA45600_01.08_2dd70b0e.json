@@ -1,0 +1,131 @@
+{
+  "name": "Dave The Diver",
+  "id": "CUSA45600",
+  "version": "01.08",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Inf O2",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB800",
+          "on": "C783940000000000C842C5FA108394000000E93EC59BFB",
+          "off": "0000000000000000000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "80B77D4D",
+          "on": "E9AE3A6404909090",
+          "off": "C5FA118394000000",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "weight never Inc",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB819",
+          "on": "C7402C00000000C5FA10482CE9C74285FC",
+          "off": "0000000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "81A0FAEC",
+          "on": "E928BD7A03",
+          "off": "C5FA11482C",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "Inf Dave Stamina at the Resturant ",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB82C",
+          "on": "41C747400000C842C4C17A104740E9A3A8F2FB",
+          "off": "00000000000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "810E60DC",
+          "on": "E94B570D0490",
+          "off": "C4C17A114740",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "Inf Speargun Ammo",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB841",
+          "on": "C74374640000008B4374E9DDB177FC",
+          "off": "000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "81936A25",
+          "on": "E9174E8803909090",
+          "off": "894374E8F3EEFFFF",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "Inf Itmes use only in resturant sell 1 item to restore it to x99",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB860",
+          "on": "C7449020640000008B4C9020E9177CD1FB",
+          "off": "0000000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "80ED3482",
+          "on": "E9D9832E0490",
+          "off": "8B4C902085C9",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "Money 999999",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "851BB880",
+          "on": "C744240C3F420F008B0424353F420F0089442404E8A70A89FCE9F54303FC",
+          "off": "000000000000000000000000000000000000000000000000000000000000",
+          "absolute": true
+        },
+        {
+          "offset": "811EFC8E",
+          "on": "E9EDBBFC03",
+          "off": "E8ADC68500",
+          "absolute": true
+        }
+      ]
+    },
+    {
+      "name": "Inf Scooter Boost",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "810ABFD5",
+          "on": "90909090909090",
+          "off": "C4C17A1144241C",
+          "absolute": true
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "DevilMyHomie"
+  ]
+}

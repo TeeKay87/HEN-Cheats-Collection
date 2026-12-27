@@ -8,6 +8,21 @@
   ],
   "mods": [
     {
+      "name": "-----[ PLAYER ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
       "name": "God Mode",
       "description": "You take no damage.",
       "type": "checkbox",
@@ -34,66 +49,6 @@
           "on": "C5F828C1",
           "off": "C5F25CC0",
           "expected": "C5F25CC0"
-        }
-      ]
-    },
-    {
-      "name": "Infinite Stims",
-      "description": "Using a stim does not reduce the count. Requires at least one.",
-      "type": "checkbox",
-      "module_name": "libgame.prx",
-      "memory": [
-        {
-          "offset": "15DE99A",
-          "absolute": false,
-          "on": "0F1F00",
-          "off": "41FFC9",
-          "expected": "41FFC9"
-        }
-      ]
-    },
-    {
-      "name": "Start With 20 Stims",
-      "description": "Start with 20 stims on each spawn. Enable before dropping.",
-      "type": "checkbox",
-      "module_name": "libgame.prx",
-      "memory": [
-        {
-          "offset": "E6BDA3",
-          "absolute": false,
-          "on": "B814000000",
-          "off": "E858F5FFFF",
-          "expected": "E858F5FFFF"
-        }
-      ]
-    },
-    {
-      "name": "Infinite Grenades",
-      "description": "Throwing a grenade does not reduce the count.",
-      "type": "checkbox",
-      "module_name": "libgame.prx",
-      "memory": [
-        {
-          "offset": "E320C0",
-          "absolute": false,
-          "on": "0F1F00",
-          "off": "FF0CF2",
-          "expected": "FF0CF2"
-        }
-      ]
-    },
-    {
-      "name": "Max Grenades 20",
-      "description": "Raises the grenade limit to 20. Applies on spawn or resupply.",
-      "type": "checkbox",
-      "module_name": "libgame.prx",
-      "memory": [
-        {
-          "offset": "E64F87",
-          "absolute": false,
-          "on": "B814000000595B5DC3",
-          "off": "89D84883C4085B5DC3",
-          "expected": "89D84883C4085B5DC3"
         }
       ]
     },
@@ -215,8 +170,298 @@
       ]
     },
     {
+      "name": "Passive Health Regeneration",
+      "description": "Your health slowly returns. Enable before spawning.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105040",
+          "absolute": false,
+          "on": "B800002041660F6EC0E934DDCCFE",
+          "off": "B800002041660F6EC0E934DDCCFE",
+          "expected": "B800002041660F6EC0E934DDCCFE"
+        },
+        {
+          "offset": "DD2D7D",
+          "absolute": false,
+          "on": "E9BE223301",
+          "off": "E8CE389C00",
+          "expected": "E8CE389C00"
+        }
+      ]
+    },
+    {
+      "name": "No Health Regeneration Delay",
+      "description": "Health starts recovering right away. May also affect enemies.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "DD65BE",
+          "absolute": false,
+          "on": "9090",
+          "off": "766A",
+          "expected": "766A"
+        }
+      ]
+    },
+    {
+      "name": "Take Half Damage",
+      "description": "You take half damage. Turn off God Mode.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105050",
+          "absolute": false,
+          "on": "80BDBCFDFFFF007409837D18007E03D16D18904889BDD0FDFFFFE98419C2FE",
+          "off": "80BDBCFDFFFF007409837D18007E03D16D18904889BDD0FDFFFFE98419C2FE",
+          "expected": "80BDBCFDFFFF007409837D18007E03D16D18904889BDD0FDFFFFE98419C2FE"
+        },
+        {
+          "offset": "D269EC",
+          "absolute": false,
+          "on": "E95FE63D019090",
+          "off": "4889BDD0FDFFFF",
+          "expected": "4889BDD0FDFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Survive at 1 HP",
+      "description": "Your health cannot drop below 1 HP. May also protect limbs.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105070",
+          "absolute": false,
+          "on": "4439D1440F4FD180BDBCFDFFFF0074164283BC82F8000000007E0B4585D27F0641BA0100000090E98019C2FE",
+          "off": "4439D1440F4FD180BDBCFDFFFF0074164283BC82F8000000007E0B4585D27F0641BA0100000090E98019C2FE",
+          "expected": "4439D1440F4FD180BDBCFDFFFF0074164283BC82F8000000007E0B4585D27F0641BA0100000090E98019C2FE"
+        },
+        {
+          "offset": "D26A15",
+          "absolute": false,
+          "on": "E956E63D019090",
+          "off": "4439D1440F4FD1",
+          "expected": "4439D1440F4FD1"
+        }
+      ]
+    },
+    {
+      "name": "-----[ SUPPLIES ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stims",
+      "description": "Using a stim does not reduce the count. Requires at least one.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "15DE99A",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "41FFC9",
+          "expected": "41FFC9"
+        }
+      ]
+    },
+    {
+      "name": "Start With 20 Stims",
+      "description": "Start with 20 stims on each spawn. Enable before dropping.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E6BDA3",
+          "absolute": false,
+          "on": "B814000000",
+          "off": "E858F5FFFF",
+          "expected": "E858F5FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Max Stims 20",
+      "description": "Raises the stim limit to 20.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "1798252",
+          "absolute": false,
+          "on": "6A1459",
+          "off": "0F49CA",
+          "expected": "0F49CA"
+        }
+      ]
+    },
+    {
+      "name": "Full Stims on Resupply",
+      "description": "Resupplying refills all stims.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E33ACD",
+          "absolute": false,
+          "on": "4189C490",
+          "off": "440F43E0",
+          "expected": "440F43E0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Grenades",
+      "description": "Throwing a grenade does not reduce the count.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E320C0",
+          "absolute": false,
+          "on": "0F1F00",
+          "off": "FF0CF2",
+          "expected": "FF0CF2"
+        }
+      ]
+    },
+    {
+      "name": "Max Grenades 20",
+      "description": "Raises the grenade limit to 20. Applies on spawn or resupply.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E64F87",
+          "absolute": false,
+          "on": "B814000000595B5DC3",
+          "off": "89D84883C4085B5DC3",
+          "expected": "89D84883C4085B5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Full Grenades on Resupply",
+      "description": "Resupplying refills all grenades.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "D22C10",
+          "absolute": false,
+          "on": "4189CE90",
+          "off": "440F43F1",
+          "expected": "440F43F1"
+        }
+      ]
+    },
+    {
+      "name": "Start With Full Grenades",
+      "description": "Start with full grenades on each spawn.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E64237",
+          "absolute": false,
+          "on": "EB6C9090909090",
+          "off": "488B0DB2992902",
+          "expected": "488B0DB2992902"
+        }
+      ]
+    },
+    {
+      "name": "Start With Full Spare Magazines",
+      "description": "Start with all spare magazines on each spawn.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BFABBF",
+          "absolute": false,
+          "on": "90909090",
+          "off": "440F4CEB",
+          "expected": "440F4CEB"
+        }
+      ]
+    },
+    {
+      "name": "Full Ammo on Resupply",
+      "description": "Resupplying refills all spare ammo.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "BE7214",
+          "absolute": false,
+          "on": "4189C790",
+          "off": "440F4CF8",
+          "expected": "440F4CF8"
+        },
+        {
+          "offset": "BE6EFA",
+          "absolute": false,
+          "on": "4189C790",
+          "off": "440F42F8",
+          "expected": "440F42F8"
+        },
+        {
+          "offset": "B8AC83",
+          "absolute": false,
+          "on": "4189C490",
+          "off": "440F42E0",
+          "expected": "440F42E0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Spare Magazines",
+      "description": "Reloading does not use spare magazines.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "A01D10",
+          "absolute": false,
+          "on": "4885E4",
+          "off": "FF0CB2",
+          "expected": "FF0CB2"
+        }
+      ]
+    },
+    {
+      "name": "-----[ WEAPONS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
       "name": "Infinite Ammo",
-      "description": "Firing does not use ammo. No reload needed.",
+      "description": "Firing does not use ammo. Enable with a loaded weapon.",
       "type": "checkbox",
       "module_name": "libgame.prx",
       "memory": [
@@ -247,6 +492,34 @@
           "on": "E925436801",
           "off": "41FF4C9704",
           "expected": "41FF4C9704"
+        },
+        {
+          "offset": "2104F00",
+          "absolute": false,
+          "on": "9C505152565741504151415241534489F6488B3DD08CFF004885FF7455E8DED08FFE89C6488B3D1D8FFF004885FF74423B3572260001743A3B356290FF0074324881C7F8000000BA01000000E83F8DB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1F909090415B415A415941585F5E5A59589D41C744240800000000E967B697FE41837C24080074E99D31C031F6E959B697FE",
+          "off": "9C505152565741504151415241534489F6488B3DD08CFF004885FF7455E8DED08FFE89C6488B3D1D8FFF004885FF74423B3572260001743A3B356290FF0074324881C7F8000000BA01000000E83F8DB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1F909090415B415A415941585F5E5A59589D41C744240800000000E967B697FE41837C24080074E99D31C031F6E959B697FE",
+          "expected": "9C505152565741504151415241534489F6488B3DD08CFF004885FF7455E8DED08FFE89C6488B3D1D8FFF004885FF74423B3572260001743A3B356290FF0074324881C7F8000000BA01000000E83F8DB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1F909090415B415A415941585F5E5A59589D41C744240800000000E967B697FE41837C24080074E99D31C031F6E959B697FE"
+        },
+        {
+          "offset": "A805EC",
+          "absolute": false,
+          "on": "E90F49680190909090",
+          "off": "41C744240800000000",
+          "expected": "41C744240800000000"
+        },
+        {
+          "offset": "2104FA0",
+          "absolute": false,
+          "on": "9C505152565741504151415241534489F6488B3D308CFF004885FF7455E83ED08FFE89C6488B3D7D8EFF004885FF74423B35D2250001743A3B35C28FFF0074324881C7F8000000BA01000000E89F8CB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1E909090415B415A415941585F5E5A59589D41C7471000000000E9AEB797FE41837F100074EB9DE9C1B797FE",
+          "off": "9C505152565741504151415241534489F6488B3D308CFF004885FF7455E83ED08FFE89C6488B3D7D8EFF004885FF74423B35D2250001743A3B35C28FFF0074324881C7F8000000BA01000000E89F8CB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1E909090415B415A415941585F5E5A59589D41C7471000000000E9AEB797FE41837F100074EB9DE9C1B797FE",
+          "expected": "9C505152565741504151415241534489F6488B3D308CFF004885FF7455E83ED08FFE89C6488B3D7D8EFF004885FF74423B35D2250001743A3B35C28FFF0074324881C7F8000000BA01000000E89F8CB9FF4885C0741C39307518837804FF7412415B415A415941585F5E5A5958EB1E909090415B415A415941585F5E5A59589D41C7471000000000E9AEB797FE41837F100074EB9DE9C1B797FE"
+        },
+        {
+          "offset": "A807D3",
+          "absolute": false,
+          "on": "E9C8476801909090",
+          "off": "41C7471000000000",
+          "expected": "41C7471000000000"
         }
       ]
     },
@@ -377,6 +650,391 @@
       ]
     },
     {
+      "name": "Rapid Fire x2",
+      "description": "Increases fire rate up to 2x. Use one Rapid Fire option.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21071A0",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905039D1D00E9A33B97FE",
+          "off": "C5FA10400CC5FA5905039D1D00E9A33B97FE",
+          "expected": "C5FA10400CC5FA5905039D1D00E9A33B97FE"
+        },
+        {
+          "offset": "A7AD50",
+          "absolute": false,
+          "on": "E94BC46801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "21071C0",
+          "absolute": false,
+          "on": "C5FA5E400CC5FA5905279C1D00E9CE6597FE",
+          "off": "C5FA5E400CC5FA5905279C1D00E9CE6597FE",
+          "expected": "C5FA5E400CC5FA5905279C1D00E9CE6597FE"
+        },
+        {
+          "offset": "A7D79B",
+          "absolute": false,
+          "on": "E9209A6801",
+          "off": "C5FA5E400C",
+          "expected": "C5FA5E400C"
+        },
+        {
+          "offset": "21071E0",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905C39C1D00E9096697FE",
+          "off": "C5FA10400CC5FA5905C39C1D00E9096697FE",
+          "expected": "C5FA10400CC5FA5905C39C1D00E9096697FE"
+        },
+        {
+          "offset": "A7D7F6",
+          "absolute": false,
+          "on": "E9E5996801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "2107200",
+          "absolute": false,
+          "on": "C4C17A1044240CC5FA5905A19C1D00E9246897FE",
+          "off": "C4C17A1044240CC5FA5905A19C1D00E9246897FE",
+          "expected": "C4C17A1044240CC5FA5905A19C1D00E9246897FE"
+        },
+        {
+          "offset": "A7DA31",
+          "absolute": false,
+          "on": "E9CA9768019090",
+          "off": "C4C17A1044240C",
+          "expected": "C4C17A1044240C"
+        },
+        {
+          "offset": "2107220",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905839C1D00E9646997FE",
+          "off": "C5FA10400CC5FA5905839C1D00E9646997FE",
+          "expected": "C5FA10400CC5FA5905839C1D00E9646997FE"
+        },
+        {
+          "offset": "A7DB91",
+          "absolute": false,
+          "on": "E98A966801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire x3",
+      "description": "Increases fire rate up to 3x. Use one Rapid Fire option.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107240",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905C3271E00E9033B97FE",
+          "off": "C5FA10400CC5FA5905C3271E00E9033B97FE",
+          "expected": "C5FA10400CC5FA5905C3271E00E9033B97FE"
+        },
+        {
+          "offset": "A7AD50",
+          "absolute": false,
+          "on": "E9EBC46801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "2107260",
+          "absolute": false,
+          "on": "C5FA5E400CC5FA5905939B1D00E92E6597FE",
+          "off": "C5FA5E400CC5FA5905939B1D00E92E6597FE",
+          "expected": "C5FA5E400CC5FA5905939B1D00E92E6597FE"
+        },
+        {
+          "offset": "A7D79B",
+          "absolute": false,
+          "on": "E9C09A6801",
+          "off": "C5FA5E400C",
+          "expected": "C5FA5E400C"
+        },
+        {
+          "offset": "2107280",
+          "absolute": false,
+          "on": "C5FA10400CC5FA590583271E00E9696597FE",
+          "off": "C5FA10400CC5FA590583271E00E9696597FE",
+          "expected": "C5FA10400CC5FA590583271E00E9696597FE"
+        },
+        {
+          "offset": "A7D7F6",
+          "absolute": false,
+          "on": "E9859A6801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "21072A0",
+          "absolute": false,
+          "on": "C4C17A1044240CC5FA590561271E00E9846797FE",
+          "off": "C4C17A1044240CC5FA590561271E00E9846797FE",
+          "expected": "C4C17A1044240CC5FA590561271E00E9846797FE"
+        },
+        {
+          "offset": "A7DA31",
+          "absolute": false,
+          "on": "E96A9868019090",
+          "off": "C4C17A1044240C",
+          "expected": "C4C17A1044240C"
+        },
+        {
+          "offset": "21072C0",
+          "absolute": false,
+          "on": "C5FA10400CC5FA590543271E00E9C46897FE",
+          "off": "C5FA10400CC5FA590543271E00E9C46897FE",
+          "expected": "C5FA10400CC5FA590543271E00E9C46897FE"
+        },
+        {
+          "offset": "A7DB91",
+          "absolute": false,
+          "on": "E92A976801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire x4",
+      "description": "Increases fire rate up to 4x. Use one Rapid Fire option.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21072E0",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905139E1D00E9633A97FE",
+          "off": "C5FA10400CC5FA5905139E1D00E9633A97FE",
+          "expected": "C5FA10400CC5FA5905139E1D00E9633A97FE"
+        },
+        {
+          "offset": "A7AD50",
+          "absolute": false,
+          "on": "E98BC56801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "2107300",
+          "absolute": false,
+          "on": "C5FA5E400CC5FA5905539C1D00E98E6497FE",
+          "off": "C5FA5E400CC5FA5905539C1D00E98E6497FE",
+          "expected": "C5FA5E400CC5FA5905539C1D00E98E6497FE"
+        },
+        {
+          "offset": "A7D79B",
+          "absolute": false,
+          "on": "E9609B6801",
+          "off": "C5FA5E400C",
+          "expected": "C5FA5E400C"
+        },
+        {
+          "offset": "2107320",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905D39D1D00E9C96497FE",
+          "off": "C5FA10400CC5FA5905D39D1D00E9C96497FE",
+          "expected": "C5FA10400CC5FA5905D39D1D00E9C96497FE"
+        },
+        {
+          "offset": "A7D7F6",
+          "absolute": false,
+          "on": "E9259B6801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "2107340",
+          "absolute": false,
+          "on": "C4C17A1044240CC5FA5905B19D1D00E9E46697FE",
+          "off": "C4C17A1044240CC5FA5905B19D1D00E9E46697FE",
+          "expected": "C4C17A1044240CC5FA5905B19D1D00E9E46697FE"
+        },
+        {
+          "offset": "A7DA31",
+          "absolute": false,
+          "on": "E90A9968019090",
+          "off": "C4C17A1044240C",
+          "expected": "C4C17A1044240C"
+        },
+        {
+          "offset": "2107360",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905939D1D00E9246897FE",
+          "off": "C5FA10400CC5FA5905939D1D00E9246897FE",
+          "expected": "C5FA10400CC5FA5905939D1D00E9246897FE"
+        },
+        {
+          "offset": "A7DB91",
+          "absolute": false,
+          "on": "E9CA976801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire x5",
+      "description": "Increases fire rate up to 5x. Use one Rapid Fire option.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107380",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905739F1D00E9C33997FE",
+          "off": "C5FA10400CC5FA5905739F1D00E9C33997FE",
+          "expected": "C5FA10400CC5FA5905739F1D00E9C33997FE"
+        },
+        {
+          "offset": "A7AD50",
+          "absolute": false,
+          "on": "E92BC66801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "21073A0",
+          "absolute": false,
+          "on": "C5FA5E400CC5FA5905679C1D00E9EE6397FE",
+          "off": "C5FA5E400CC5FA5905679C1D00E9EE6397FE",
+          "expected": "C5FA5E400CC5FA5905679C1D00E9EE6397FE"
+        },
+        {
+          "offset": "A7D79B",
+          "absolute": false,
+          "on": "E9009C6801",
+          "off": "C5FA5E400C",
+          "expected": "C5FA5E400C"
+        },
+        {
+          "offset": "21073C0",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905339F1D00E9296497FE",
+          "off": "C5FA10400CC5FA5905339F1D00E9296497FE",
+          "expected": "C5FA10400CC5FA5905339F1D00E9296497FE"
+        },
+        {
+          "offset": "A7D7F6",
+          "absolute": false,
+          "on": "E9C59B6801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        },
+        {
+          "offset": "21073E0",
+          "absolute": false,
+          "on": "C4C17A1044240CC5FA5905119F1D00E9446697FE",
+          "off": "C4C17A1044240CC5FA5905119F1D00E9446697FE",
+          "expected": "C4C17A1044240CC5FA5905119F1D00E9446697FE"
+        },
+        {
+          "offset": "A7DA31",
+          "absolute": false,
+          "on": "E9AA9968019090",
+          "off": "C4C17A1044240C",
+          "expected": "C4C17A1044240C"
+        },
+        {
+          "offset": "2107400",
+          "absolute": false,
+          "on": "C5FA10400CC5FA5905F39E1D00E9846797FE",
+          "off": "C5FA10400CC5FA5905F39E1D00E9846797FE",
+          "expected": "C5FA10400CC5FA5905F39E1D00E9846797FE"
+        },
+        {
+          "offset": "A7DB91",
+          "absolute": false,
+          "on": "E96A986801",
+          "off": "C5FA10400C",
+          "expected": "C5FA10400C"
+        }
+      ]
+    },
+    {
+      "name": "Fast Weapon Charge",
+      "description": "Weapons charge faster and can overcharge sooner.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21050A0",
+          "absolute": false,
+          "on": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE9E849ACFE",
+          "off": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE9E849ACFE",
+          "expected": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE9E849ACFE"
+        },
+        {
+          "offset": "BC9A9D",
+          "absolute": false,
+          "on": "E9FEB55301909090",
+          "off": "C5DA58857CFFFFFF",
+          "expected": "C5DA58857CFFFFFF"
+        },
+        {
+          "offset": "21050C0",
+          "absolute": false,
+          "on": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE92A4AACFE",
+          "off": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE92A4AACFE",
+          "expected": "C5DA58857CFFFFFFC5FA58857CFFFFFFC5FA58857CFFFFFFE92A4AACFE"
+        },
+        {
+          "offset": "BC9AFF",
+          "absolute": false,
+          "on": "E9BCB55301909090",
+          "off": "C5DA58857CFFFFFF",
+          "expected": "C5DA58857CFFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Faster Reload",
+      "description": "Reload animations play faster.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21050E0",
+          "absolute": false,
+          "on": "F30F58C0C5FA1145D0E9BDC5AFFE",
+          "off": "F30F58C0C5FA1145D0E9BDC5AFFE",
+          "expected": "F30F58C0C5FA1145D0E9BDC5AFFE"
+        },
+        {
+          "offset": "C016A6",
+          "absolute": false,
+          "on": "E9353A5001",
+          "off": "C5FA1145D0",
+          "expected": "C5FA1145D0"
+        }
+      ]
+    },
+    {
+      "name": "-----[ EQUIPMENT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
       "name": "No Jump Pack Cooldown",
       "description": "Removes the jump pack cooldown.",
       "type": "checkbox",
@@ -451,6 +1109,21 @@
       ]
     },
     {
+      "name": "-----[ STRATAGEMS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
       "name": "No Stratagem Cooldown",
       "description": "Removes stratagem cooldowns, including Eagle rearm.",
       "type": "checkbox",
@@ -511,6 +1184,51 @@
       ]
     },
     {
+      "name": "Instant Eagle Rearm Only",
+      "description": "Eagles rearm instantly. Other cooldowns stay the same.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "17975FE",
+          "absolute": false,
+          "on": "0F57C09090",
+          "off": "E86D3B1600",
+          "expected": "E86D3B1600"
+        }
+      ]
+    },
+    {
+      "name": "No Regular Stratagem Cooldown",
+      "description": "Removes all stratagem cooldowns except Eagle rearm.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "1797876",
+          "absolute": false,
+          "on": "0F57C09090",
+          "off": "E8753A1600",
+          "expected": "E8753A1600"
+        }
+      ]
+    },
+    {
+      "name": "-----[ MISSIONS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
       "name": "Fast Extraction",
       "description": "Removes the extraction shuttle countdown.",
       "type": "checkbox",
@@ -537,6 +1255,28 @@
           "on": "83C363",
           "off": "83C305",
           "expected": "83C305"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Reinforcements",
+      "description": "Reinforcements never run out. Turn off More Reinforcements.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21052C0",
+          "absolute": false,
+          "on": "50B80000803F660F6EC058E9F7FDC9FE",
+          "off": "50B80000803F660F6EC058E9F7FDC9FE",
+          "expected": "50B80000803F660F6EC058E9F7FDC9FE"
+        },
+        {
+          "offset": "DA50C1",
+          "absolute": false,
+          "on": "E9FA01360190",
+          "off": "C4C17A104660",
+          "expected": "C4C17A104660"
         }
       ]
     },
@@ -571,6 +1311,65 @@
       ]
     },
     {
+      "name": "Mission Timer at Half Speed",
+      "description": "The mission timer runs at half speed. Use one timer option.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21050F0",
+          "absolute": false,
+          "on": "F30F1085BCA9FFFFF30F5905AE390600C5F25CC0E93EF4CFFE",
+          "off": "F30F1085BCA9FFFFF30F5905AE390600C5F25CC0E93EF4CFFE",
+          "expected": "F30F1085BCA9FFFFF30F5905AE390600C5F25CC0E93EF4CFFE"
+        },
+        {
+          "offset": "E0453F",
+          "absolute": false,
+          "on": "E9AC0B3001909090",
+          "off": "C5F25C85BCA9FFFF",
+          "expected": "C5F25C85BCA9FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Refill Mission Timer to 40 Minutes",
+      "description": "Refills the timer to 40 minutes. Turn off after use.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105110",
+          "absolute": false,
+          "on": "50B800001645660F6EC058F30F5FC1E923F4CFFE",
+          "off": "50B800001645660F6EC058F30F5FC1E923F4CFFE",
+          "expected": "50B800001645660F6EC058F30F5FC1E923F4CFFE"
+        },
+        {
+          "offset": "E0453F",
+          "absolute": false,
+          "on": "E9CC0B3001909090",
+          "off": "C5F25C85BCA9FFFF",
+          "expected": "C5F25C85BCA9FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Instant Mission Timer Expiry",
+      "description": "Ends the mission timer immediately. You may lose support.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "E0453F",
+          "absolute": false,
+          "on": "0F57C09090909090",
+          "off": "C5F25C85BCA9FFFF",
+          "expected": "C5F25C85BCA9FFFF"
+        }
+      ]
+    },
+    {
       "name": "No New Enemy Spawns",
       "description": "Stops new enemies from spawning. Disable if an objective gets stuck.",
       "type": "checkbox",
@@ -597,6 +1396,1239 @@
           "on": "31C0C390",
           "off": "554889E5",
           "expected": "554889E5"
+        }
+      ]
+    },
+    {
+      "name": "Reduce Enemy Spawn Weight",
+      "description": "Makes one enemy group less likely to spawn.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105130",
+          "absolute": false,
+          "on": "E8AB697FFF50B80000003F660F6EC858F30F59C1E97F1969FF",
+          "off": "E8AB697FFF50B80000003F660F6EC858F30F59C1E97F1969FF",
+          "expected": "E8AB697FFF50B80000003F660F6EC858F30F59C1E97F1969FF"
+        },
+        {
+          "offset": "1796AC3",
+          "absolute": false,
+          "on": "E968E69600",
+          "off": "E818501600",
+          "expected": "E818501600"
+        }
+      ]
+    },
+    {
+      "name": "Auto Discover All POIs",
+      "description": "Automatically reveals points of interest on the map.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "AEEFCB",
+          "absolute": false,
+          "on": "E99403000090",
+          "off": "0F8793030000",
+          "expected": "0F8793030000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ OFFLINE PROGRESSION ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Level 150 XP",
+      "description": "Raises you to level 150 if you are below it.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2104E70",
+          "absolute": false,
+          "on": "9C50488B056FE254014885C0744183B8B004000002753881B854020000327C1500752C81B8B8040000327C1500732081B8B4040000960000007714C780B8040000327C1500C780B404000096000000589D498DBC2428010000E9944B8DFE",
+          "off": "9C50488B056FE254014885C0744183B8B004000002753881B854020000327C1500752C81B8B8040000327C1500732081B8B4040000960000007714C780B8040000327C1500C780B404000096000000589D498DBC2428010000E9944B8DFE",
+          "expected": "9C50488B056FE254014885C0744183B8B004000002753881B854020000327C1500752C81B8B8040000327C1500732081B8B4040000960000007714C780B8040000327C1500C780B404000096000000589D498DBC2428010000E9944B8DFE"
+        },
+        {
+          "offset": "9D9A5A",
+          "absolute": false,
+          "on": "E911B47201909090",
+          "off": "498DBC2428010000",
+          "expected": "498DBC2428010000"
+        }
+      ]
+    },
+    {
+      "name": "Earn Experience x10",
+      "description": "Earn 10x mission XP. Use one XP multiplier at a time.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107460",
+          "absolute": false,
+          "on": "51418B4D4885C97E223D9C3A56007321486BC90A4801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9F89088FF",
+          "off": "51418B4D4885C97E223D9C3A56007321486BC90A4801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9F89088FF",
+          "expected": "51418B4D4885C97E223D9C3A56007321486BC90A4801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9F89088FF"
+        },
+        {
+          "offset": "1990593",
+          "absolute": false,
+          "on": "E9C86E7700909090909090",
+          "off": "41034548448BBFB4040000",
+          "expected": "41034548448BBFB4040000"
+        }
+      ]
+    },
+    {
+      "name": "Earn Experience x100",
+      "description": "Earn 100x mission XP. Use one XP multiplier at a time.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21074B0",
+          "absolute": false,
+          "on": "51418B4D4885C97E223D9C3A56007321486BC9644801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9A89088FF",
+          "off": "51418B4D4885C97E223D9C3A56007321486BC9644801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9A89088FF",
+          "expected": "51418B4D4885C97E223D9C3A56007321486BC9644801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9A89088FF"
+        },
+        {
+          "offset": "1990593",
+          "absolute": false,
+          "on": "E9186F7700909090909090",
+          "off": "41034548448BBFB4040000",
+          "expected": "41034548448BBFB4040000"
+        }
+      ]
+    },
+    {
+      "name": "Earn Experience x1000",
+      "description": "Earn 1000x mission XP. Use one XP multiplier at a time.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107500",
+          "absolute": false,
+          "on": "51418B4D4885C97E253D9C3A560073244869C9E80300004801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9559088FF",
+          "off": "51418B4D4885C97E253D9C3A560073244869C9E80300004801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9559088FF",
+          "expected": "51418B4D4885C97E253D9C3A560073244869C9E80300004801C14881F99C3A56007605B99C3A560029C141894D4841034548EB0841C745480000000059448BBFB4040000E9559088FF"
+        },
+        {
+          "offset": "1990593",
+          "absolute": false,
+          "on": "E9686F7700909090909090",
+          "off": "41034548448BBFB4040000",
+          "expected": "41034548448BBFB4040000"
+        }
+      ]
+    },
+    {
+      "name": "Level 5 Ship Modules",
+      "description": "Raises your ship modules to level 5 when your profile loads.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105170",
+          "absolute": false,
+          "on": "9C837E04007578813E6E29D207750C807E0805736AC6460805EB64813E0EBD266D750C807E08057356C6460805EB50813E26AF82FA750C807E08057342C6460805EB3C813EEF8842A8750C807E0805732EC6460805EB28813E7E703F2F750C807E0805731AC6460805EB14813E47BE1E9D750C807E08057306C6460805EB009D488B47104C8D5108E9A3FC2CFF",
+          "off": "9C837E04007578813E6E29D207750C807E0805736AC6460805EB64813E0EBD266D750C807E08057356C6460805EB50813E26AF82FA750C807E08057342C6460805EB3C813EEF8842A8750C807E0805732EC6460805EB28813E7E703F2F750C807E0805731AC6460805EB14813E47BE1E9D750C807E08057306C6460805EB009D488B47104C8D5108E9A3FC2CFF",
+          "expected": "9C837E04007578813E6E29D207750C807E0805736AC6460805EB64813E0EBD266D750C807E08057356C6460805EB50813E26AF82FA750C807E08057342C6460805EB3C813EEF8842A8750C807E0805732EC6460805EB28813E7E703F2F750C807E0805731AC6460805EB14813E47BE1E9D750C807E08057306C6460805EB009D488B47104C8D5108E9A3FC2CFF"
+        },
+        {
+          "offset": "13D4E98",
+          "absolute": false,
+          "on": "E9D302D300909090",
+          "off": "488B47104C8D5108",
+          "expected": "488B47104C8D5108"
+        }
+      ]
+    },
+    {
+      "name": "Refill Local Resources",
+      "description": "Counts 50,000 requisition and 250 medals. Covers sample costs while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21075C0",
+          "absolute": false,
+          "on": "83FE017506B850C30000C39083FE077506B8FA000000C39083FE087506B8FA000000C3904A8D04C500000000E9F73586FF",
+          "off": "83FE017506B850C30000C39083FE077506B8FA000000C39083FE087506B8FA000000C3904A8D04C500000000E9F73586FF",
+          "expected": "83FE017506B850C30000C39083FE077506B8FA000000C39083FE087506B8FA000000C3904A8D04C500000000E9F73586FF"
+        },
+        {
+          "offset": "196ABE0",
+          "absolute": false,
+          "on": "E9DBC97900909090",
+          "off": "4A8D04C500000000",
+          "expected": "4A8D04C500000000"
+        },
+        {
+          "offset": "198B414",
+          "absolute": false,
+          "on": "41B8F40100009090",
+          "off": "448B8406941D0000",
+          "expected": "448B8406941D0000"
+        },
+        {
+          "offset": "198B481",
+          "absolute": false,
+          "on": "BE2C0100009090",
+          "off": "8BB406941D0000",
+          "expected": "8BB406941D0000"
+        },
+        {
+          "offset": "198B4F1",
+          "absolute": false,
+          "on": "B8640000009090",
+          "off": "8B8401941D0000",
+          "expected": "8B8401941D0000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ OFFLINE PURCHASES ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
+      "name": "No Currency Decrease",
+      "description": "Purchases do not use currency. You may still need enough to buy.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105300",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B86B00000000F4C86B00000009085C08986B0000000E91F9F88FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B86B00000000F4C86B00000009085C08986B0000000E91F9F88FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B86B00000000F4C86B00000009085C08986B0000000E91F9F88FF"
+        },
+        {
+          "offset": "198F285",
+          "absolute": false,
+          "on": "E976607700909090",
+          "off": "85C08986B0000000",
+          "expected": "85C08986B0000000"
+        },
+        {
+          "offset": "2105370",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E94DD688FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E94DD688FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E94DD688FF"
+        },
+        {
+          "offset": "1992A23",
+          "absolute": false,
+          "on": "E948297700909090",
+          "off": "85C9898EB0000000",
+          "expected": "85C9898EB0000000"
+        },
+        {
+          "offset": "21053E0",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9EDD688FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9EDD688FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9EDD688FF"
+        },
+        {
+          "offset": "1992B33",
+          "absolute": false,
+          "on": "E9A8287700909090",
+          "off": "85C9898EB0000000",
+          "expected": "85C9898EB0000000"
+        },
+        {
+          "offset": "2105450",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E989D788FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E989D788FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E989D788FF"
+        },
+        {
+          "offset": "1992C3F",
+          "absolute": false,
+          "on": "E90C287700909090",
+          "off": "85C9898EB0000000",
+          "expected": "85C9898EB0000000"
+        },
+        {
+          "offset": "21054C0",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3BBEB00000000F4CBEB00000009085FF89BEB0000000E9C0D888FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3BBEB00000000F4CBEB00000009085FF89BEB0000000E9C0D888FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3BBEB00000000F4CBEB00000009085FF89BEB0000000E9C0D888FF"
+        },
+        {
+          "offset": "1992DE6",
+          "absolute": false,
+          "on": "E9D5267700909090",
+          "off": "85FF89BEB0000000",
+          "expected": "85FF89BEB0000000"
+        },
+        {
+          "offset": "2105530",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9ADDE88FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9ADDE88FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E9ADDE88FF"
+        },
+        {
+          "offset": "1993443",
+          "absolute": false,
+          "on": "E9E8207700909090",
+          "off": "85C9898EB0000000",
+          "expected": "85C9898EB0000000"
+        },
+        {
+          "offset": "21055A0",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B96B00000000F4C96B00000009085D28996B0000000E970EF88FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B96B00000000F4C96B00000009085D28996B0000000E970EF88FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B96B00000000F4C96B00000009085D28996B0000000E970EF88FF"
+        },
+        {
+          "offset": "1994576",
+          "absolute": false,
+          "on": "E925107700909090",
+          "off": "85D28996B0000000",
+          "expected": "85D28996B0000000"
+        },
+        {
+          "offset": "2105610",
+          "absolute": false,
+          "on": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E904F088FF",
+          "off": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E904F088FF",
+          "expected": "817E04EC0E15D7744A817E04C1833C6C7441817E04325087CF7438817E04F5EAF6ED742F817E04411CEDB17426817E04DBE9C0DA741D817E0450C884357414817E049F58194C740B817E04377C976F7402EB0D3B8EB00000000F4C8EB00000009085C9898EB0000000E904F088FF"
+        },
+        {
+          "offset": "199467A",
+          "absolute": false,
+          "on": "E9910F7700909090",
+          "off": "85C9898EB0000000",
+          "expected": "85C9898EB0000000"
+        }
+      ]
+    },
+    {
+      "name": "Free Catalog Purchases",
+      "description": "Stratagems, store items and Warbond passes are free. Enable before loading.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105680",
+          "absolute": false,
+          "on": "50498B464842C74420080000000058418B465049FFC7E9A13D2DFF",
+          "off": "50498B464842C74420080000000058418B465049FFC7E9A13D2DFF",
+          "expected": "50498B464842C74420080000000058418B465049FFC7E9A13D2DFF"
+        },
+        {
+          "offset": "13D9435",
+          "absolute": false,
+          "on": "E946C2D2009090",
+          "off": "418B465049FFC7",
+          "expected": "418B465049FFC7"
+        }
+      ]
+    },
+    {
+      "name": "Free Ship Module Upgrades",
+      "description": "Ship upgrades are free. Enable before loading.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21056A0",
+          "absolute": false,
+          "on": "488B8550FFFFFF51488B889800000042C74421080000000059E9165A2DFF",
+          "off": "488B8550FFFFFF51488B889800000042C74421080000000059E9165A2DFF",
+          "expected": "488B8550FFFFFF51488B889800000042C74421080000000059E9165A2DFF"
+        },
+        {
+          "offset": "13DB0CD",
+          "absolute": false,
+          "on": "E9CEA5D2009090",
+          "off": "488B8550FFFFFF",
+          "expected": "488B8550FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Free Warbond Items",
+      "description": "Warbond items cost no medals. Enable before loading.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21056C0",
+          "absolute": false,
+          "on": "41C7471000000000488B0149BA6772696453697A65E9CA7C2DFF",
+          "off": "41C7471000000000488B0149BA6772696453697A65E9CA7C2DFF",
+          "expected": "41C7471000000000488B0149BA6772696453697A65E9CA7C2DFF"
+        },
+        {
+          "offset": "13DD397",
+          "absolute": false,
+          "on": "E92483D2009090909090909090",
+          "off": "488B0149BA6772696453697A65",
+          "expected": "488B0149BA6772696453697A65"
+        }
+      ]
+    },
+    {
+      "name": "Open All Warbond Pages",
+      "description": "Opens all pages in Warbonds you own. Reopen the menu.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "1B3E9AA",
+          "absolute": false,
+          "on": "EB2990909090",
+          "off": "413976287728",
+          "expected": "413976287728"
+        },
+        {
+          "offset": "1B43946",
+          "absolute": false,
+          "on": "4489CA",
+          "off": "418B17",
+          "expected": "418B17"
+        }
+      ]
+    },
+    {
+      "name": "Remove Item Level Requirements",
+      "description": "Removes level requirements for items. Enable before loading.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105700",
+          "absolute": false,
+          "on": "6641C74424220100E978392DFF",
+          "off": "6641C74424220100E978392DFF",
+          "expected": "6641C74424220100E978392DFF"
+        },
+        {
+          "offset": "13D907F",
+          "absolute": false,
+          "on": "E97CC6D20090",
+          "off": "664189442422",
+          "expected": "664189442422"
+        }
+      ]
+    },
+    {
+      "name": "-----[ OFFLINE INVENTORY ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Super Credits 10000",
+      "description": "Counts 10,000 Super Credits while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107570",
+          "absolute": false,
+          "on": "83FE027506B810270000C39083FE037506B810270000C390448B87E01C0000E9433686FF",
+          "off": "83FE027506B810270000C39083FE037506B810270000C390448B87E01C0000E9433686FF",
+          "expected": "83FE027506B810270000C39083FE037506B810270000C390448B87E01C0000E9433686FF"
+        },
+        {
+          "offset": "196ABD0",
+          "absolute": false,
+          "on": "E99BC979009090",
+          "off": "448B87E01C0000",
+          "expected": "448B87E01C0000"
+        }
+      ]
+    },
+    {
+      "name": "Warbond Tokens x4",
+      "description": "Counts four Warbond tokens while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "21075A0",
+          "absolute": false,
+          "on": "83FE097506B804000000C390488B1535BB5401E9263686FF",
+          "off": "83FE097506B804000000C390488B1535BB5401E9263686FF",
+          "expected": "83FE097506B804000000C390488B1535BB5401E9263686FF"
+        },
+        {
+          "offset": "196ABD7",
+          "absolute": false,
+          "on": "E9C4C979009090",
+          "off": "488B150A85CE01",
+          "expected": "488B150A85CE01"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Warbond Passes",
+      "description": "Opens four extra Warbond passes. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107420",
+          "absolute": false,
+          "on": "48963DEB0CFB3D74173DECC1044474103DFC903A7F74093DA0426CF87402EB06B801000000C34896448B8C07E49C0B00E9BA5B88FF",
+          "off": "48963DEB0CFB3D74173DECC1044474103DFC903A7F74093DA0426CF87402EB06B801000000C34896448B8C07E49C0B00E9BA5B88FF",
+          "expected": "48963DEB0CFB3D74173DECC1044474103DFC903A7F74093DA0426CF87402EB06B801000000C34896448B8C07E49C0B00E9BA5B88FF"
+        },
+        {
+          "offset": "198D007",
+          "absolute": false,
+          "on": "E914A47700909090",
+          "off": "448B8C07E49C0B00",
+          "expected": "448B8C07E49C0B00"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Stratagems",
+      "description": "Makes stratagems available. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105710",
+          "absolute": false,
+          "on": "48963D589CC10074723D76E6DA00746B3D5A2CA00374643D4D0B6104745D3DB56B570574563D21B79306744F3D8B172B0974483DCBF9760974413DC894B80A743A3D29B38E0B74333D9D54180F742C3DDCB83D1074253D8FF39E11741E3D3187111474173D6ED9B51974103DAAB95A1A74093D1F49FD1A7402EB06B80100",
+          "off": "48963D589CC10074723D76E6DA00746B3D5A2CA00374643D4D0B6104745D3DB56B570574563D21B79306744F3D8B172B0974483DCBF9760974413DC894B80A743A3D29B38E0B74333D9D54180F742C3DDCB83D1074253D8FF39E11741E3D3187111474173D6ED9B51974103DAAB95A1A74093D1F49FD1A7402EB06B80100",
+          "expected": "48963D589CC10074723D76E6DA00746B3D5A2CA00374643D4D0B6104745D3DB56B570574563D21B79306744F3D8B172B0974483DCBF9760974413DC894B80A743A3D29B38E0B74333D9D54180F742C3DDCB83D1074253D8FF39E11741E3D3187111474173D6ED9B51974103DAAB95A1A74093D1F49FD1A7402EB06B80100"
+        },
+        {
+          "offset": "210578E",
+          "absolute": false,
+          "on": "0000C33DA28F4F1B74723DAC53781B746B3DBDB64B1C74643D48BDF51C745D3DC1BF861E74563D61CAC91F744F3D5E0C902074483D43B29B2174413D6D332825743A3D590A642674333D0F58C72A742C3D0B51142C74253D58464F2D741E3DF81B742D74173D38CAFB2D74103DD86F2E2E74093DE6CEA22E7402EB06B80100",
+          "off": "0000C33DA28F4F1B74723DAC53781B746B3DBDB64B1C74643D48BDF51C745D3DC1BF861E74563D61CAC91F744F3D5E0C902074483D43B29B2174413D6D332825743A3D590A642674333D0F58C72A742C3D0B51142C74253D58464F2D741E3DF81B742D74173D38CAFB2D74103DD86F2E2E74093DE6CEA22E7402EB06B80100",
+          "expected": "0000C33DA28F4F1B74723DAC53781B746B3DBDB64B1C74643D48BDF51C745D3DC1BF861E74563D61CAC91F744F3D5E0C902074483D43B29B2174413D6D332825743A3D590A642674333D0F58C72A742C3D0B51142C74253D58464F2D741E3DF81B742D74173D38CAFB2D74103DD86F2E2E74093DE6CEA22E7402EB06B80100"
+        },
+        {
+          "offset": "210580D",
+          "absolute": false,
+          "on": "0000C33D72416E2F74723DBB823032746B3DB39AEF3274643D6BD92F34745D3D3E2B1B3574563D17D36C37744F3D0632BE3874483D9E9C1A3974413D19603E39743A3DA4E6D73974333D0ED21C3B742C3D6AEE213B74253D143AA13C741E3D90EFEA3C74173D161A8B3E74103DCA14CB3E74093DF603613F7402EB06B801",
+          "off": "0000C33D72416E2F74723DBB823032746B3DB39AEF3274643D6BD92F34745D3D3E2B1B3574563D17D36C37744F3D0632BE3874483D9E9C1A3974413D19603E39743A3DA4E6D73974333D0ED21C3B742C3D6AEE213B74253D143AA13C741E3D90EFEA3C74173D161A8B3E74103DCA14CB3E74093DF603613F7402EB06B801",
+          "expected": "0000C33D72416E2F74723DBB823032746B3DB39AEF3274643D6BD92F34745D3D3E2B1B3574563D17D36C37744F3D0632BE3874483D9E9C1A3974413D19603E39743A3DA4E6D73974333D0ED21C3B742C3D6AEE213B74253D143AA13C741E3D90EFEA3C74173D161A8B3E74103DCA14CB3E74093DF603613F7402EB06B801"
+        },
+        {
+          "offset": "210588B",
+          "absolute": false,
+          "on": "000000C33D93D5124374723D059AD247746B3D1BC17D4974643D04DACF49745D3D171B564C74563D2F77EB4C744F3D3D10674D74483D24192E4F74413DE1AA604F743A3D63D9775074333D409FA251742C3D8273405474253D4D506355741E3D045D955574173D89DF905674103D2DCEF55874093DBDE0A35B7402EB06B801",
+          "off": "000000C33D93D5124374723D059AD247746B3D1BC17D4974643D04DACF49745D3D171B564C74563D2F77EB4C744F3D3D10674D74483D24192E4F74413DE1AA604F743A3D63D9775074333D409FA251742C3D8273405474253D4D506355741E3D045D955574173D89DF905674103D2DCEF55874093DBDE0A35B7402EB06B801",
+          "expected": "000000C33D93D5124374723D059AD247746B3D1BC17D4974643D04DACF49745D3D171B564C74563D2F77EB4C744F3D3D10674D74483D24192E4F74413DE1AA604F743A3D63D9775074333D409FA251742C3D8273405474253D4D506355741E3D045D955574173D89DF905674103D2DCEF55874093DBDE0A35B7402EB06B801"
+        },
+        {
+          "offset": "210590A",
+          "absolute": false,
+          "on": "000000C33DDD0F025D74723DA2F7655D746B3DCAFF525E74643D6514E95E745D3DC5895D6474563D5A977264744F3DFCEFDB6474483D657DE86474413DDB101265743A3DDBF4706774333DF7848767742C3D2352836874253DC40F9068741E3D47DD196C74173D17E75D7174103DDAD7B67174093D23FF7B757402EB06B8",
+          "off": "000000C33DDD0F025D74723DA2F7655D746B3DCAFF525E74643D6514E95E745D3DC5895D6474563D5A977264744F3DFCEFDB6474483D657DE86474413DDB101265743A3DDBF4706774333DF7848767742C3D2352836874253DC40F9068741E3D47DD196C74173D17E75D7174103DDAD7B67174093D23FF7B757402EB06B8",
+          "expected": "000000C33DDD0F025D74723DA2F7655D746B3DCAFF525E74643D6514E95E745D3DC5895D6474563D5A977264744F3DFCEFDB6474483D657DE86474413DDB101265743A3DDBF4706774333DF7848767742C3D2352836874253DC40F9068741E3D47DD196C74173D17E75D7174103DDAD7B67174093D23FF7B757402EB06B8"
+        },
+        {
+          "offset": "2105988",
+          "absolute": false,
+          "on": "01000000C33D9516037674723D2CF35677746B3D81EFAD7774643DDB079A79745D3D351F257A74563D1B4DC57B744F3D73CB0C7C74483D8F4F3F7C74413D594C417C743A3D26237E8174333D63243D82742C3D390A978374253DB528E283741E3D3601E68374173DE435B08474103D6BB8188574093D0E1977857402EB06B8",
+          "off": "01000000C33D9516037674723D2CF35677746B3D81EFAD7774643DDB079A79745D3D351F257A74563D1B4DC57B744F3D73CB0C7C74483D8F4F3F7C74413D594C417C743A3D26237E8174333D63243D82742C3D390A978374253DB528E283741E3D3601E68374173DE435B08474103D6BB8188574093D0E1977857402EB06B8",
+          "expected": "01000000C33D9516037674723D2CF35677746B3D81EFAD7774643DDB079A79745D3D351F257A74563D1B4DC57B744F3D73CB0C7C74483D8F4F3F7C74413D594C417C743A3D26237E8174333D63243D82742C3D390A978374253DB528E283741E3D3601E68374173DE435B08474103D6BB8188574093D0E1977857402EB06B8"
+        },
+        {
+          "offset": "2105A07",
+          "absolute": false,
+          "on": "01000000C33D73E1638774723D08A8ED87746B3DFF84038874643D1CCCE688745D3D9510418B74563DCF317B8B744F3D3B9F348F74483D66728A9074413D8B412291743A3DB808939174333D5CC0D393742C3DEA19D89974253D5FD42C9B741E3D4CD0109C74173D5B75779C74103D26D8289D74093DADCE8D9F7402EB06",
+          "off": "01000000C33D73E1638774723D08A8ED87746B3DFF84038874643D1CCCE688745D3D9510418B74563DCF317B8B744F3D3B9F348F74483D66728A9074413D8B412291743A3DB808939174333D5CC0D393742C3DEA19D89974253D5FD42C9B741E3D4CD0109C74173D5B75779C74103D26D8289D74093DADCE8D9F7402EB06",
+          "expected": "01000000C33D73E1638774723D08A8ED87746B3DFF84038874643D1CCCE688745D3D9510418B74563DCF317B8B744F3D3B9F348F74483D66728A9074413D8B412291743A3DB808939174333D5CC0D393742C3DEA19D89974253D5FD42C9B741E3D4CD0109C74173D5B75779C74103D26D8289D74093DADCE8D9F7402EB06"
+        },
+        {
+          "offset": "2105A85",
+          "absolute": false,
+          "on": "B801000000C33DA80C0EA374723D52E33FA3746B3D9DC271A374643DA55295A3745D3D5666B6A674563D5DF93CA8744F3DD77CA9A974483D73E100AD74413DD8F9F1AD743A3DF301F2AD74333D634309AE742C3D37CAEFAE74253DBB60E0B2741E3D840F2AB474173DD7E7CDB474103D37A173B574093D9D3F7AB77402EB06",
+          "off": "B801000000C33DA80C0EA374723D52E33FA3746B3D9DC271A374643DA55295A3745D3D5666B6A674563D5DF93CA8744F3DD77CA9A974483D73E100AD74413DD8F9F1AD743A3DF301F2AD74333D634309AE742C3D37CAEFAE74253DBB60E0B2741E3D840F2AB474173DD7E7CDB474103D37A173B574093D9D3F7AB77402EB06",
+          "expected": "B801000000C33DA80C0EA374723D52E33FA3746B3D9DC271A374643DA55295A3745D3D5666B6A674563D5DF93CA8744F3DD77CA9A974483D73E100AD74413DD8F9F1AD743A3DF301F2AD74333D634309AE742C3D37CAEFAE74253DBB60E0B2741E3D840F2AB474173DD7E7CDB474103D37A173B574093D9D3F7AB77402EB06"
+        },
+        {
+          "offset": "2105B04",
+          "absolute": false,
+          "on": "B801000000C33D5A0BE9B774723D8949F5B7746B3D0B3448B974643DF0112DBA745D3DE9A2E1BA74563D56E8BDBD744F3D09DB55BE74483DF87825C074413D01FB7DC3743A3DD84800C474333DEF27E5C4742C3D04A582C674253D0D744CC7741E3D7B79E2C774173DE76E52C874103D9F2397CA74093D908077CB7402EB",
+          "off": "B801000000C33D5A0BE9B774723D8949F5B7746B3D0B3448B974643DF0112DBA745D3DE9A2E1BA74563D56E8BDBD744F3D09DB55BE74483DF87825C074413D01FB7DC3743A3DD84800C474333DEF27E5C4742C3D04A582C674253D0D744CC7741E3D7B79E2C774173DE76E52C874103D9F2397CA74093D908077CB7402EB",
+          "expected": "B801000000C33D5A0BE9B774723D8949F5B7746B3D0B3448B974643DF0112DBA745D3DE9A2E1BA74563D56E8BDBD744F3D09DB55BE74483DF87825C074413D01FB7DC3743A3DD84800C474333DEF27E5C4742C3D04A582C674253D0D744CC7741E3D7B79E2C774173DE76E52C874103D9F2397CA74093D908077CB7402EB"
+        },
+        {
+          "offset": "2105B82",
+          "absolute": false,
+          "on": "06B801000000C33DC2F3FBCD74723D0EEF10CE746B3D08974FCF74643D5AE431D1745D3DBC2C06D274563D90C3E8D4744F3DD3C7EFD974483DA4202CDA74413DE6C113DB743A3D824E2BDD74333D388E58DD742C3D0A926CDF74253DB289B5DF741E3D206244E274173DF4481AE574103D7F8DDEE974093D4B2C90EA7402EB",
+          "off": "06B801000000C33DC2F3FBCD74723D0EEF10CE746B3D08974FCF74643D5AE431D1745D3DBC2C06D274563D90C3E8D4744F3DD3C7EFD974483DA4202CDA74413DE6C113DB743A3D824E2BDD74333D388E58DD742C3D0A926CDF74253DB289B5DF741E3D206244E274173DF4481AE574103D7F8DDEE974093D4B2C90EA7402EB",
+          "expected": "06B801000000C33DC2F3FBCD74723D0EEF10CE746B3D08974FCF74643D5AE431D1745D3DBC2C06D274563D90C3E8D4744F3DD3C7EFD974483DA4202CDA74413DE6C113DB743A3D824E2BDD74333D388E58DD742C3D0A926CDF74253DB289B5DF741E3D206244E274173DF4481AE574103D7F8DDEE974093D4B2C90EA7402EB"
+        },
+        {
+          "offset": "2105C01",
+          "absolute": false,
+          "on": "06B801000000C33DF809CAEB745D3DB17AE4EB74563DD00AE1F0744F3DBAF0F8F074483DE85A4AF374413D0BB783F5743A3D28141EFA74333D96974DFC742C3DA9FFB5FC74253D23DDBDFC741E3DE3C202FE74173DD7A249FE74103D549C50FF74093D35C2C7FF7402EB06B801000000C34896488B0D6DD45401E9967388FF",
+          "off": "06B801000000C33DF809CAEB745D3DB17AE4EB74563DD00AE1F0744F3DBAF0F8F074483DE85A4AF374413D0BB783F5743A3D28141EFA74333D96974DFC742C3DA9FFB5FC74253D23DDBDFC741E3DE3C202FE74173DD7A249FE74103D549C50FF74093D35C2C7FF7402EB06B801000000C34896488B0D6DD45401E9967388FF",
+          "expected": "06B801000000C33DF809CAEB745D3DB17AE4EB74563DD00AE1F0744F3DBAF0F8F074483DE85A4AF374413D0BB783F5743A3D28141EFA74333D96974DFC742C3DA9FFB5FC74253D23DDBDFC741E3DE3C202FE74173DD7A249FE74103D549C50FF74093D35C2C7FF7402EB06B801000000C34896488B0D6DD45401E9967388FF"
+        },
+        {
+          "offset": "198D00F",
+          "absolute": false,
+          "on": "E9FC8677009090",
+          "off": "488B0DD260CC01",
+          "expected": "488B0DD260CC01"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Superstore Items",
+      "description": "Makes Superstore gear available. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107C30",
+          "absolute": false,
+          "on": "48963D6BD4F90374723D460B7205746B3D7D52DD0774643D4D656D0B745D3D53CF650C74563DCD5D0A10744F3D0796FD1074483D967EDB1174413D3A9E2014743A3D45A2051874333DE097021A742C3D63BAF61A74253DEED6201D741E3D83CEE81D74173D78FA9B1F74103DC15CA82074093D4B3B3A227402EB06",
+          "off": "48963D6BD4F90374723D460B7205746B3D7D52DD0774643D4D656D0B745D3D53CF650C74563DCD5D0A10744F3D0796FD1074483D967EDB1174413D3A9E2014743A3D45A2051874333DE097021A742C3D63BAF61A74253DEED6201D741E3D83CEE81D74173D78FA9B1F74103DC15CA82074093D4B3B3A227402EB06",
+          "expected": "48963D6BD4F90374723D460B7205746B3D7D52DD0774643D4D656D0B745D3D53CF650C74563DCD5D0A10744F3D0796FD1074483D967EDB1174413D3A9E2014743A3D45A2051874333DE097021A742C3D63BAF61A74253DEED6201D741E3D83CEE81D74173D78FA9B1F74103DC15CA82074093D4B3B3A227402EB06"
+        },
+        {
+          "offset": "2107CAB",
+          "absolute": false,
+          "on": "B801000000C33D5CE1D02374723DBA65E724746B3D01D4212574643DFE31BF26745D3D6B71152E74563DE4F51234744F3D699A873774483D835BB03874413D8AB97A40743A3D7F1C214174333D4D18DD41742C3D4132F34274253D01A17943741E3DD126754574173D6467754774103D20ECBC4774093D8F6E2248",
+          "off": "B801000000C33D5CE1D02374723DBA65E724746B3D01D4212574643DFE31BF26745D3D6B71152E74563DE4F51234744F3D699A873774483D835BB03874413D8AB97A40743A3D7F1C214174333D4D18DD41742C3D4132F34274253D01A17943741E3DD126754574173D6467754774103D20ECBC4774093D8F6E2248",
+          "expected": "B801000000C33D5CE1D02374723DBA65E724746B3D01D4212574643DFE31BF26745D3D6B71152E74563DE4F51234744F3D699A873774483D835BB03874413D8AB97A40743A3D7F1C214174333D4D18DD41742C3D4132F34274253D01A17943741E3DD126754574173D6467754774103D20ECBC4774093D8F6E2248"
+        },
+        {
+          "offset": "2107D26",
+          "absolute": false,
+          "on": "7402EB06B801000000C33DC649D74D74723DAE85074E746B3DE9BC965074643D641E7952745D3D458E7E5374563D1AFA4256744F3DEC2C285774483D85CDD55874413DB9ABAC5F743A3D4B4E336174333D52C0EF61742C3D46692B6474253DA0714667741E3D0B0C5A7374173DDD7A947774103D8BED347974093D",
+          "off": "7402EB06B801000000C33DC649D74D74723DAE85074E746B3DE9BC965074643D641E7952745D3D458E7E5374563D1AFA4256744F3DEC2C285774483D85CDD55874413DB9ABAC5F743A3D4B4E336174333D52C0EF61742C3D46692B6474253DA0714667741E3D0B0C5A7374173DDD7A947774103D8BED347974093D",
+          "expected": "7402EB06B801000000C33DC649D74D74723DAE85074E746B3DE9BC965074643D641E7952745D3D458E7E5374563D1AFA4256744F3DEC2C285774483D85CDD55874413DB9ABAC5F743A3D4B4E336174333D52C0EF61742C3D46692B6474253DA0714667741E3D0B0C5A7374173DDD7A947774103D8BED347974093D"
+        },
+        {
+          "offset": "2107DA1",
+          "absolute": false,
+          "on": "1F03077A7402EB06B801000000C33D9B46597C74723DCE763280746B3DCCC1668174643D47F73585745D3DF59DF08574563DE3B9B189744F3DD25DD88B74483D89C7838C74413D2FC00D93743A3DDF3A909574333D8A0ACF97742C3D8F66D79774253D8260E898741E3D8E35D69A74173D91BE0B9C74103DB0D7B99F",
+          "off": "1F03077A7402EB06B801000000C33D9B46597C74723DCE763280746B3DCCC1668174643D47F73585745D3DF59DF08574563DE3B9B189744F3DD25DD88B74483D89C7838C74413D2FC00D93743A3DDF3A909574333D8A0ACF97742C3D8F66D79774253D8260E898741E3D8E35D69A74173D91BE0B9C74103DB0D7B99F",
+          "expected": "1F03077A7402EB06B801000000C33D9B46597C74723DCE763280746B3DCCC1668174643D47F73585745D3DF59DF08574563DE3B9B189744F3DD25DD88B74483D89C7838C74413D2FC00D93743A3DDF3A909574333D8A0ACF97742C3D8F66D79774253D8260E898741E3D8E35D69A74173D91BE0B9C74103DB0D7B99F"
+        },
+        {
+          "offset": "2107E1D",
+          "absolute": false,
+          "on": "74093DC24A57A57402EB06B801000000C33DE71070A674723D165094A7746B3DCB0CBFA874643DB17859AE745D3DE1AE41AF74563D666C8BB1744F3DD9B5DEB374483DF4A46BB474413DBFA945B5743A3D36F85CBC74333D777F17BD742C3D845E1EBD74253D088899BE741E3D6D700CC674173D030903C974103D",
+          "off": "74093DC24A57A57402EB06B801000000C33DE71070A674723D165094A7746B3DCB0CBFA874643DB17859AE745D3DE1AE41AF74563D666C8BB1744F3DD9B5DEB374483DF4A46BB474413DBFA945B5743A3D36F85CBC74333D777F17BD742C3D845E1EBD74253D088899BE741E3D6D700CC674173D030903C974103D",
+          "expected": "74093DC24A57A57402EB06B801000000C33DE71070A674723D165094A7746B3DCB0CBFA874643DB17859AE745D3DE1AE41AF74563D666C8BB1744F3DD9B5DEB374483DF4A46BB474413DBFA945B5743A3D36F85CBC74333D777F17BD742C3D845E1EBD74253D088899BE741E3D6D700CC674173D030903C974103D"
+        },
+        {
+          "offset": "2107E98",
+          "absolute": false,
+          "on": "BD1DAECB74093DB28CEACD7402EB06B801000000C33DE2CF25CE74723DC75BCED0746B3D5BA81DD174643DA73CA8D2745D3DE178C5D274563DCE85E8D3744F3D13B42BD574483D0DEE64DA74413DA800E8DE743A3DCB7C5FDF74333D9336D5E1742C3D0DC330E374253D0B0304E6741E3DB7D6E9ED74173DE08C2E",
+          "off": "BD1DAECB74093DB28CEACD7402EB06B801000000C33DE2CF25CE74723DC75BCED0746B3D5BA81DD174643DA73CA8D2745D3DE178C5D274563DCE85E8D3744F3D13B42BD574483D0DEE64DA74413DA800E8DE743A3DCB7C5FDF74333D9336D5E1742C3D0DC330E374253D0B0304E6741E3DB7D6E9ED74173DE08C2E",
+          "expected": "BD1DAECB74093DB28CEACD7402EB06B801000000C33DE2CF25CE74723DC75BCED0746B3D5BA81DD174643DA73CA8D2745D3DE178C5D274563DCE85E8D3744F3D13B42BD574483D0DEE64DA74413DA800E8DE743A3DCB7C5FDF74333D9336D5E1742C3D0DC330E374253D0B0304E6741E3DB7D6E9ED74173DE08C2E"
+        },
+        {
+          "offset": "2107F13",
+          "absolute": false,
+          "on": "EE74103D22A54FEF74093DD7D86AF07402EB06B801000000C33DAC6440F374483D958259F474413D88B611F5743A3DCE617DF574333D4C7225F6742C3D003530F674253D2AF00AF7741E3D6CDBFAF874173D7A23DEFC74103D848942FD74093D57F6E8FD7402EB06B801000000C348964D69C9B8000000E98E5088FF",
+          "off": "EE74103D22A54FEF74093DD7D86AF07402EB06B801000000C33DAC6440F374483D958259F474413D88B611F5743A3DCE617DF574333D4C7225F6742C3D003530F674253D2AF00AF7741E3D6CDBFAF874173D7A23DEFC74103D848942FD74093D57F6E8FD7402EB06B801000000C348964D69C9B8000000E98E5088FF",
+          "expected": "EE74103D22A54FEF74093DD7D86AF07402EB06B801000000C33DAC6440F374483D958259F474413D88B611F5743A3DCE617DF574333D4C7225F6742C3D003530F674253D2AF00AF7741E3D6CDBFAF874173D7A23DEFC74103D848942FD74093D57F6E8FD7402EB06B801000000C348964D69C9B8000000E98E5088FF"
+        },
+        {
+          "offset": "198D016",
+          "absolute": false,
+          "on": "E915AC77009090",
+          "off": "4D69C9B8000000",
+          "expected": "4D69C9B8000000"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Warbond Gear",
+      "description": "Makes most Warbond gear available. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2107600",
+          "absolute": false,
+          "on": "48963D4C214F0074723D534EF900746B3DD26D760274643D70B83E09745D3DE716910974563D86D35C0B744F3DBB56D20B74483DBC97EB0B74413D56815D11743A3D2126711474333D48DE2F1B742C3DFA056C1C74253D45C2D51C741E3D90FC601D74173DF944941E74103D0C723F2074093DC13C14247402EB06B801",
+          "off": "48963D4C214F0074723D534EF900746B3DD26D760274643D70B83E09745D3DE716910974563D86D35C0B744F3DBB56D20B74483DBC97EB0B74413D56815D11743A3D2126711474333D48DE2F1B742C3DFA056C1C74253D45C2D51C741E3D90FC601D74173DF944941E74103D0C723F2074093DC13C14247402EB06B801",
+          "expected": "48963D4C214F0074723D534EF900746B3DD26D760274643D70B83E09745D3DE716910974563D86D35C0B744F3DBB56D20B74483DBC97EB0B74413D56815D11743A3D2126711474333D48DE2F1B742C3DFA056C1C74253D45C2D51C741E3D90FC601D74173DF944941E74103D0C723F2074093DC13C14247402EB06B801"
+        },
+        {
+          "offset": "210767D",
+          "absolute": false,
+          "on": "000000C33DA472D52674723D6B1F8F27746B3DB825D02874643D6344CC2B745D3D30D81D2D74563D848B742F744F3DB9BED63174483DDA8D4D3374413DAA9C9233743A3DAD351B3774333DC6BA2E37742C3DEE87263874253D7D20AA38741E3D58EAF73874173D8EF58C3974103D0CBCA73F74093D6AECA0407402EB06B8",
+          "off": "000000C33DA472D52674723D6B1F8F27746B3DB825D02874643D6344CC2B745D3D30D81D2D74563D848B742F744F3DB9BED63174483DDA8D4D3374413DAA9C9233743A3DAD351B3774333DC6BA2E37742C3DEE87263874253D7D20AA38741E3D58EAF73874173D8EF58C3974103D0CBCA73F74093D6AECA0407402EB06B8",
+          "expected": "000000C33DA472D52674723D6B1F8F27746B3DB825D02874643D6344CC2B745D3D30D81D2D74563D848B742F744F3DB9BED63174483DDA8D4D3374413DAA9C9233743A3DAD351B3774333DC6BA2E37742C3DEE87263874253D7D20AA38741E3D58EAF73874173D8EF58C3974103D0CBCA73F74093D6AECA0407402EB06B8"
+        },
+        {
+          "offset": "21076FB",
+          "absolute": false,
+          "on": "01000000C33D28BB334274723D67B19844746B3D0879784674643DC8078747745D3DE4C3244974563D9C097A49744F3D74B6E74974483DEA4ED84A74413D4F9F8F4E743A3D65FE9E5274333D8F819754742C3DD451B25574253D73C16256741E3D947E0F5774173D1DF3A75774103DA8D5ED5974093D665DAF5A7402EB06",
+          "off": "01000000C33D28BB334274723D67B19844746B3D0879784674643DC8078747745D3DE4C3244974563D9C097A49744F3D74B6E74974483DEA4ED84A74413D4F9F8F4E743A3D65FE9E5274333D8F819754742C3DD451B25574253D73C16256741E3D947E0F5774173D1DF3A75774103DA8D5ED5974093D665DAF5A7402EB06",
+          "expected": "01000000C33D28BB334274723D67B19844746B3D0879784674643DC8078747745D3DE4C3244974563D9C097A49744F3D74B6E74974483DEA4ED84A74413D4F9F8F4E743A3D65FE9E5274333D8F819754742C3DD451B25574253D73C16256741E3D947E0F5774173D1DF3A75774103DA8D5ED5974093D665DAF5A7402EB06"
+        },
+        {
+          "offset": "2107779",
+          "absolute": false,
+          "on": "B801000000C33DB0BBB45B74723DD287305C746B3D5592C05C74643D2C1EEB5F745D3DC542AA6374563DF474E763744F3DE449266474483DDD33116574413D4A2DBC69743A3DB57E076E74333D674ECA6E742C3D06D4F26E74253D81CDBC71741E3DFF94767274173DA772B47274103D9AAF497374093D9F9686737402EB",
+          "off": "B801000000C33DB0BBB45B74723DD287305C746B3D5592C05C74643D2C1EEB5F745D3DC542AA6374563DF474E763744F3DE449266474483DDD33116574413D4A2DBC69743A3DB57E076E74333D674ECA6E742C3D06D4F26E74253D81CDBC71741E3DFF94767274173DA772B47274103D9AAF497374093D9F9686737402EB",
+          "expected": "B801000000C33DB0BBB45B74723DD287305C746B3D5592C05C74643D2C1EEB5F745D3DC542AA6374563DF474E763744F3DE449266474483DDD33116574413D4A2DBC69743A3DB57E076E74333D674ECA6E742C3D06D4F26E74253D81CDBC71741E3DFF94767274173DA772B47274103D9AAF497374093D9F9686737402EB"
+        },
+        {
+          "offset": "21077F7",
+          "absolute": false,
+          "on": "06B801000000C33D1638897374723DAF531975746B3DA534047774643DC037A079745D3D7163817C74563D52F6CA80744F3D24BBD58274483D119AE78574413D905FF786743A3D3EA0868974333DAE1C7D8B742C3DC873D79174253D6746869A741E3DD709BD9D74173DEDD3DB9E74103D52187CA174093D222A5FA274",
+          "off": "06B801000000C33D1638897374723DAF531975746B3DA534047774643DC037A079745D3D7163817C74563D52F6CA80744F3D24BBD58274483D119AE78574413D905FF786743A3D3EA0868974333DAE1C7D8B742C3DC873D79174253D6746869A741E3DD709BD9D74173DEDD3DB9E74103D52187CA174093D222A5FA274",
+          "expected": "06B801000000C33D1638897374723DAF531975746B3DA534047774643DC037A079745D3D7163817C74563D52F6CA80744F3D24BBD58274483D119AE78574413D905FF786743A3D3EA0868974333DAE1C7D8B742C3DC873D79174253D6746869A741E3DD709BD9D74173DEDD3DB9E74103D52187CA174093D222A5FA274"
+        },
+        {
+          "offset": "2107874",
+          "absolute": false,
+          "on": "02EB06B801000000C33D573EE2A374723DCB4E7DA5746B3D33F31DA674643D4C3F28A8745D3D651246A874563D74AFD7AA744F3D2A9529AB74483DBB5383AB74413D767D22AC743A3D0CB794AC74333DDE4C34AD742C3D9146F0AF74253D5B95FBAF741E3DFF21D0B174173D54FD13B574103DF87AF1B874093D81172EB9",
+          "off": "02EB06B801000000C33D573EE2A374723DCB4E7DA5746B3D33F31DA674643D4C3F28A8745D3D651246A874563D74AFD7AA744F3D2A9529AB74483DBB5383AB74413D767D22AC743A3D0CB794AC74333DDE4C34AD742C3D9146F0AF74253D5B95FBAF741E3DFF21D0B174173D54FD13B574103DF87AF1B874093D81172EB9",
+          "expected": "02EB06B801000000C33D573EE2A374723DCB4E7DA5746B3D33F31DA674643D4C3F28A8745D3D651246A874563D74AFD7AA744F3D2A9529AB74483DBB5383AB74413D767D22AC743A3D0CB794AC74333DDE4C34AD742C3D9146F0AF74253D5B95FBAF741E3DFF21D0B174173D54FD13B574103DF87AF1B874093D81172EB9"
+        },
+        {
+          "offset": "21078F2",
+          "absolute": false,
+          "on": "7402EB06B801000000C33D725FF0B974723DBC5F10C1746B3DF5744BC274643D74BB5AC2745D3D936973C474563D39ADD2C9744F3DFE5283CB74483DDC203DCD74413D5E1F41CE743A3D8D31D0D174333D0D238ED4742C3D6D952FD574253DAABE8BDA741E3DEC67B1DC74173DA95E57DE74103D281A63DE74093DED8A67",
+          "off": "7402EB06B801000000C33D725FF0B974723DBC5F10C1746B3DF5744BC274643D74BB5AC2745D3D936973C474563D39ADD2C9744F3DFE5283CB74483DDC203DCD74413D5E1F41CE743A3D8D31D0D174333D0D238ED4742C3D6D952FD574253DAABE8BDA741E3DEC67B1DC74173DA95E57DE74103D281A63DE74093DED8A67",
+          "expected": "7402EB06B801000000C33D725FF0B974723DBC5F10C1746B3DF5744BC274643D74BB5AC2745D3D936973C474563D39ADD2C9744F3DFE5283CB74483DDC203DCD74413D5E1F41CE743A3D8D31D0D174333D0D238ED4742C3D6D952FD574253DAABE8BDA741E3DEC67B1DC74173DA95E57DE74103D281A63DE74093DED8A67"
+        },
+        {
+          "offset": "2107970",
+          "absolute": false,
+          "on": "DF7402EB06B801000000C33D232D72E074723D01895FE3746B3D9DA7AAE374643D100FA3E4745D3DC8DC73E674563D67587EE6744F3D382007E874483D234A48E874413D7E632EE9743A3D47D0ADE974333D2EC3FAE9742C3DBFADABEC74253D380955ED741E3D981190EE74173DD32A6DEF74103DD2A695F174093D2240",
+          "off": "DF7402EB06B801000000C33D232D72E074723D01895FE3746B3D9DA7AAE374643D100FA3E4745D3DC8DC73E674563D67587EE6744F3D382007E874483D234A48E874413D7E632EE9743A3D47D0ADE974333D2EC3FAE9742C3DBFADABEC74253D380955ED741E3D981190EE74173DD32A6DEF74103DD2A695F174093D2240",
+          "expected": "DF7402EB06B801000000C33D232D72E074723D01895FE3746B3D9DA7AAE374643D100FA3E4745D3DC8DC73E674563D67587EE6744F3D382007E874483D234A48E874413D7E632EE9743A3D47D0ADE974333D2EC3FAE9742C3DBFADABEC74253D380955ED741E3D981190EE74173DD32A6DEF74103DD2A695F174093D2240"
+        },
+        {
+          "offset": "21079EE",
+          "absolute": false,
+          "on": "F3F17402EB06B801000000C33DACC367F274563DB9B8DBF4744F3D63B309F574483D33AF38F574413D618694F6743A3D076B7DF774333DAD01EAF8742C3DAAA969F974253DFAECF0FA741E3D54124BFB74173DD3DC84FC74103DE40A92FC74093D7A3246FF7402EB06B801000000C34896468B8C09F01C0000E9B95588FF",
+          "off": "F3F17402EB06B801000000C33DACC367F274563DB9B8DBF4744F3D63B309F574483D33AF38F574413D618694F6743A3D076B7DF774333DAD01EAF8742C3DAAA969F974253DFAECF0FA741E3D54124BFB74173DD3DC84FC74103DE40A92FC74093D7A3246FF7402EB06B801000000C34896468B8C09F01C0000E9B95588FF",
+          "expected": "F3F17402EB06B801000000C33DACC367F274563DB9B8DBF4744F3D63B309F574483D33AF38F574413D618694F6743A3D076B7DF774333DAD01EAF8742C3DAAA969F974253DFAECF0FA741E3D54124BFB74173DD3DC84FC74103DE40A92FC74093D7A3246FF7402EB06B801000000C34896468B8C09F01C0000E9B95588FF"
+        },
+        {
+          "offset": "198D01D",
+          "absolute": false,
+          "on": "E9DEA57700909090",
+          "off": "468B8C09F01C0000",
+          "expected": "468B8C09F01C0000"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Other Equipment",
+      "description": "Makes other gear available, including unfinished items. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2105C80",
+          "absolute": false,
+          "on": "48963D819F470074723DEFF49300746B3D74A6C20174643DA8570A02745D3D50FFBB0274563D3C6FE803744F3D3956110474483DF1E6420574413DE9486805743A3DE56EE50574333D281D0C06742C3D7ECA340674253D43BEB906741E3D188DCE0674173D8370D30674103D0005E60674093D3EEF53077402EB06B8",
+          "off": "48963D819F470074723DEFF49300746B3D74A6C20174643DA8570A02745D3D50FFBB0274563D3C6FE803744F3D3956110474483DF1E6420574413DE9486805743A3DE56EE50574333D281D0C06742C3D7ECA340674253D43BEB906741E3D188DCE0674173D8370D30674103D0005E60674093D3EEF53077402EB06B8",
+          "expected": "48963D819F470074723DEFF49300746B3D74A6C20174643DA8570A02745D3D50FFBB0274563D3C6FE803744F3D3956110474483DF1E6420574413DE9486805743A3DE56EE50574333D281D0C06742C3D7ECA340674253D43BEB906741E3D188DCE0674173D8370D30674103D0005E60674093D3EEF53077402EB06B8"
+        },
+        {
+          "offset": "2105CFC",
+          "absolute": false,
+          "on": "01000000C33DAD9A6D0774723DC1385808746B3D4BB7CB0874643DC48EB009745D3D37C2180A74563D1967DE0A744F3DB861470B74483D55FC660B74413D08F70A0C743A3DBF103B0E74333D8341490E742C3DF48C370F74253D7EA6410F741E3D0E5AB60F74173D297D701074103D08260B1174093DBE1A76117402",
+          "off": "01000000C33DAD9A6D0774723DC1385808746B3D4BB7CB0874643DC48EB009745D3D37C2180A74563D1967DE0A744F3DB861470B74483D55FC660B74413D08F70A0C743A3DBF103B0E74333D8341490E742C3DF48C370F74253D7EA6410F741E3D0E5AB60F74173D297D701074103D08260B1174093DBE1A76117402",
+          "expected": "01000000C33DAD9A6D0774723DC1385808746B3D4BB7CB0874643DC48EB009745D3D37C2180A74563D1967DE0A744F3DB861470B74483D55FC660B74413D08F70A0C743A3DBF103B0E74333D8341490E742C3DF48C370F74253D7EA6410F741E3D0E5AB60F74173D297D701074103D08260B1174093DBE1A76117402"
+        },
+        {
+          "offset": "2105D78",
+          "absolute": false,
+          "on": "EB06B801000000C33D65D2601274723D8E716412746B3D4FB16D1274643DB69C6F12745D3D962E831274563DC7E74813744F3D74425C1374483D5BB9691374413D3EECD613743A3D6F1D4C1474333D87C06515742C3D7FC4B31574253D0A447416741E3DD3B9E11674173D60B8EE1674103D29ADF91674093DC9955217",
+          "off": "EB06B801000000C33D65D2601274723D8E716412746B3D4FB16D1274643DB69C6F12745D3D962E831274563DC7E74813744F3D74425C1374483D5BB9691374413D3EECD613743A3D6F1D4C1474333D87C06515742C3D7FC4B31574253D0A447416741E3DD3B9E11674173D60B8EE1674103D29ADF91674093DC9955217",
+          "expected": "EB06B801000000C33D65D2601274723D8E716412746B3D4FB16D1274643DB69C6F12745D3D962E831274563DC7E74813744F3D74425C1374483D5BB9691374413D3EECD613743A3D6F1D4C1474333D87C06515742C3D7FC4B31574253D0A447416741E3DD3B9E11674173D60B8EE1674103D29ADF91674093DC9955217"
+        },
+        {
+          "offset": "2105DF5",
+          "absolute": false,
+          "on": "7402EB06B801000000C33DA01FDC1774723D07B7CD19746B3DA1D83B1B74643DAB29831B745D3D42D7991B74563D0893F91B744F3D289A081C74483D00D2BB1C74413D31340E1D743A3D18F1281E74333D8B98611E742C3D5F65E11F74253D40BB2A20741E3D64F62D2174173D8DEB802174103D0EC1EC2274093D12",
+          "off": "7402EB06B801000000C33DA01FDC1774723D07B7CD19746B3DA1D83B1B74643DAB29831B745D3D42D7991B74563D0893F91B744F3D289A081C74483D00D2BB1C74413D31340E1D743A3D18F1281E74333D8B98611E742C3D5F65E11F74253D40BB2A20741E3D64F62D2174173D8DEB802174103D0EC1EC2274093D12",
+          "expected": "7402EB06B801000000C33DA01FDC1774723D07B7CD19746B3DA1D83B1B74643DAB29831B745D3D42D7991B74563D0893F91B744F3D289A081C74483D00D2BB1C74413D31340E1D743A3D18F1281E74333D8B98611E742C3D5F65E11F74253D40BB2A20741E3D64F62D2174173D8DEB802174103D0EC1EC2274093D12"
+        },
+        {
+          "offset": "2105E71",
+          "absolute": false,
+          "on": "16B7237402EB06B801000000C33DA502272474723DBAD6E324746B3DC0B2FD2474643DC1D60F25745D3D524A1C2674563D610CC526744F3D3FAC972874483DF484982874413D557BD728743A3D8DB7092A74333DFCA4AE2A742C3D8576B12A74253D1FC3392B741E3DB0CFD52C74173DF9F0612D74103D59F1B92D7409",
+          "off": "16B7237402EB06B801000000C33DA502272474723DBAD6E324746B3DC0B2FD2474643DC1D60F25745D3D524A1C2674563D610CC526744F3D3FAC972874483DF484982874413D557BD728743A3D8DB7092A74333DFCA4AE2A742C3D8576B12A74253D1FC3392B741E3DB0CFD52C74173DF9F0612D74103D59F1B92D7409",
+          "expected": "16B7237402EB06B801000000C33DA502272474723DBAD6E324746B3DC0B2FD2474643DC1D60F25745D3D524A1C2674563D610CC526744F3D3FAC972874483DF484982874413D557BD728743A3D8DB7092A74333DFCA4AE2A742C3D8576B12A74253D1FC3392B741E3DB0CFD52C74173DF9F0612D74103D59F1B92D7409"
+        },
+        {
+          "offset": "2105EEE",
+          "absolute": false,
+          "on": "3DB86D702E7402EB06B801000000C33DDCD8512F74723D7A15D130746B3D574BE53074643D3D452E31745D3DE155FD3174563D351E4532744F3DECA0133374483D1A8A5B3374413D6E097633743A3D96BEBA3374333D1E37EF33742C3D4F93E83574253D8F07F235741E3D4811403674173D5760453674103D8D5074",
+          "off": "3DB86D702E7402EB06B801000000C33DDCD8512F74723D7A15D130746B3D574BE53074643D3D452E31745D3DE155FD3174563D351E4532744F3DECA0133374483D1A8A5B3374413D6E097633743A3D96BEBA3374333D1E37EF33742C3D4F93E83574253D8F07F235741E3D4811403674173D5760453674103D8D5074",
+          "expected": "3DB86D702E7402EB06B801000000C33DDCD8512F74723D7A15D130746B3D574BE53074643D3D452E31745D3DE155FD3174563D351E4532744F3DECA0133374483D1A8A5B3374413D6E097633743A3D96BEBA3374333D1E37EF33742C3D4F93E83574253D8F07F235741E3D4811403674173D5760453674103D8D5074"
+        },
+        {
+          "offset": "2105F6A",
+          "absolute": false,
+          "on": "3674093D292044377402EB06B801000000C33DAEE8923774723D4216C637746B3DEA3EF53774643DEB8B0638745D3D56C71B3974563DE7A2283A744F3DC7F75A3B74483DCF27F63B74413DE70DF73B743A3DF0BA3E3C74333D3B1B723D742C3DC74A7E3D74253D727D223E741E3D73A59E3E74173DAE4BCC3E74103D",
+          "off": "3674093D292044377402EB06B801000000C33DAEE8923774723D4216C637746B3DEA3EF53774643DEB8B0638745D3D56C71B3974563DE7A2283A744F3DC7F75A3B74483DCF27F63B74413DE70DF73B743A3DF0BA3E3C74333D3B1B723D742C3DC74A7E3D74253D727D223E741E3D73A59E3E74173DAE4BCC3E74103D",
+          "expected": "3674093D292044377402EB06B801000000C33DAEE8923774723D4216C637746B3DEA3EF53774643DEB8B0638745D3D56C71B3974563DE7A2283A744F3DC7F75A3B74483DCF27F63B74413DE70DF73B743A3DF0BA3E3C74333D3B1B723D742C3DC74A7E3D74253D727D223E741E3D73A59E3E74173DAE4BCC3E74103D"
+        },
+        {
+          "offset": "2105FE6",
+          "absolute": false,
+          "on": "1AEC1B3F74093D55F026407402EB06B801000000C33D94D6A74074723D5C63C640746B3DCE330B4174643D9B7D1F41745D3D1658B84174563D8CB26042744F3D9253264374483D8D4F8D4374413D75E35244743A3DFFF6704474333D2036D944742C3D380AD84574253D78404E46741E3DB3CF574674173DFFE9D14674",
+          "off": "1AEC1B3F74093D55F026407402EB06B801000000C33D94D6A74074723D5C63C640746B3DCE330B4174643D9B7D1F41745D3D1658B84174563D8CB26042744F3D9253264374483D8D4F8D4374413D75E35244743A3DFFF6704474333D2036D944742C3D380AD84574253D78404E46741E3DB3CF574674173DFFE9D14674",
+          "expected": "1AEC1B3F74093D55F026407402EB06B801000000C33D94D6A74074723D5C63C640746B3DCE330B4174643D9B7D1F41745D3D1658B84174563D8CB26042744F3D9253264374483D8D4F8D4374413D75E35244743A3DFFF6704474333D2036D944742C3D380AD84574253D78404E46741E3DB3CF574674173DFFE9D14674"
+        },
+        {
+          "offset": "2106063",
+          "absolute": false,
+          "on": "103D2A70544874093DCA3D494A7402EB06B801000000C33D065F544A74723D129C084D746B3D4CB8364D74643DA49CB04D745D3D43C3CE4D74563D00563F4E744F3D60A44A4E74483D059D074F74413D6CCD6C4F743A3DBDB27F4F74333D7926B54F742C3D53ECD34F74253DCF2D8F50741E3D9D7CF65074173D5249",
+          "off": "103D2A70544874093DCA3D494A7402EB06B801000000C33D065F544A74723D129C084D746B3D4CB8364D74643DA49CB04D745D3D43C3CE4D74563D00563F4E744F3D60A44A4E74483D059D074F74413D6CCD6C4F743A3DBDB27F4F74333D7926B54F742C3D53ECD34F74253DCF2D8F50741E3D9D7CF65074173D5249",
+          "expected": "103D2A70544874093DCA3D494A7402EB06B801000000C33D065F544A74723D129C084D746B3D4CB8364D74643DA49CB04D745D3D43C3CE4D74563D00563F4E744F3D60A44A4E74483D059D074F74413D6CCD6C4F743A3DBDB27F4F74333D7926B54F742C3D53ECD34F74253DCF2D8F50741E3D9D7CF65074173D5249"
+        },
+        {
+          "offset": "21060DF",
+          "absolute": false,
+          "on": "FA5074103D9B5A045274093DA858F8527402EB06B801000000C33D2E752C5474723DFEA8FF54746B3D4B14D55574643D9B69FD55745D3DC965645674563D6870C156744F3DA016E65774483D7BB34A5874413D116E7158743A3D7D27805874333DCDDADB58742C3D1EDA515974253D90E29659741E3D0AD3FC5974173D",
+          "off": "FA5074103D9B5A045274093DA858F8527402EB06B801000000C33D2E752C5474723DFEA8FF54746B3D4B14D55574643D9B69FD55745D3DC965645674563D6870C156744F3DA016E65774483D7BB34A5874413D116E7158743A3D7D27805874333DCDDADB58742C3D1EDA515974253D90E29659741E3D0AD3FC5974173D",
+          "expected": "FA5074103D9B5A045274093DA858F8527402EB06B801000000C33D2E752C5474723DFEA8FF54746B3D4B14D55574643D9B69FD55745D3DC965645674563D6870C156744F3DA016E65774483D7BB34A5874413D116E7158743A3D7D27805874333DCDDADB58742C3D1EDA515974253D90E29659741E3D0AD3FC5974173D"
+        },
+        {
+          "offset": "210615C",
+          "absolute": false,
+          "on": "D6D6175A74103D5A91325A74093DD2871A5C7402EB06B801000000C33D02800D5D74723D446C6E5D746B3D4312B15E74643DC55D075F745D3DB075BD5F74563D859A1F60744F3DE1A1E76074483D2317B36174413D5FEDB961743A3DAAA9516374333D68DDDC63742C3D8E67786474253D07BAD864741E3DF27DC065",
+          "off": "D6D6175A74103D5A91325A74093DD2871A5C7402EB06B801000000C33D02800D5D74723D446C6E5D746B3D4312B15E74643DC55D075F745D3DB075BD5F74563D859A1F60744F3DE1A1E76074483D2317B36174413D5FEDB961743A3DAAA9516374333D68DDDC63742C3D8E67786474253D07BAD864741E3DF27DC065",
+          "expected": "D6D6175A74103D5A91325A74093DD2871A5C7402EB06B801000000C33D02800D5D74723D446C6E5D746B3D4312B15E74643DC55D075F745D3DB075BD5F74563D859A1F60744F3DE1A1E76074483D2317B36174413D5FEDB961743A3DAAA9516374333D68DDDC63742C3D8E67786474253D07BAD864741E3DF27DC065"
+        },
+        {
+          "offset": "21061D8",
+          "absolute": false,
+          "on": "74173DC88F736674103D02EE7B6774093D22AD09687402EB06B801000000C33D7B616F6874723D852DAA68746B3D39ECB26974643D5593AC6A745D3DFA40B46A74563D7491616B744F3DFE308A6C74483D800AC46C74413D86F3306D743A3D218E9B6D74333DE9518470742C3DC94F647174253DE406E471741E3DBE01",
+          "off": "74173DC88F736674103D02EE7B6774093D22AD09687402EB06B801000000C33D7B616F6874723D852DAA68746B3D39ECB26974643D5593AC6A745D3DFA40B46A74563D7491616B744F3DFE308A6C74483D800AC46C74413D86F3306D743A3D218E9B6D74333DE9518470742C3DC94F647174253DE406E471741E3DBE01",
+          "expected": "74173DC88F736674103D02EE7B6774093D22AD09687402EB06B801000000C33D7B616F6874723D852DAA68746B3D39ECB26974643D5593AC6A745D3DFA40B46A74563D7491616B744F3DFE308A6C74483D800AC46C74413D86F3306D743A3D218E9B6D74333DE9518470742C3DC94F647174253DE406E471741E3DBE01"
+        },
+        {
+          "offset": "2106255",
+          "absolute": false,
+          "on": "457274173D3728497274103DEAE17A7274093DA19326737402EB06B801000000C33DC6ED467374723DA3BA5174746B3DE459617574643D5D32C675745D3DE8D8577774563DF03AAE77744F3D1D23E17774483DB287207874413DC9FE5478743A3D7B33707874333D611B0C79742C3DDA06647B74253DFDA0617C741E",
+          "off": "457274173D3728497274103DEAE17A7274093DA19326737402EB06B801000000C33DC6ED467374723DA3BA5174746B3DE459617574643D5D32C675745D3DE8D8577774563DF03AAE77744F3D1D23E17774483DB287207874413DC9FE5478743A3D7B33707874333D611B0C79742C3DDA06647B74253DFDA0617C741E",
+          "expected": "457274173D3728497274103DEAE17A7274093DA19326737402EB06B801000000C33DC6ED467374723DA3BA5174746B3DE459617574643D5D32C675745D3DE8D8577774563DF03AAE77744F3D1D23E17774483DB287207874413DC9FE5478743A3D7B33707874333D611B0C79742C3DDA06647B74253DFDA0617C741E"
+        },
+        {
+          "offset": "21062D1",
+          "absolute": false,
+          "on": "3DD003107D74173D28C86D7D74103DC6D0967D74093D4636E57D7402EB06B801000000C33D76029E7E74723D0565DF7E746B3D0B69EE7E74643D619BA27F745D3D667FA97F74563D5C9B5582744F3D74F13D8474483DBE23DF8474413D36E4EB84743A3D35BB078574333DD4350C85742C3D8C91CA8674253DB7E703",
+          "off": "3DD003107D74173D28C86D7D74103DC6D0967D74093D4636E57D7402EB06B801000000C33D76029E7E74723D0565DF7E746B3D0B69EE7E74643D619BA27F745D3D667FA97F74563D5C9B5582744F3D74F13D8474483DBE23DF8474413D36E4EB84743A3D35BB078574333DD4350C85742C3D8C91CA8674253DB7E703",
+          "expected": "3DD003107D74173D28C86D7D74103DC6D0967D74093D4636E57D7402EB06B801000000C33D76029E7E74723D0565DF7E746B3D0B69EE7E74643D619BA27F745D3D667FA97F74563D5C9B5582744F3D74F13D8474483DBE23DF8474413D36E4EB84743A3D35BB078574333DD4350C85742C3D8C91CA8674253DB7E703"
+        },
+        {
+          "offset": "210634D",
+          "absolute": false,
+          "on": "87741E3DDB7B148774173D5D863A8874103DE711608874093D1C4C1D8A7402EB06B801000000C33D07C6418A74723D9778958A746B3D54CCBC8A74643D3645F18A745D3D7DD79E8B74563D7CE36A8C744F3DE3786B8C74483D3B97D38C74413DAE3DE78C743A3D5AEA068D74333D3D87288D742C3D4629769274253D4E",
+          "off": "87741E3DDB7B148774173D5D863A8874103DE711608874093D1C4C1D8A7402EB06B801000000C33D07C6418A74723D9778958A746B3D54CCBC8A74643D3645F18A745D3D7DD79E8B74563D7CE36A8C744F3DE3786B8C74483D3B97D38C74413DAE3DE78C743A3D5AEA068D74333D3D87288D742C3D4629769274253D4E",
+          "expected": "87741E3DDB7B148774173D5D863A8874103DE711608874093D1C4C1D8A7402EB06B801000000C33D07C6418A74723D9778958A746B3D54CCBC8A74643D3645F18A745D3D7DD79E8B74563D7CE36A8C744F3DE3786B8C74483D3B97D38C74413DAE3DE78C743A3D5AEA068D74333D3D87288D742C3D4629769274253D4E"
+        },
+        {
+          "offset": "21063CA",
+          "absolute": false,
+          "on": "B1A492741E3D3338AD9374173DD616079474103DDBC3889474093DFD1CAC957402EB06B801000000C33D542F169674723DA2464596746B3DEF1B4B9674643D01993697745D3DE4A9979774563D3D94DF98744F3DBF3C409A74483D39A6429A74413D20C55B9B743A3DBF6AA99B74333DC053C19B742C3D35CCC59C74",
+          "off": "B1A492741E3D3338AD9374173DD616079474103DDBC3889474093DFD1CAC957402EB06B801000000C33D542F169674723DA2464596746B3DEF1B4B9674643D01993697745D3DE4A9979774563D3D94DF98744F3DBF3C409A74483D39A6429A74413D20C55B9B743A3DBF6AA99B74333DC053C19B742C3D35CCC59C74",
+          "expected": "B1A492741E3D3338AD9374173DD616079474103DDBC3889474093DFD1CAC957402EB06B801000000C33D542F169674723DA2464596746B3DEF1B4B9674643D01993697745D3DE4A9979774563D3D94DF98744F3DBF3C409A74483D39A6429A74413D20C55B9B743A3DBF6AA99B74333DC053C19B742C3D35CCC59C74"
+        },
+        {
+          "offset": "2106446",
+          "absolute": false,
+          "on": "253DA75DE69C741E3DFA7E949D74173DACFF3B9E74103D4EC8949E74093D5E7D989E7402EB06B801000000C33DAAF5C39E74723D0425219F746B3D20D5269F74643D178A3F9F745D3D3E13739F74563D9064A99F744F3D13852DA274483D28F3F4A274413D3DE9A7A3743A3DCD8553A474333D3DD374A5742C3DBA787E",
+          "off": "253DA75DE69C741E3DFA7E949D74173DACFF3B9E74103D4EC8949E74093D5E7D989E7402EB06B801000000C33DAAF5C39E74723D0425219F746B3D20D5269F74643D178A3F9F745D3D3E13739F74563D9064A99F744F3D13852DA274483D28F3F4A274413D3DE9A7A3743A3DCD8553A474333D3DD374A5742C3DBA787E",
+          "expected": "253DA75DE69C741E3DFA7E949D74173DACFF3B9E74103D4EC8949E74093D5E7D989E7402EB06B801000000C33DAAF5C39E74723D0425219F746B3D20D5269F74643D178A3F9F745D3D3E13739F74563D9064A99F744F3D13852DA274483D28F3F4A274413D3DE9A7A3743A3DCD8553A474333D3DD374A5742C3DBA787E"
+        },
+        {
+          "offset": "21064C3",
+          "absolute": false,
+          "on": "A574253DCB00A7A5741E3D759B61A774173D987F97A774103D8B92B4A874093DE71FA7A97402EB06B801000000C33D095303AA74723D84B332AA746B3D72491BAB74643DCDDE0AAC745D3DB33542AC74563DF9495DAC744F3DF736EFAC74483D4D05F7AD74413D4C7B8FAE743A3D107DD6AE74333DA7C6B5AF742C3D",
+          "off": "A574253DCB00A7A5741E3D759B61A774173D987F97A774103D8B92B4A874093DE71FA7A97402EB06B801000000C33D095303AA74723D84B332AA746B3D72491BAB74643DCDDE0AAC745D3DB33542AC74563DF9495DAC744F3DF736EFAC74483D4D05F7AD74413D4C7B8FAE743A3D107DD6AE74333DA7C6B5AF742C3D",
+          "expected": "A574253DCB00A7A5741E3D759B61A774173D987F97A774103D8B92B4A874093DE71FA7A97402EB06B801000000C33D095303AA74723D84B332AA746B3D72491BAB74643DCDDE0AAC745D3DB33542AC74563DF9495DAC744F3DF736EFAC74483D4D05F7AD74413D4C7B8FAE743A3D107DD6AE74333DA7C6B5AF742C3D"
+        },
+        {
+          "offset": "210653F",
+          "absolute": false,
+          "on": "70B928B074253D39098EB0741E3D469094B174173D0A6C9DB174103D2A31EEB174093D200D55B37402EB06B801000000C33D707B02B474723D7E1407B4746B3DA8502EB474643D60B482B4745D3DC4F338B674563DAB3746B6744F3D2A5761B674483D0DF19DB674413D6AF4A2B6743A3DB9D55BB774333DF1CAC0B774",
+          "off": "70B928B074253D39098EB0741E3D469094B174173D0A6C9DB174103D2A31EEB174093D200D55B37402EB06B801000000C33D707B02B474723D7E1407B4746B3DA8502EB474643D60B482B4745D3DC4F338B674563DAB3746B6744F3D2A5761B674483D0DF19DB674413D6AF4A2B6743A3DB9D55BB774333DF1CAC0B774",
+          "expected": "70B928B074253D39098EB0741E3D469094B174173D0A6C9DB174103D2A31EEB174093D200D55B37402EB06B801000000C33D707B02B474723D7E1407B4746B3DA8502EB474643D60B482B4745D3DC4F338B674563DAB3746B6744F3D2A5761B674483D0DF19DB674413D6AF4A2B6743A3DB9D55BB774333DF1CAC0B774"
+        },
+        {
+          "offset": "21065BC",
+          "absolute": false,
+          "on": "2C3D1B289EBA74253D067BD7BB741E3DF606A4BC74173D7C1A96BD74103DA86E37BE74093DA5BF58BE7402EB06B801000000C33D5359D8BE74723DF7D8C8BF746B3D573C11C074643D6D0A69C0745D3D47D011C174563DC91A61C1744F3D5F37A2C274483DBBAE04C374413D386D38C3743A3D6F2BBCC474333DD03D",
+          "off": "2C3D1B289EBA74253D067BD7BB741E3DF606A4BC74173D7C1A96BD74103DA86E37BE74093DA5BF58BE7402EB06B801000000C33D5359D8BE74723DF7D8C8BF746B3D573C11C074643D6D0A69C0745D3D47D011C174563DC91A61C1744F3D5F37A2C274483DBBAE04C374413D386D38C3743A3D6F2BBCC474333DD03D",
+          "expected": "2C3D1B289EBA74253D067BD7BB741E3DF606A4BC74173D7C1A96BD74103DA86E37BE74093DA5BF58BE7402EB06B801000000C33D5359D8BE74723DF7D8C8BF746B3D573C11C074643D6D0A69C0745D3D47D011C174563DC91A61C1744F3D5F37A2C274483DBBAE04C374413D386D38C3743A3D6F2BBCC474333DD03D"
+        },
+        {
+          "offset": "2106638",
+          "absolute": false,
+          "on": "ACC5742C3DA4094AC674253DA4BB1DC7741E3DC36D59C774173D2F78A5C774103D5E623BC874093D762109CA7402EB06B801000000C33D86B47DCB74723D36977ECB746B3D815462CC74643DA2469BCE745D3D83B15BCF74563DCD5457D0744F3DC34AA6D174483DDE09C1D174413DCCFC70D2743A3D921346D37433",
+          "off": "ACC5742C3DA4094AC674253DA4BB1DC7741E3DC36D59C774173D2F78A5C774103D5E623BC874093D762109CA7402EB06B801000000C33D86B47DCB74723D36977ECB746B3D815462CC74643DA2469BCE745D3D83B15BCF74563DCD5457D0744F3DC34AA6D174483DDE09C1D174413DCCFC70D2743A3D921346D37433",
+          "expected": "ACC5742C3DA4094AC674253DA4BB1DC7741E3DC36D59C774173D2F78A5C774103D5E623BC874093D762109CA7402EB06B801000000C33D86B47DCB74723D36977ECB746B3D815462CC74643DA2469BCE745D3D83B15BCF74563DCD5457D0744F3DC34AA6D174483DDE09C1D174413DCCFC70D2743A3D921346D37433"
+        },
+        {
+          "offset": "21066B4",
+          "absolute": false,
+          "on": "3D00F8CBD3742C3DD56695D574253DD3FD3FD6741E3D318576D674173DCB7093D774103D5DFDB2D774093D4FDEF2D77402EB06B801000000C33D3A9779D874723D71A615D9746B3D65BB9EDA74643D44A7E4DA745D3DAAB67DDB74563D991AC2DB744F3DF3CCD4DB74483D34CAF9DB74413DB90473DC743A3D5DA2B0DC",
+          "off": "3D00F8CBD3742C3DD56695D574253DD3FD3FD6741E3D318576D674173DCB7093D774103D5DFDB2D774093D4FDEF2D77402EB06B801000000C33D3A9779D874723D71A615D9746B3D65BB9EDA74643D44A7E4DA745D3DAAB67DDB74563D991AC2DB744F3DF3CCD4DB74483D34CAF9DB74413DB90473DC743A3D5DA2B0DC",
+          "expected": "3D00F8CBD3742C3DD56695D574253DD3FD3FD6741E3D318576D674173DCB7093D774103D5DFDB2D774093D4FDEF2D77402EB06B801000000C33D3A9779D874723D71A615D9746B3D65BB9EDA74643D44A7E4DA745D3DAAB67DDB74563D991AC2DB744F3DF3CCD4DB74483D34CAF9DB74413DB90473DC743A3D5DA2B0DC"
+        },
+        {
+          "offset": "2106731",
+          "absolute": false,
+          "on": "74333D3F53CEDC742C3D1A01DEDD74253DDA4A8EDF741E3D0C87F8DF74173D3768CAE174103D4AC807E274093DFDF85BE27402EB06B801000000C33DC172E8E274723DCD6894E3746B3DFBD2CFE374643DD0CE06E4745D3D7BAE17E474563D025281E4744F3DF2EC97E474483D58F5B4E474413D4827C1E4743A3D1B",
+          "off": "74333D3F53CEDC742C3D1A01DEDD74253DDA4A8EDF741E3D0C87F8DF74173D3768CAE174103D4AC807E274093DFDF85BE27402EB06B801000000C33DC172E8E274723DCD6894E3746B3DFBD2CFE374643DD0CE06E4745D3D7BAE17E474563D025281E4744F3DF2EC97E474483D58F5B4E474413D4827C1E4743A3D1B",
+          "expected": "74333D3F53CEDC742C3D1A01DEDD74253DDA4A8EDF741E3D0C87F8DF74173D3768CAE174103D4AC807E274093DFDF85BE27402EB06B801000000C33DC172E8E274723DCD6894E3746B3DFBD2CFE374643DD0CE06E4745D3D7BAE17E474563D025281E4744F3DF2EC97E474483D58F5B4E474413D4827C1E4743A3D1B"
+        },
+        {
+          "offset": "21067AD",
+          "absolute": false,
+          "on": "B6E2E474333DB36622E5742C3D299191E674253D459561E7741E3DA7E0DFE774173D18DF12E974103DCE17D3E974093D09FC2EEA7402EB06B801000000C33D736EB2EB74723DAF3846EC746B3D6F5249EC74643D0E685CEC745D3DCA5023ED74563DFC0AC8ED744F3DFA3E2EEE74483D2E2448EE74413DED1970EE743A",
+          "off": "B6E2E474333DB36622E5742C3D299191E674253D459561E7741E3DA7E0DFE774173D18DF12E974103DCE17D3E974093D09FC2EEA7402EB06B801000000C33D736EB2EB74723DAF3846EC746B3D6F5249EC74643D0E685CEC745D3DCA5023ED74563DFC0AC8ED744F3DFA3E2EEE74483D2E2448EE74413DED1970EE743A",
+          "expected": "B6E2E474333DB36622E5742C3D299191E674253D459561E7741E3DA7E0DFE774173D18DF12E974103DCE17D3E974093D09FC2EEA7402EB06B801000000C33D736EB2EB74723DAF3846EC746B3D6F5249EC74643D0E685CEC745D3DCA5023ED74563DFC0AC8ED744F3DFA3E2EEE74483D2E2448EE74413DED1970EE743A"
+        },
+        {
+          "offset": "210682A",
+          "absolute": false,
+          "on": "3D255575EE74333DDEC2B4EE742C3D8E2824F074253DCF0B6BF1741E3DF5D3B7F274173D54C2DCF274103D5BCA5EF374093D8EF1BCF37402EB06B801000000C33D7A207AF474723D9BEBF0F4746B3D65F223F574643D3D79B8F5745D3D3376CBF574563D83F046F6744F3D95D262F674483D3994AEF674413D27F1E6",
+          "off": "3D255575EE74333DDEC2B4EE742C3D8E2824F074253DCF0B6BF1741E3DF5D3B7F274173D54C2DCF274103D5BCA5EF374093D8EF1BCF37402EB06B801000000C33D7A207AF474723D9BEBF0F4746B3D65F223F574643D3D79B8F5745D3D3376CBF574563D83F046F6744F3D95D262F674483D3994AEF674413D27F1E6",
+          "expected": "3D255575EE74333DDEC2B4EE742C3D8E2824F074253DCF0B6BF1741E3DF5D3B7F274173D54C2DCF274103D5BCA5EF374093D8EF1BCF37402EB06B801000000C33D7A207AF474723D9BEBF0F4746B3D65F223F574643D3D79B8F5745D3D3376CBF574563D83F046F6744F3D95D262F674483D3994AEF674413D27F1E6"
+        },
+        {
+          "offset": "21068A6",
+          "absolute": false,
+          "on": "F7743A3D1E3F9EF874333D9BCFB8F8742C3D7F43C6F874253D06AFCCF8741E3D6509F9F874173DA712D9F974103DFFB803FB74093DB4DB05FC7402EB06B801000000C33DE06D45FD741E3D2236B9FD74173D4147BFFD74103D369031FE74093DE93734FE7402EB06B801000000C348964183E1FE4183F90AE90A6788FF",
+          "off": "F7743A3D1E3F9EF874333D9BCFB8F8742C3D7F43C6F874253D06AFCCF8741E3D6509F9F874173DA712D9F974103DFFB803FB74093DB4DB05FC7402EB06B801000000C33DE06D45FD741E3D2236B9FD74173D4147BFFD74103D369031FE74093DE93734FE7402EB06B801000000C348964183E1FE4183F90AE90A6788FF",
+          "expected": "F7743A3D1E3F9EF874333D9BCFB8F8742C3D7F43C6F874253D06AFCCF8741E3D6509F9F874173DA712D9F974103DFFB803FB74093DB4DB05FC7402EB06B801000000C33DE06D45FD741E3D2236B9FD74173D4147BFFD74103D369031FE74093DE93734FE7402EB06B801000000C348964183E1FE4183F90AE90A6788FF"
+        },
+        {
+          "offset": "198D025",
+          "absolute": false,
+          "on": "E9568C7700909090",
+          "off": "4183E1FE4183F90A",
+          "expected": "4183E1FE4183F90A"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Ship Module Rewards",
+      "description": "Makes ship module rewards available. Only while enabled.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2106923",
+          "absolute": false,
+          "on": "48963DB8764F0274723D5E577E07746B3D2BBE580A74643D38531D0E745D3D99EB8C0F74563DFDD5A713744F3D1E8AEF1374483DE7B0641474413D99511917743A3DAB23911774333DDFDE4D1C742C3DDA4FF82174253DC0AA6223741E3D71CBCE2474173D86DAF62474103D6AAAAC2A74093D2562",
+          "off": "48963DB8764F0274723D5E577E07746B3D2BBE580A74643D38531D0E745D3D99EB8C0F74563DFDD5A713744F3D1E8AEF1374483DE7B0641474413D99511917743A3DAB23911774333DDFDE4D1C742C3DDA4FF82174253DC0AA6223741E3D71CBCE2474173D86DAF62474103D6AAAAC2A74093D2562",
+          "expected": "48963DB8764F0274723D5E577E07746B3D2BBE580A74643D38531D0E745D3D99EB8C0F74563DFDD5A713744F3D1E8AEF1374483DE7B0641474413D99511917743A3DAB23911774333DDFDE4D1C742C3DDA4FF82174253DC0AA6223741E3D71CBCE2474173D86DAF62474103D6AAAAC2A74093D2562"
+        },
+        {
+          "offset": "2106998",
+          "absolute": false,
+          "on": "B82F7402EB06B801000000C33D2EF3813874723D6432EA3C746B3DEA11DC4074643D31A3D948745D3DEDBB564B74563D8B5E3150744F3D76446E5374483D3532D76274413D02FDA263743A3DDF92C76A74333DEAA53F6B742C3DEE91636B74253DEF0DDB74741E3DB5E18B8074173D0420E3827410",
+          "off": "B82F7402EB06B801000000C33D2EF3813874723D6432EA3C746B3DEA11DC4074643D31A3D948745D3DEDBB564B74563D8B5E3150744F3D76446E5374483D3532D76274413D02FDA263743A3DDF92C76A74333DEAA53F6B742C3DEE91636B74253DEF0DDB74741E3DB5E18B8074173D0420E3827410",
+          "expected": "B82F7402EB06B801000000C33D2EF3813874723D6432EA3C746B3DEA11DC4074643D31A3D948745D3DEDBB564B74563D8B5E3150744F3D76446E5374483D3532D76274413D02FDA263743A3DDF92C76A74333DEAA53F6B742C3DEE91636B74253DEF0DDB74741E3DB5E18B8074173D0420E3827410"
+        },
+        {
+          "offset": "2106A0D",
+          "absolute": false,
+          "on": "3D099A7A8574093D94CB3F877402EB06B801000000C33D7808818874723DE55E4594746B3DDFF3F29A74643DDE02759B745D3D5F0F14A374563DB3DF13B0744F3D6C50B9B174483DA96746B274413D80FACAB3743A3D085DD3B574333D7A8AAEB8742C3D5DCE0FBB74253D134AE7BF741E3DA44A2E",
+          "off": "3D099A7A8574093D94CB3F877402EB06B801000000C33D7808818874723DE55E4594746B3DDFF3F29A74643DDE02759B745D3D5F0F14A374563DB3DF13B0744F3D6C50B9B174483DA96746B274413D80FACAB3743A3D085DD3B574333D7A8AAEB8742C3D5DCE0FBB74253D134AE7BF741E3DA44A2E",
+          "expected": "3D099A7A8574093D94CB3F877402EB06B801000000C33D7808818874723DE55E4594746B3DDFF3F29A74643DDE02759B745D3D5F0F14A374563DB3DF13B0744F3D6C50B9B174483DA96746B274413D80FACAB3743A3D085DD3B574333D7A8AAEB8742C3D5DCE0FBB74253D134AE7BF741E3DA44A2E"
+        },
+        {
+          "offset": "2106A82",
+          "absolute": false,
+          "on": "C774173DCB2DC7C774103D5F9E03CA74093D2B6556D37402EB06B801000000C33DAB1D3CD4743A3D7EEBDDD574333D85EBB3D9742C3DC11157E974253D6F3647F4741E3D4A1561F974173DCA0394F974103DA8E3DDFB74093D935924FD7402EB06B801000000C34896488D97E49C0B00E9F06488FF",
+          "off": "C774173DCB2DC7C774103D5F9E03CA74093D2B6556D37402EB06B801000000C33DAB1D3CD4743A3D7EEBDDD574333D85EBB3D9742C3DC11157E974253D6F3647F4741E3D4A1561F974173DCA0394F974103DA8E3DDFB74093D935924FD7402EB06B801000000C34896488D97E49C0B00E9F06488FF",
+          "expected": "C774173DCB2DC7C774103D5F9E03CA74093D2B6556D37402EB06B801000000C33DAB1D3CD4743A3D7EEBDDD574333D85EBB3D9742C3DC11157E974253D6F3647F4741E3D4A1561F974173DCA0394F974103DA8E3DDFB74093D935924FD7402EB06B801000000C34896488D97E49C0B00E9F06488FF"
+        },
+        {
+          "offset": "198CFE0",
+          "absolute": false,
+          "on": "E93E9977009090",
+          "off": "488D97E49C0B00",
+          "expected": "488D97E49C0B00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ TELEPORT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "114",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC",
+          "expected": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Save Player Position",
+      "description": "Saves your current spot. Toggle off and on to save again.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2106B00",
+          "absolute": false,
+          "on": "9C50488D05F75E57018038010F85C8010000C6000051525657415041514152415341544155415641574989C44C8B2D1573FF004C8B35CE72FF004D85ED0F847F0100004D85F60F847601000041837D6C010F856B01000041837D68010F85600100004D8BBD100100004D85FF0F845001000041F64714010F8445010000418B77083B351974FF000F843501000083FEFF",
+          "off": "9C50488D05F75E57018038010F85C8010000C6000051525657415041514152415341544155415641574989C44C8B2D1573FF004C8B35CE72FF004D85ED0F847F0100004D85F60F847601000041837D6C010F856B01000041837D68010F85600100004D8BBD100100004D85FF0F845001000041F64714010F8445010000418B77083B351974FF000F843501000083FEFF",
+          "expected": "9C50488D05F75E57018038010F85C8010000C6000051525657415041514152415341544155415641574989C44C8B2D1573FF004C8B35CE72FF004D85ED0F847F0100004D85F60F847601000041837D6C010F856B01000041837D68010F85600100004D8BBD100100004D85FF0F845001000041F64714010F8445010000418B77083B351974FF000F843501000083FEFF"
+        },
+        {
+          "offset": "2106B90",
+          "absolute": false,
+          "on": "0F842C01000041837F0CFF0F8421010000498DBEA048000048833F000F8410010000BA01000000E8D470B9FF4885C00F84FD000000418B770839300F85F10000008B4004413B86904800000F83E1000000413B868C4800000F83D4000000498B8EB84800004885C90F84C40000004C393CC10F85BA0000004983BED0480000000F84AC0000004983BEC8480000000F84",
+          "off": "0F842C01000041837F0CFF0F8421010000498DBEA048000048833F000F8410010000BA01000000E8D470B9FF4885C00F84FD000000418B770839300F85F10000008B4004413B86904800000F83E1000000413B868C4800000F83D4000000498B8EB84800004885C90F84C40000004C393CC10F85BA0000004983BED0480000000F84AC0000004983BEC8480000000F84",
+          "expected": "0F842C01000041837F0CFF0F8421010000498DBEA048000048833F000F8410010000BA01000000E8D470B9FF4885C00F84FD000000418B770839300F85F10000008B4004413B86904800000F83E1000000413B868C4800000F83D4000000498B8EB84800004885C90F84C40000004C393CC10F85BA0000004983BED0480000000F84AC0000004983BEC8480000000F84"
+        },
+        {
+          "offset": "2106C20",
+          "absolute": false,
+          "on": "9E0000004983BED8480000000F8490000000488B05F7EBFE004885C00F8480000000488B40184885C07477418B7F0C31F6FF90880000004885C074664889C14C8B01448B49084489C025FFFFFF7F3D00000047734D4C89C048C1E82025FFFFFF7F3D00000047733A4489C825FFFFFF7F3D00000047732B4D897C2408498B47084989442410488B44244049894424184D",
+          "off": "9E0000004983BED8480000000F8490000000488B05F7EBFE004885C00F8480000000488B40184885C07477418B7F0C31F6FF90880000004885C074664889C14C8B01448B49084489C025FFFFFF7F3D00000047734D4C89C048C1E82025FFFFFF7F3D00000047733A4489C825FFFFFF7F3D00000047732B4D897C2408498B47084989442410488B44244049894424184D",
+          "expected": "9E0000004983BED8480000000F8490000000488B05F7EBFE004885C00F8480000000488B40184885C07477418B7F0C31F6FF90880000004885C074664889C14C8B01448B49084489C025FFFFFF7F3D00000047734D4C89C048C1E82025FFFFFF7F3D00000047733A4489C825FFFFFF7F3D00000047732B4D897C2408498B47084989442410488B44244049894424184D"
+        },
+        {
+          "offset": "2106CB0",
+          "absolute": false,
+          "on": "8944242045894C242841C7442404504F5337C5F857C0415F415E415D415C415B415A415941585F5E5A59589D488B00488945D0E9A6CECFFE",
+          "off": "8944242045894C242841C7442404504F5337C5F857C0415F415E415D415C415B415A415941585F5E5A59589D488B00488945D0E9A6CECFFE",
+          "expected": "8944242045894C242841C7442404504F5337C5F857C0415F415E415D415C415B415A415941585F5E5A59589D488B00488945D0E9A6CECFFE"
+        },
+        {
+          "offset": "367CA00",
+          "absolute": false,
+          "on": "01",
+          "off": "00",
+          "expected": "00"
+        },
+        {
+          "offset": "E03B87",
+          "absolute": false,
+          "on": "E9742F30019090",
+          "off": "488B00488945D0",
+          "expected": "488B00488945D0"
+        }
+      ]
+    },
+    {
+      "name": "Teleport to Saved Player Position",
+      "description": "Returns you to your saved spot until you respawn.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2106CF0",
+          "absolute": false,
+          "on": "9C50488D05075D5701807801010F85AF010000C640010051525657415041514152415341544155415641574989C44C8B2D2371FF004C8B35DC70FF004D85ED0F84650100004D85F60F845C01000041837D6C010F855101000041837D68010F85460100004D8BBD100100004D85FF0F843601000041F64714010F842B010000418B77083B352772FF000F841B01000083",
+          "off": "9C50488D05075D5701807801010F85AF010000C640010051525657415041514152415341544155415641574989C44C8B2D2371FF004C8B35DC70FF004D85ED0F84650100004D85F60F845C01000041837D6C010F855101000041837D68010F85460100004D8BBD100100004D85FF0F843601000041F64714010F842B010000418B77083B352772FF000F841B01000083",
+          "expected": "9C50488D05075D5701807801010F85AF010000C640010051525657415041514152415341544155415641574989C44C8B2D2371FF004C8B35DC70FF004D85ED0F84650100004D85F60F845C01000041837D6C010F855101000041837D68010F85460100004D8BBD100100004D85FF0F843601000041F64714010F842B010000418B77083B352772FF000F841B01000083"
+        },
+        {
+          "offset": "2106D80",
+          "absolute": false,
+          "on": "FEFF0F841201000041837F0CFF0F8407010000498DBEA048000048833F000F84F6000000BA01000000E8E26EB9FF4885C00F84E3000000418B770839300F85D70000008B4004413B86904800000F83C7000000413B868C4800000F83BA000000498B8EB84800004885C90F84AA0000004C393CC10F85A00000004983BED0480000000F84920000004983BEC848000000",
+          "off": "FEFF0F841201000041837F0CFF0F8407010000498DBEA048000048833F000F84F6000000BA01000000E8E26EB9FF4885C00F84E3000000418B770839300F85D70000008B4004413B86904800000F83C7000000413B868C4800000F83BA000000498B8EB84800004885C90F84AA0000004C393CC10F85A00000004983BED0480000000F84920000004983BEC848000000",
+          "expected": "FEFF0F841201000041837F0CFF0F8407010000498DBEA048000048833F000F84F6000000BA01000000E8E26EB9FF4885C00F84E3000000418B770839300F85D70000008B4004413B86904800000F83C7000000413B868C4800000F83BA000000498B8EB84800004885C90F84AA0000004C393CC10F85A00000004983BED0480000000F84920000004983BEC848000000"
+        },
+        {
+          "offset": "2106E10",
+          "absolute": false,
+          "on": "0F84840000004983BED848000000747A41817C2404504F5337756F4D397C24087568498B47084939442410755D488B442440493944241875514D8B442420458B4C24284489C025FFFFFF7F3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8961E8FFEC5F857C0415F",
+          "off": "0F84840000004983BED848000000747A41817C2404504F5337756F4D397C24087568498B47084939442410755D488B442440493944241875514D8B442420458B4C24284489C025FFFFFF7F3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8961E8FFEC5F857C0415F",
+          "expected": "0F84840000004983BED848000000747A41817C2404504F5337756F4D397C24087568498B47084939442410755D488B442440493944241875514D8B442420458B4C24284489C025FFFFFF7F3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8961E8FFEC5F857C0415F"
+        },
+        {
+          "offset": "2106EA0",
+          "absolute": false,
+          "on": "415E415D415C415B415A415941585F5E5A59589DC5FC11871C060000E9D5CCCFFE",
+          "off": "415E415D415C415B415A415941585F5E5A59589DC5FC11871C060000E9D5CCCFFE",
+          "expected": "415E415D415C415B415A415941585F5E5A59589DC5FC11871C060000E9D5CCCFFE"
+        },
+        {
+          "offset": "367CA01",
+          "absolute": false,
+          "on": "01",
+          "off": "00",
+          "expected": "00"
+        },
+        {
+          "offset": "E03B8E",
+          "absolute": false,
+          "on": "E95D313001909090",
+          "off": "C5FC11871C060000",
+          "expected": "C5FC11871C060000"
+        }
+      ]
+    },
+    {
+      "name": "Teleport to Waypoint",
+      "description": "Teleports you just above the ground each time you place or move your map pin.",
+      "type": "checkbox",
+      "module_name": "libgame.prx",
+      "memory": [
+        {
+          "offset": "2106ED0",
+          "absolute": false,
+          "on": "9C50488D05275B5701807802010F8584020000C640020051525657415041514152415341544155415641574989C44C8B2D436FFF004C8B35FC6EFF004D85ED0F843A0200004D85F60F843102000041837D6C010F852602000041837D68010F851B0200004D8BBD100100004D85FF0F840B02000041F64714010F8400020000418B77083B354770FF000F84F001000083",
+          "off": "9C50488D05275B5701807802010F8584020000C640020051525657415041514152415341544155415641574989C44C8B2D436FFF004C8B35FC6EFF004D85ED0F843A0200004D85F60F843102000041837D6C010F852602000041837D68010F851B0200004D8BBD100100004D85FF0F840B02000041F64714010F8400020000418B77083B354770FF000F84F001000083",
+          "expected": "9C50488D05275B5701807802010F8584020000C640020051525657415041514152415341544155415641574989C44C8B2D436FFF004C8B35FC6EFF004D85ED0F843A0200004D85F60F843102000041837D6C010F852602000041837D68010F851B0200004D8BBD100100004D85FF0F840B02000041F64714010F8400020000418B77083B354770FF000F84F001000083"
+        },
+        {
+          "offset": "2106F60",
+          "absolute": false,
+          "on": "FEFF0F84E701000041837F0CFF0F84DC010000498DBEA048000048833F000F84CB010000BA01000000E8026DB9FF4885C00F84B8010000418B770839300F85AC0100008B4004413B86904800000F839C010000413B868C4800000F838F010000498B8EB84800004885C90F847F0100004C393CC10F85750100004983BED0480000000F84670100004983BEC848000000",
+          "off": "FEFF0F84E701000041837F0CFF0F84DC010000498DBEA048000048833F000F84CB010000BA01000000E8026DB9FF4885C00F84B8010000418B770839300F85AC0100008B4004413B86904800000F839C010000413B868C4800000F838F010000498B8EB84800004885C90F847F0100004C393CC10F85750100004983BED0480000000F84670100004983BEC848000000",
+          "expected": "FEFF0F84E701000041837F0CFF0F84DC010000498DBEA048000048833F000F84CB010000BA01000000E8026DB9FF4885C00F84B8010000418B770839300F85AC0100008B4004413B86904800000F839C010000413B868C4800000F838F010000498B8EB84800004885C90F847F0100004C393CC10F85750100004983BED0480000000F84670100004983BEC848000000"
+        },
+        {
+          "offset": "2106FF0",
+          "absolute": false,
+          "on": "0F84590100004983BED8480000000F844B010000488B0525E8FE004885C00F843B010000488B40184885C00F842E010000418B7F0C31F6FF90880000004885C00F84190100004889C14183BD8C785400000F84080100004D8B8580785400488B056BBF54014885C00F84F1000000488B40084885C00F84E40000008BB8A4000000488B05C0E7FE004885C00F84CE0000",
+          "off": "0F84590100004983BED8480000000F844B010000488B0525E8FE004885C00F843B010000488B40184885C00F842E010000418B7F0C31F6FF90880000004885C00F84190100004889C14183BD8C785400000F84080100004D8B8580785400488B056BBF54014885C00F84F1000000488B40084885C00F84E40000008BB8A4000000488B05C0E7FE004885C00F84CE0000",
+          "expected": "0F84590100004983BED8480000000F844B010000488B0525E8FE004885C00F843B010000488B40184885C00F842E010000418B7F0C31F6FF90880000004885C00F84190100004889C14183BD8C785400000F84080100004D8B8580785400488B056BBF54014885C00F84F1000000488B40084885C00F84E40000008BB8A4000000488B05C0E7FE004885C00F84CE0000"
+        },
+        {
+          "offset": "2107080",
+          "absolute": false,
+          "on": "0048837868000F84C30000004883EC704C890424C74424080000FA4331C948894C2410C7442418000080BF4889E6488D5424104C8D44242041B901000000C5F857C0C5F811442420C5F811442430C5F811442440B900007A44660F6EC131C9FF50684C8B0424F30F104C24284883C47083F801755ABA0000403F660F6EC2F30F58C866410F7EC9904489C025FFFFFF7F",
+          "off": "0048837868000F84C30000004883EC704C890424C74424080000FA4331C948894C2410C7442418000080BF4889E6488D5424104C8D44242041B901000000C5F857C0C5F811442420C5F811442430C5F811442440B900007A44660F6EC131C9FF50684C8B0424F30F104C24284883C47083F801755ABA0000403F660F6EC2F30F58C866410F7EC9904489C025FFFFFF7F",
+          "expected": "0048837868000F84C30000004883EC704C890424C74424080000FA4331C948894C2410C7442418000080BF4889E6488D5424104C8D44242041B901000000C5F857C0C5F811442420C5F811442430C5F811442440B900007A44660F6EC131C9FF50684C8B0424F30F104C24284883C47083F801755ABA0000403F660F6EC2F30F58C866410F7EC9904489C025FFFFFF7F"
+        },
+        {
+          "offset": "2107110",
+          "absolute": false,
+          "on": "3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8E11B8FFEC5F857C0415F415E415D415C415B415A415941585F5E5A59589DC5F82845C0E99B298DFE",
+          "off": "3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8E11B8FFEC5F857C0415F415E415D415C415B415A415941585F5E5A59589DC5F82845C0E99B298DFE",
+          "expected": "3D0000004773384C89C048C1E82025FFFFFF7F3D0000004773254489C825FFFFFF7F3D00000047731666490F6EC066410F6EC94C89F7418B7708E8E11B8FFEC5F857C0415F415E415D415C415B415A415941585F5E5A59589DC5F82845C0E99B298DFE"
+        },
+        {
+          "offset": "367CA02",
+          "absolute": false,
+          "on": "00",
+          "off": "00",
+          "expected": "00"
+        },
+        {
+          "offset": "9D9B09",
+          "absolute": false,
+          "on": "E9C2D37201",
+          "off": "C5F82845C0",
+          "expected": "C5F82845C0"
+        },
+        {
+          "offset": "2107B70",
+          "absolute": false,
+          "on": "4689AC388C7854009C4D85FF750E83B88C785400000F9505764E57019DE98BE3D8FF",
+          "off": "4689AC388C7854009C4D85FF750E83B88C785400000F9505764E57019DE98BE3D8FF",
+          "expected": "4689AC388C7854009C4D85FF750E83B88C785400000F9505764E57019DE98BE3D8FF"
+        },
+        {
+          "offset": "1E95F15",
+          "absolute": false,
+          "on": "E9561C2700909090",
+          "off": "4689AC388C785400",
+          "expected": "4689AC388C785400"
+        },
+        {
+          "offset": "2107BA0",
+          "absolute": false,
+          "on": "42C784308C785400070000009C4D85F6750E83B88C785400000F9505424E57019DE96FE7D8FF",
+          "off": "42C784308C785400070000009C4D85F6750E83B88C785400000F9505424E57019DE96FE7D8FF",
+          "expected": "42C784308C785400070000009C4D85F6750E83B88C785400000F9505424E57019DE96FE7D8FF"
+        },
+        {
+          "offset": "1E96329",
+          "absolute": false,
+          "on": "E97218270090909090909090",
+          "off": "42C784308C78540007000000",
+          "expected": "42C784308C78540007000000"
+        },
+        {
+          "offset": "2107BD0",
+          "absolute": false,
+          "on": "4689AC388C7854009C4D85FF750E83B88C785400000F9505164E57019DE911E9D8FF",
+          "off": "4689AC388C7854009C4D85FF750E83B88C785400000F9505164E57019DE911E9D8FF",
+          "expected": "4689AC388C7854009C4D85FF750E83B88C785400000F9505164E57019DE911E9D8FF"
+        },
+        {
+          "offset": "1E964FB",
+          "absolute": false,
+          "on": "E9D0162700909090",
+          "off": "4689AC388C785400",
+          "expected": "4689AC388C785400"
+        },
+        {
+          "offset": "2107C00",
+          "absolute": false,
+          "on": "42C784308C785400000000009C4D85F6750E83B88C785400000F9505E24D57019DE926E4D8FF",
+          "off": "42C784308C785400000000009C4D85F6750E83B88C785400000F9505E24D57019DE926E4D8FF",
+          "expected": "42C784308C785400000000009C4D85F6750E83B88C785400000F9505E24D57019DE926E4D8FF"
+        },
+        {
+          "offset": "1E96040",
+          "absolute": false,
+          "on": "E9BB1B270090909090909090",
+          "off": "42C784308C78540000000000",
+          "expected": "42C784308C78540000000000"
         }
       ]
     }

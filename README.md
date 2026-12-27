@@ -122,6 +122,16 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-27 | UPDATE | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
+| 2026-12-27 | UPDATE | CUSA45599 | 01.08 | [Dave The Diver](https://hencheats.vercel.app/game/CUSA45599/01.08) |
+| 2026-12-27 | UPDATE | CUSA45600 | 01.08 | [Dave The Diver](https://hencheats.vercel.app/game/CUSA45600/01.08) |
+| 2026-12-27 | UPDATE | CUSA45600 | 01.21 | [Dave The Diver](https://hencheats.vercel.app/game/CUSA45600/01.21) |
+| 2026-12-27 | ADDED | CUSA00010 | 01.04 | [Assassin's Creed IV: Black Flag](https://hencheats.vercel.app/game/CUSA00010/01.04) |
+| 2026-12-27 | ADDED | PPSA01593 | 01.000.013 | [Hogwarts Legacy](https://hencheats.vercel.app/game/PPSA01593/01.000.013) |
+| 2026-12-27 | ADDED | PPSA14251 | 01.011.000 | [Mafia: The Old Country](https://hencheats.vercel.app/game/PPSA14251/01.011.000) |
+| 2026-12-27 | ADDED | PPSA29920 | 01.000.000 | [Aliens: Fireteam Elite 2](https://hencheats.vercel.app/game/PPSA29920/01.000.000) |
+| 2026-12-27 | UPDATE | CUSA00009 | 01.04 | [Assassin's Creed IV: Black Flag](https://hencheats.vercel.app/game/CUSA00009/01.04) |
+| 2026-12-27 | UPDATE | CUSA45600 | 01.08 | [DAVE THE DIVER](https://hencheats.vercel.app/game/CUSA45600/01.08) |
 | 2026-12-25 | UPDATE | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
 | 2026-12-25 | ADDED | PPSA06016 | 01.007.101 | [Helldivers 2](https://hencheats.vercel.app/game/PPSA06016/01.007.101) |
 | 2026-12-25 | ADDED | PPSA02787 | 01.000.004 | [Monster Boy and the Cursed Kingdom](https://hencheats.vercel.app/game/PPSA02787/01.000.004) |
