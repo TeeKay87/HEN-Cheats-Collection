@@ -1,0 +1,96 @@
+{
+  "name": "Sea of Stars",
+  "id": "CUSA31580",
+  "version": "01.15",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Unlimited HP & MP",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8093FEE0",
+          "on": "90909090",
+          "off": "410F4CC6"
+        },
+        {
+          "offset": "8093FFBD",
+          "on": "90909090",
+          "off": "410F4CC6"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Combo",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "7FC5F000",
+          "on": "41C787B0000000B80B0000E93934AD00",
+          "off": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "80732442",
+          "on": "E9B9CB52FF9090",
+          "off": "4189B7B0000000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Enemy Timer",
+      "type": "checkbox",
+      "description": "Enemy needs at least a value of 1",
+      "memory": [
+        {
+          "offset": "8095479F",
+          "on": "9090909090",
+          "off": "45897C242C"
+        }
+      ]
+    },
+    {
+      "name": "One-Hit Kills",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "812CD38C",
+          "on": "89BB9C000000",
+          "off": "89839C000000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Money & Items",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "7FC5F020",
+          "on": "433B44FE107C05438944FE10E9ACC99002",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "7FC5F040",
+          "on": "433B44FE107C05438944FE10E9BC698302",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "8256B9D8",
+          "on": "E943366FFD",
+          "off": "498B442410"
+        },
+        {
+          "offset": "82495A08",
+          "on": "E933967CFD",
+          "off": "438944FE10"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
