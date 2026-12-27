@@ -1,0 +1,2381 @@
+{
+  "name": "The Witcher 3: Wild Hunt - Remastered",
+  "id": "PPSA04021",
+  "version": "05.000.600",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "Master Code",
+      "description": "Enable first for -- cheats. Turn those off before disabling this.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F0C0",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        },
+        {
+          "offset": "448F100",
+          "absolute": false,
+          "on": "32626F6C74003263726F7373626F775F626F6C7400326172726F770033656469626C650033666F6F6400336472696E6B7300334472696E6B730033466F6F640034616C636F686F6C0034416C636F686F6C0035616C6368656D795F696E6772656469656E740035416C6368656D79496E6772656469656E740035416C6368656D79496E6772696469656E740035686572620035486572620036636F6D706F6E656E7400364372616674696E67496E6772656469656E7400364372616674696E67496E6772696469656E7400366372616674696E675F696E6772656469656E7400376D75746167656E00387265706169720038576561706F6E526561706169724B6974003841726D6F72526561706169724B69740038576561706F6E5265706169724B6974003841726D6F725265706169724B6974003975706772616465003972756E650039676C797068003A6A756E6B003B626F6D62003C706F74696F6E003C506F74696F6E003D6D75746167656E5F706F74696F6E0000",
+          "off": "32626F6C74003263726F7373626F775F626F6C7400326172726F770033656469626C650033666F6F6400336472696E6B7300334472696E6B730033466F6F640034616C636F686F6C0034416C636F686F6C0035616C6368656D795F696E6772656469656E740035416C6368656D79496E6772656469656E740035416C6368656D79496E6772696469656E740035686572620035486572620036636F6D706F6E656E7400364372616674696E67496E6772656469656E7400364372616674696E67496E6772696469656E7400366372616674696E675F696E6772656469656E7400376D75746167656E00387265706169720038576561706F6E526561706169724B6974003841726D6F72526561706169724B69740038576561706F6E5265706169724B6974003841726D6F725265706169724B6974003975706772616465003972756E650039676C797068003A6A756E6B003B626F6D62003C706F74696F6E003C506F74696F6E003D6D75746167656E5F706F74696F6E0000"
+        },
+        {
+          "offset": "448F300",
+          "absolute": false,
+          "on": "804FC347804FC347804FC347804FC347",
+          "off": "804FC347804FC347804FC347804FC347"
+        },
+        {
+          "offset": "30A3400",
+          "absolute": false,
+          "on": "4C8B1599E2BE014D85D274134D8B92C0FE00004D85D274074D8B52084D85D2C3E8DBFFFFFF74164D8B92A00100004D85D2740A4D8B92100100004D85D2C3E8BDFFFFFF74134D8B92900100004D85D274074D8B52084D85D2C39C48833D9EBB3E",
+          "off": "4C8B1599E2BE014D85D274134D8B92C0FE00004D85D274074D8B52084D85D2C3E8DBFFFFFF74164D8B92A00100004D85D2740A4D8B92100100004D85D2C3E8BDFFFFFF74134D8B92900100004D85D274074D8B52084D85D2C39C48833D9EBB3E"
+        },
+        {
+          "offset": "30A3460",
+          "absolute": false,
+          "on": "0100751E833D9DBB3E0100751566833D97BB3E0100750B9DC5FA110481E991A40EFD9D41524153E894FFFFFF0F84950000004C8D5B304D39D37542803D6BBB3E0100740B4183FE017705C5FA5F04814183FE0B77724C8D1D44BB3E0143803C33",
+          "off": "0100751E833D9DBB3E0100751566833D97BB3E0100750B9DC5FA110481E991A40EFD9D41524153E894FFFFFF0F84950000004C8D5B304D39D37542803D6BBB3E0100740B4183FE017705C5FA5F04814183FE0B77724C8D1D44BB3E0143803C33"
+        },
+        {
+          "offset": "30A34C0",
+          "absolute": false,
+          "on": "0074644183FE03745A4183FE0774544183FE08744EC5FA10448104EB4A4183FE017744803D22BB3E0100743BC5FA100C81C5F82EC87630803D0EBB3E01017423C5F25CC0440FB61500BB3E01C4C16A2AD2C5FA59C2C5F25CC0C5F057C9C5FA5F",
+          "off": "0074644183FE03745A4183FE0774544183FE08744EC5FA10448104EB4A4183FE017744803D22BB3E0100743BC5FA100C81C5F82EC87630803D0EBB3E01017423C5F25CC0440FB61500BB3E01C4C16A2AD2C5FA59C2C5F25CC0C5F057C9C5FA5F"
+        },
+        {
+          "offset": "30A3520",
+          "absolute": false,
+          "on": "C1EB04C5F857C0C5FA110481415B415AE9DEA30EFD9C803DD1BA3E01007515803DCABA3E0100750C9DC5FA11448104E9C0A40EFD9D41524153E8C2FEFFFF74254C8D5B304D39D3751C4183FE0277164C8D1D98BA3E0143803C33007408C5FA5F",
+          "off": "C1EB04C5F857C0C5FA110481415B415AE9DEA30EFD9C803DD1BA3E01007515803DCABA3E0100750C9DC5FA11448104E9C0A40EFD9D41524153E8C2FEFFFF74254C8D5B304D39D3751C4183FE0277164C8D1D98BA3E0143803C33007408C5FA5F"
+        },
+        {
+          "offset": "30A3580",
+          "absolute": false,
+          "on": "057BBD3E01C5FA11448104415B415AE980A40EFD",
+          "off": "057BBD3E01C5FA11448104415B415AE980A40EFD"
+        },
+        {
+          "offset": "30A3598",
+          "absolute": false,
+          "on": "9C803D6DBA3E0100753648833D6ABA3E0100752C48833D68BA3E0100752266833D66BA3E01007518803D5FBA3E0100750F9DC5F811490CC5F81101E98DA60EFD9D41524153C5F811490CC5F81101E835FEFFFF74374D8D5E304D39DA752E448B",
+          "off": "9C803D6DBA3E0100753648833D6ABA3E0100752C48833D68BA3E0100752266833D66BA3E01007518803D5FBA3E0100750F9DC5F811490CC5F81101E98DA60EFD9D41524153C5F811490CC5F81101E835FEFFFF74374D8D5E304D39DA752E448B"
+        },
+        {
+          "offset": "30A35F8",
+          "absolute": false,
+          "on": "55CC4183FA1277244C8D1D0DBA3E01803DFFB93E0100750D41803B00750743803C13007407C7410C0000C842415B415AE938A60EFD9C66833DF1B93E010075149D418B4714894108498B470C488901E9CFA776FD9D41524153418B4714440FB6",
+          "off": "55CC4183FA1277244C8D1D0DBA3E01803DFFB93E0100750D41803B00750743803C13007407C7410C0000C842415B415AE938A60EFD9C66833DF1B93E010075149D418B4714894108498B470C488901E9CFA776FD9D41524153418B4714440FB6"
+        },
+        {
+          "offset": "30A3658",
+          "absolute": false,
+          "on": "15CBB93E014585D2740885C07E04410FAFC2894108498B470C488901440FB615ABB93E014585D2740A85C07E06410FAFC28901415B415AE987A776FD4C8B1D2D486F014D85DB7425453B9320180100731C4D8B9B181801004D85DB74104F8B14",
+          "off": "15CBB93E014585D2740885C07E04410FAFC2894108498B470C488901440FB615ABB93E014585D2740A85C07E06410FAFC28901415B415AE987A776FD4C8B1D2D486F014D85DB7425453B9320180100731C4D8B9B181801004D85DB74104F8B14"
+        },
+        {
+          "offset": "30A36B8",
+          "absolute": false,
+          "on": "D34D85D274074D8B124D85D2C34531D2C3E8C6FFFFFF74F541813A43726F7775EC6641817A046E7375E341807A060075DC4D85D2C39C66833D33B93E0100751E48833D32B93E01007514833D31B93E0100750B9D8B018B59FCE998F7A2FD9D41",
+          "off": "D34D85D274074D8B124D85D2C34531D2C3E8C6FFFFFF74F541813A43726F7775EC6641817A046E7375E341807A060075DC4D85D2C39C66833D33B93E0100751E48833D32B93E01007514833D31B93E0100750B9D8B018B59FCE998F7A2FD9D41"
+        },
+        {
+          "offset": "30A3718",
+          "absolute": false,
+          "on": "524153E81EFDFFFF0F84A30000004939FA0F859A000000803DF4B83E010074093951F80F8F96000000803DE1B83E01007416448B51FCE876FFFFFF740B803DCDB83E01007579EB6948833DCAB83E01007509833DC9B83E01007456448B11E819",
+          "off": "524153E81EFDFFFF0F84A30000004939FA0F859A000000803DF4B83E010074093951F80F8F96000000803DE1B83E01007416448B51FCE876FFFFFF740B803DCDB83E01007579EB6948833DCAB83E01007509833DC9B83E01007456448B11E819"
+        },
+        {
+          "offset": "30A3778",
+          "absolute": false,
+          "on": "FFFFFF744C4C8D1D7CB93E01565750410FB60384C0743749FFC3488D3D67B83E01803C0700741B4C89D64C89DF8A073A06750F48FFC748FFC684C075F0585F5EEB1D41803B004D8D5B0175F6EBC1585F5E8B018B59FC415B415AE9D7F6A2FD41",
+          "off": "FFFFFF744C4C8D1D7CB93E01565750410FB60384C0743749FFC3488D3D67B83E01803C0700741B4C89D64C89DF8A073A06750F48FFC748FFC684C075F0585F5EEB1D41803B004D8D5B0175F6EBC1585F5E8B018B59FC415B415AE9D7F6A2FD41"
+        },
+        {
+          "offset": "30A37D8",
+          "absolute": false,
+          "on": "5B415AE9FFF7A2FD9C803D43B83E0100750D9D4C8B8734010000E946C2A2FD9D415241534C8B8734010000803D21B83E010074515650E82BFCFFFF74464939FA7541448B16E8A7FEFFFF74378B873C0100004D89C34D85DB74298B3685C07423",
+          "off": "5B415AE9FFF7A2FD9C803D43B83E0100750D9D4C8B8734010000E946C2A2FD9D415241534C8B8734010000803D21B83E010074515650E82BFCFFFF74464939FA7541448B16E8A7FEFFFF74378B873C0100004D89C34D85DB74298B3685C07423"
+        },
+        {
+          "offset": "30A3838",
+          "absolute": false,
+          "on": "41397358740B4981C398000000FFC8EBEB41817B54A08601007D0841C74354A0860100585E415B415AE9D7C1A2FD9C803DBEB73E0100750C9D8B4DB04000F6E91B03A4FD9D415241538B4DB0E8B5FBFFFF74234D39F2751E83F9027C1981F9E8",
+          "off": "41397358740B4981C398000000FFC8EBEB41817B54A08601007D0841C74354A0860100585E415B415AE9D7C1A2FD9C803DBEB73E0100750C9D8B4DB04000F6E91B03A4FD9D415241538B4DB0E8B5FBFFFF74234D39F2751E83F9027C1981F9E8"
+        },
+        {
+          "offset": "30A3898",
+          "absolute": false,
+          "on": "0300007F11440FB61587B73E014585D27404410FAFCA4000F6415B415AE9DD02A4FD9C803D6BB73E0100750E9D014708C5FA11470CE9F5623EFE9D41524153803D4FB73E0100742F52518B470831D28B0DDFD7C90185C9741AF7F10FAFC10FB6",
+          "off": "0300007F11440FB61587B73E014585D27404410FAFCA4000F6415B415AE9DD02A4FD9C803D6BB73E0100750E9D014708C5FA11470CE9F5623EFE9D41524153803D4FB73E0100742F52518B470831D28B0DDFD7C90185C9741AF7F10FAFC10FB6"
+        },
+        {
+          "offset": "30A38F8",
+          "absolute": false,
+          "on": "1530B73E01FFCA0FAF15CAD7C90101D0894708595AEB03014708C5FA11470C415B415AE9A7623EFE",
+          "off": "1530B73E01FFCA0FAF15CAD7C90101D0894708595AEB03014708C5FA11470C415B415AE9A7623EFE"
+        },
+        {
+          "offset": "30A3A98",
+          "absolute": false,
+          "on": "9C66833D8DB53E010075119DC5FA2CC14881C498000000E9B9B9A2FD9D41524153C5FA2CC1E87CF9FFFF74244C3B55A0740D803D5DB53E0100741531C0EB11440FB61550B53E014585D27404410FAFC2415B415A4881C498000000E975B9A2FD",
+          "off": "9C66833D8DB53E010075119DC5FA2CC14881C498000000E9B9B9A2FD9D41524153C5FA2CC1E87CF9FFFF74244C3B55A0740D803D5DB53E0100741531C0EB11440FB61550B53E014585D27404410FAFC2415B415A4881C498000000E975B9A2FD"
+        },
+        {
+          "offset": "18D90E",
+          "absolute": false,
+          "on": "E9465BF102",
+          "off": "C5FA110481"
+        },
+        {
+          "offset": "18DA0E",
+          "absolute": false,
+          "on": "E9225BF10290",
+          "off": "C5FA11448104"
+        },
+        {
+          "offset": "18DC5C",
+          "absolute": false,
+          "on": "E93759F10290909090",
+          "off": "C5F811490CC5F81101"
+        },
+        {
+          "offset": "80DE0D",
+          "absolute": false,
+          "on": "E91B588902909090909090909090",
+          "off": "418B4714894108498B470C488901"
+        },
+        {
+          "offset": "AD2EA9",
+          "absolute": false,
+          "on": "E93F085D02",
+          "off": "8B018B59FC"
+        },
+        {
+          "offset": "ACFA36",
+          "absolute": false,
+          "on": "E9A53D5D029090",
+          "off": "4C8B8734010000"
+        },
+        {
+          "offset": "AE3B91",
+          "absolute": false,
+          "on": "E9D0FC5B0290",
+          "off": "8B4DB04000F6"
+        },
+        {
+          "offset": "1489BBF",
+          "absolute": false,
+          "on": "E9F69CC101909090",
+          "off": "014708C5FA11470C"
+        },
+        {
+          "offset": "ACF462",
+          "absolute": false,
+          "on": "E931465D02909090909090",
+          "off": "C5FA2CC14881C498000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1102",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--God Mode",
+      "description": "Prevents health and essence loss and boosts resistances. Scripted deaths may still occur.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Health",
+      "description": "Keeps your vitality full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F000",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Stamina",
+      "description": "Keeps your stamina full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F002",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Swimming Stamina",
+      "description": "Swim without losing stamina.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F009",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Breath",
+      "description": "Stay underwater without losing air.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F006",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No Toxicity",
+      "description": "Keeps your current toxicity at zero.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F003",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Adrenaline",
+      "description": "Keeps your focus points full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F004",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Morale",
+      "description": "Keeps morale full when available.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F005",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Essence",
+      "description": "Keeps essence full when available.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F001",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No Panic",
+      "description": "Prevents panic buildup on your character.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F007",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No Static Panic",
+      "description": "Clears persistent panic on your character.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F008",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Fully Rested",
+      "description": "Keeps your rested meter full when available.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Max Vitality",
+      "description": "Raises your vitality limit on the next stat update.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Max Stamina",
+      "description": "Raises your stamina limit on the next stat update.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F010",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ COMBAT - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2003",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--One Hit Kill",
+      "description": "Any health loss can kill NPCs, including allies. Use one damage option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Damage x2",
+      "description": "NPCs, including allies, lose 2 times as much health. Use one damage option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Damage x5",
+      "description": "NPCs, including allies, lose 5 times as much health. Use one damage option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Damage x10",
+      "description": "NPCs, including allies, lose 10 times as much health. Use one damage option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F00C",
+          "absolute": false,
+          "on": "0A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ RESISTANCES - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2501",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Maximum All Resistances",
+      "description": "Boosts all existing damage resistances.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F014",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Physical Resistance",
+      "description": "Raises your resistance to physical.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F015",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Bleeding Resistance",
+      "description": "Raises your resistance to bleeding.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F016",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Poison Resistance",
+      "description": "Raises your resistance to poison.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F017",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Fire Resistance",
+      "description": "Raises your resistance to fire.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F018",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Frost Resistance",
+      "description": "Raises your resistance to frost.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F019",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Shock Resistance",
+      "description": "Raises your resistance to shock.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Force Resistance",
+      "description": "Raises your resistance to force.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Freeze Resistance",
+      "description": "Raises your resistance to freeze.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Will Resistance",
+      "description": "Raises your resistance to will.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Burning Resistance",
+      "description": "Raises your resistance to burning.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Slashing Resistance",
+      "description": "Raises your resistance to slashing.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F01F",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Piercing Resistance",
+      "description": "Raises your resistance to piercing.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F020",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Bludgeoning Resistance",
+      "description": "Raises your resistance to bludgeoning.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F021",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Rending Resistance",
+      "description": "Raises your resistance to rending.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F022",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Elemental Resistance",
+      "description": "Raises your resistance to elemental.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F023",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Burning Damage Over Time Resistance",
+      "description": "Raises your resistance to burning damage over time.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F024",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Poison Damage Over Time Resistance",
+      "description": "Raises your resistance to poison damage over time.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F025",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Bleeding Damage Over Time Resistance",
+      "description": "Raises your resistance to bleeding damage over time.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F026",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ REWARDS AND TRADE - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "39C9",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Quest XP x2",
+      "description": "Multiplies XP from eligible quest rewards by 2. Use one XP option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest XP x5",
+      "description": "Multiplies XP from eligible quest rewards by 5. Use one XP option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest XP x10",
+      "description": "Multiplies XP from eligible quest rewards by 10. Use one XP option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "0A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest XP x100",
+      "description": "Multiplies XP from eligible quest rewards by 100. Use one XP option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F027",
+          "absolute": false,
+          "on": "64",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x2",
+      "description": "Multiplies Crowns from eligible quest rewards by 2. Use one quest money option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x5",
+      "description": "Multiplies Crowns from eligible quest rewards by 5. Use one quest money option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x10",
+      "description": "Multiplies Crowns from eligible quest rewards by 10. Use one quest money option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "0A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Quest Crowns x100",
+      "description": "Multiplies Crowns from eligible quest rewards by 100. Use one quest money option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F028",
+          "absolute": false,
+          "on": "64",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--No Money Decrease",
+      "description": "Keep your crowns when spending them.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F029",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Minimum 100,000 Crowns",
+      "description": "Open your inventory with at least one crown to refill your money.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Free Shopping",
+      "description": "Makes items in other inventories free to buy.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02E",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x2",
+      "description": "Multiplies the trade value of your items by 2. Use one sale price option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x5",
+      "description": "Multiplies the trade value of your items by 5. Use one sale price option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Sell Price x10",
+      "description": "Multiplies the trade value of your items by 10. Use one sale price option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02F",
+          "absolute": false,
+          "on": "0A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ ITEMS - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "49DA",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--No Stack Decrease",
+      "description": "Keeps partially used stacks. Turn off before trading or quest hand-ins.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Item Gains x2",
+      "description": "Multiplies incoming stacks of 2 to 1,000 items by 2. Use one item gain option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "02",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Item Gains x5",
+      "description": "Multiplies incoming stacks of 2 to 1,000 items by 5. Use one item gain option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "05",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Item Gains x10",
+      "description": "Multiplies incoming stacks of 2 to 1,000 items by 10. Use one item gain option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02C",
+          "absolute": false,
+          "on": "0A",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Crossbow Bolts",
+      "description": "Keeps crossbow bolts when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F032",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Food and Drinks",
+      "description": "Keeps food and drinks when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F033",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Alcohol",
+      "description": "Keeps alcohol when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F034",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Alchemy Ingredients",
+      "description": "Keeps alchemy ingredients when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F035",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Crafting Materials",
+      "description": "Keeps crafting materials when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F036",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Mutagens",
+      "description": "Keeps mutagens when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F037",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Repair Kits",
+      "description": "Keeps repair kits when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F038",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Upgrade Stones",
+      "description": "Keeps upgrade stones when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F039",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Junk",
+      "description": "Keeps junk when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F03A",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Bombs",
+      "description": "Keeps bombs when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F03B",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Potions",
+      "description": "Keeps potions when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F03C",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Infinite Decoctions",
+      "description": "Keeps decoctions when used. Turn off before trading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F03D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ TIME - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5C31",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "--Set Time to Midnight",
+      "description": "Holds the clock at 00:00. Disable Freeze Time first. Use one time of day option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Set Time to Dawn",
+      "description": "Holds the clock at 06:00. Disable Freeze Time first. Use one time of day option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "07",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Set Time to Noon",
+      "description": "Holds the clock at 12:00. Disable Freeze Time first. Use one time of day option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "0D",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "--Set Time to Evening",
+      "description": "Holds the clock at 18:00. Disable Freeze Time first. Use one time of day option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F02D",
+          "absolute": false,
+          "on": "13",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER AND COMBAT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "64B3",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Auto Heal",
+      "description": "Recover health automatically at low vitality.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D46819",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Auto Heal Threshold 100%",
+      "description": "Start healing below full health. Enable Auto Heal.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D4684C",
+          "absolute": false,
+          "on": "64000000",
+          "off": "32000000"
+        }
+      ]
+    },
+    {
+      "name": "Auto Heal Strength 100",
+      "description": "Use the highest healing rate. Enable Auto Heal.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D4687C",
+          "absolute": false,
+          "on": "64000000",
+          "off": "32000000"
+        }
+      ]
+    },
+    {
+      "name": "No Air Drain",
+      "description": "Stops air loss while diving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D468A9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Toggle Witcher Senses",
+      "description": "Press once to keep Witcher Senses active.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D468D9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Auto Apply Blade Oils",
+      "description": "Automatically applies the right oil in combat.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D46999",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Manual Sword Sheathing",
+      "description": "Keep your sword drawn after combat.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D469C9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Disable Enemy Upscaling",
+      "description": "Stops enemies from scaling up. Use one upscaling option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BEE469",
+          "absolute": false,
+          "on": "B0009090909090",
+          "off": "0FB68791090000"
+        }
+      ]
+    },
+    {
+      "name": "Force Enemy Upscaling",
+      "description": "Scales weaker enemies up to your level. Use one upscaling option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BEE469",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB68791090000"
+        }
+      ]
+    },
+    {
+      "name": "Allow Blocked Skills",
+      "description": "Ignores skill blocks. Other requirements may still apply.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "18E2EE",
+          "absolute": false,
+          "on": "31C0",
+          "off": "B001"
+        }
+      ]
+    },
+    {
+      "name": "Allow Skill Purchases",
+      "description": "Makes skills available for purchase. Points may still be needed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "800680",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "Attack Protected NPCs",
+      "description": "Allows targeting some protected NPCs. Can disrupt quests.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "677485",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F9FC0"
+        },
+        {
+          "offset": "67748F",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "Force Easy Difficulty",
+      "description": "Uses easy difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80100000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "Force Medium Difficulty",
+      "description": "Uses medium difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80200000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "Force Hard Difficulty",
+      "description": "Uses hard difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80300000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "Force Hardcore Difficulty",
+      "description": "Uses hardcore difficulty for gameplay checks. Use one difficulty option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "145F789",
+          "absolute": false,
+          "on": "B80400000090",
+          "off": "8B872C010000"
+        }
+      ]
+    },
+    {
+      "name": "Disable Level Balancing",
+      "description": "Disables level balancing for supported encounters. Use one level balancing option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BEE5F9",
+          "absolute": false,
+          "on": "B0009090909090",
+          "off": "0FB68792090000"
+        }
+      ]
+    },
+    {
+      "name": "Enable Level Balancing",
+      "description": "Enables level balancing for supported encounters. Use one level balancing option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BEE5F9",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB68792090000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ INVENTORY AND LOOT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7263",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Disable Equipment Wear",
+      "description": "Turns on the built-in option to prevent item wear.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4CA9601",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Ignore Level in Equipment Search",
+      "description": "Includes higher-level gear in equipment searches.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "ACD07D",
+          "absolute": false,
+          "on": "C645AB0190",
+          "off": "E80E28E900"
+        }
+      ]
+    },
+    {
+      "name": "Disable Carry Weight",
+      "description": "Turns on the built-in weight limit option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D46939",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Weightless Items",
+      "description": "Removes item weight. Reopen your inventory.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE1F02",
+          "absolute": false,
+          "on": "C5F857C090",
+          "off": "E8F9E8FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Equipment Durability",
+      "description": "Stops equipment wear. Disable before repairing.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE929E",
+          "absolute": false,
+          "on": "90909090",
+          "off": "C5FA1101"
+        }
+      ]
+    },
+    {
+      "name": "Three Equipment Sockets",
+      "description": "Shows three sockets on gear that already has sockets. Back up your save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE5B6B",
+          "absolute": false,
+          "on": "4408F874036A03589090",
+          "off": "0FB6C04139C7410F47C7"
+        }
+      ]
+    },
+    {
+      "name": "Auto Loot",
+      "description": "Collect loot automatically.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D46969",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Merge Loot",
+      "description": "Combines nearby loot into one list.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D467E9",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Renewable Loot",
+      "description": "Allows loot to renew where supported.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE7AE4",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E8371C0500"
+        }
+      ]
+    },
+    {
+      "name": "Loot Chance x2",
+      "description": "Sets the loot chance multiplier to 2. Use one loot chance option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000004089039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "Loot Chance x5",
+      "description": "Sets the loot chance multiplier to 5. Use one loot chance option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000A04089039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "Loot Chance x10",
+      "description": "Sets the loot chance multiplier to 10. Use one loot chance option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "ACBEA3",
+          "absolute": false,
+          "on": "B80000204189039090",
+          "off": "C5FA1045BCC5FA1103"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CRAFTING AND SERVICES ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7E86",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Free Crafting",
+      "description": "Craft items without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE28F3",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Dismantling",
+      "description": "Dismantle gear without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE3123",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Enchanting",
+      "description": "Enchant gear without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE2F23",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Enchantment Removal",
+      "description": "Remove enchantments without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE2D23",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Upgrade Removal",
+      "description": "Remove upgrades without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE2693",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Socket Addition",
+      "description": "Add equipment sockets without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE2B24",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Repairs",
+      "description": "Repair equipment without paying crowns.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "ACEC54",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        },
+        {
+          "offset": "ACEC80",
+          "absolute": false,
+          "on": "31C09090",
+          "off": "C5FA2CC0"
+        }
+      ]
+    },
+    {
+      "name": "No Schematic Ingredients",
+      "description": "Removes material requirements from supported diagrams.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE8007",
+          "absolute": false,
+          "on": "31C990909090",
+          "off": "8B88E4000000"
+        }
+      ]
+    },
+    {
+      "name": "Ignore Craftsman Level",
+      "description": "Allows lower-level craftsmen to make advanced gear.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AE83CE",
+          "absolute": false,
+          "on": "31C090909090",
+          "off": "8B80F0000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ HORSE AND BOATS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "883F",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Faster Horse Acceleration",
+      "description": "Reach higher speeds faster. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148F858",
+          "absolute": false,
+          "on": "C70600000040909090",
+          "off": "488945C8E89F455B00"
+        }
+      ]
+    },
+    {
+      "name": "Faster Horse Braking",
+      "description": "Slow down faster. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148F916",
+          "absolute": false,
+          "on": "C7060000803F909090",
+          "off": "488945C8E8E1445B00"
+        }
+      ]
+    },
+    {
+      "name": "Larger Horse Speed Steps",
+      "description": "Change riding speed in larger steps. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148F9D4",
+          "absolute": false,
+          "on": "C7060000003F909090",
+          "off": "488945C8E823445B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse Input Cooldown",
+      "description": "Remove the delay between riding inputs. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148FA92",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E865435B00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Horse Stamina",
+      "description": "Ride without losing horse stamina. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148FB50",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E8A7425B00"
+        }
+      ]
+    },
+    {
+      "name": "Fast Horse Stamina Recovery",
+      "description": "Recover horse stamina faster. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148FC0E",
+          "absolute": false,
+          "on": "C7060000803F909090",
+          "off": "488945C8E8E9415B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse Stamina Cooldown",
+      "description": "Start recovering horse stamina immediately. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148FCCC",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E82B415B00"
+        }
+      ]
+    },
+    {
+      "name": "No Horse Slowdown Cooldown",
+      "description": "Remove the delay before slowing down. Reload settings after switching.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "148FD8A",
+          "absolute": false,
+          "on": "C70600000000909090",
+          "off": "488945C8E86D405B00"
+        }
+      ]
+    },
+    {
+      "name": "Indestructible Boats",
+      "description": "Prevents damage to your boat.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D46909",
+          "absolute": false,
+          "on": "01",
+          "off": "00"
+        }
+      ]
+    },
+    {
+      "name": "Never Sink",
+      "description": "Stops damaged boats from sinking.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7E26D1",
+          "absolute": false,
+          "on": "90E9F9010000",
+          "off": "0F84F9010000"
+        },
+        {
+          "offset": "7E7FB7",
+          "absolute": false,
+          "on": "90E9BC010000",
+          "off": "0F84BC010000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Boats",
+      "description": "Enables the faster sailing setting. Use one boat speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        }
+      ]
+    },
+    {
+      "name": "Boat Speed x2",
+      "description": "Multiplies sailing speed by 2. Use one boat speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        },
+        {
+          "offset": "448F340",
+          "absolute": false,
+          "on": "00000040000000400000004000000040",
+          "off": "00000040000000400000004000000040"
+        },
+        {
+          "offset": "7EDCF6",
+          "absolute": false,
+          "on": "C5FA100D4216CA0390909090",
+          "off": "488D0DE31E4A04C5FA10492C"
+        }
+      ]
+    },
+    {
+      "name": "Boat Speed x3",
+      "description": "Multiplies sailing speed by 3. Use one boat speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "7EDCD9",
+          "absolute": false,
+          "on": "EB1B",
+          "off": "751B"
+        },
+        {
+          "offset": "448F360",
+          "absolute": false,
+          "on": "00004040000040400000404000004040",
+          "off": "00004040000040400000404000004040"
+        },
+        {
+          "offset": "7EDCF6",
+          "absolute": false,
+          "on": "C5FA100D6216CA0390909090",
+          "off": "488D0DE31E4A04C5FA10492C"
+        }
+      ]
+    },
+    {
+      "name": "-----[ WORLD AND TIME ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "964B",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Enable Fast Travel",
+      "description": "Allows fast travel when temporarily blocked. A signpost may still be needed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "50E19",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB6872B050000"
+        }
+      ]
+    },
+    {
+      "name": "Reveal Map Markers",
+      "description": "Treats map markers as known. Reopen the map.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "50F7C",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "Discover Map Markers",
+      "description": "Treats map markers as discovered. Reopen the map.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5113C",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0"
+        }
+      ]
+    },
+    {
+      "name": "Enable Disabled Map Markers",
+      "description": "Shows markers hidden by the game. Reopen the map.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "512EB",
+          "absolute": false,
+          "on": "31C0",
+          "off": "B001"
+        }
+      ]
+    },
+    {
+      "name": "Remove Regional Travel Restriction",
+      "description": "Allows travel beyond the current area when available.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "47A35",
+          "absolute": false,
+          "on": "909090909090",
+          "off": "0F8475FDFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Allow Manual Saving",
+      "description": "Bypasses some save restrictions. Avoid saving during scenes or transitions.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "815FE1",
+          "absolute": false,
+          "on": "31C9",
+          "off": "B101"
+        },
+        {
+          "offset": "815FF2",
+          "absolute": false,
+          "on": "31C990",
+          "off": "0F95C1"
+        }
+      ]
+    },
+    {
+      "name": "Skip Dialogue Lines",
+      "description": "Allows skipping more lines of dialogue.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "E9D0C1",
+          "absolute": false,
+          "on": "C60301",
+          "off": "448833"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time",
+      "description": "Stops the world clock. Disable before meditating.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1489B54",
+          "absolute": false,
+          "on": "EB1C",
+          "off": "751C"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x0.5",
+      "description": "Changes how quickly the day passes. Use one clock speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F380",
+          "absolute": false,
+          "on": "0000F0410000F0410000F0410000F041",
+          "off": "0000F0410000F0410000F0410000F041"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA5905E4570003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x2",
+      "description": "Changes how quickly the day passes. Use one clock speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F3A0",
+          "absolute": false,
+          "on": "0000F0420000F0420000F0420000F042",
+          "off": "0000F0420000F0420000F0420000F042"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590504580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x5",
+      "description": "Changes how quickly the day passes. Use one clock speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F3C0",
+          "absolute": false,
+          "on": "00009643000096430000964300009643",
+          "off": "00009643000096430000964300009643"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590524580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "World Clock x10",
+      "description": "Changes how quickly the day passes. Use one clock speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F3E0",
+          "absolute": false,
+          "on": "00001644000016440000164400001644",
+          "off": "00001644000016440000164400001644"
+        },
+        {
+          "offset": "1489B94",
+          "absolute": false,
+          "on": "C5FA590544580003",
+          "off": "C5FA5905A4D84A02"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Weather",
+      "description": "Stops natural weather changes.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "18645D7",
+          "absolute": false,
+          "on": "EB0C",
+          "off": "750C"
+        }
+      ]
+    },
+    {
+      "name": "Slow Motion",
+      "description": "Changes game speed to 0.5x. May affect scenes. Use one game speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F400",
+          "absolute": false,
+          "on": "0000003F0000003F0000003F0000003F",
+          "off": "0000003F0000003F0000003F0000003F"
+        },
+        {
+          "offset": "30A3300",
+          "absolute": false,
+          "on": "C5FA5905F8C03E015B415E5DC3CCCCCC",
+          "off": "C5FA5905F8C03E015B415E5DC3CCCCCC"
+        },
+        {
+          "offset": "1456CFC",
+          "absolute": false,
+          "on": "E9FFC5C401",
+          "off": "5B415E5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "description": "Changes game speed to 2x. May affect scenes. Use one game speed option.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "448F420",
+          "absolute": false,
+          "on": "00000040000000400000004000000040",
+          "off": "00000040000000400000004000000040"
+        },
+        {
+          "offset": "30A3340",
+          "absolute": false,
+          "on": "C5FA5905D8C03E015B415E5DC3CCCCCC",
+          "off": "C5FA5905D8C03E015B415E5DC3CCCCCC"
+        },
+        {
+          "offset": "1456CFC",
+          "absolute": false,
+          "on": "E93FC6C401",
+          "off": "5B415E5DC3"
+        }
+      ]
+    },
+    {
+      "name": "-----[ GWENT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AA8F",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Decks",
+      "description": "Makes locked faction decks available for selection.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2593F7",
+          "absolute": false,
+          "on": "B0019090",
+          "off": "0FB64134"
+        }
+      ]
+    },
+    {
+      "name": "Gwent Collection Access",
+      "description": "Treats cards as owned. Does not add them permanently.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "25966E",
+          "absolute": false,
+          "on": "C60301",
+          "off": "408833"
+        },
+        {
+          "offset": "2597B5",
+          "absolute": false,
+          "on": "C60001",
+          "off": "C60000"
+        }
+      ]
+    },
+    {
+      "name": "Three Copies of Owned Cards",
+      "description": "Reports three copies of cards already in your collection.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "258AC2",
+          "absolute": false,
+          "on": "6A035E",
+          "off": "8B7004"
+        }
+      ]
+    },
+    {
+      "name": "Skip Gwent Tutorial",
+      "description": "Skips the introductory Gwent tutorial.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "259BC9",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB687F8000000"
+        }
+      ]
+    },
+    {
+      "name": "Skip Deck Tutorial",
+      "description": "Skips the deck building tutorial.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "259C79",
+          "absolute": false,
+          "on": "B0019090909090",
+          "off": "0FB687F9000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CAMERA AND DEBUG ]-----",
+      "description": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B300",
+          "absolute": false,
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Free Camera - R3",
+      "description": "Press R3 to toggle. Square teleports you to the camera. Circle exits.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1458E3B",
+          "absolute": false,
+          "on": "4180FF93",
+          "off": "4183FF70"
+        }
+      ]
+    },
+    {
+      "name": "Debug Quest Menu",
+      "description": "Enables the quest menu check. The menu may be missing on PS5.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2317F9",
+          "absolute": false,
+          "on": "C60201",
+          "off": "C60200"
+        }
+      ]
+    },
+    {
+      "name": "Debug Console Check",
+      "description": "Allows the console check. A keyboard or debug build may still be needed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "809F78",
+          "absolute": false,
+          "on": "90909090",
+          "off": "44224729"
+        }
+      ]
+    },
+    {
+      "name": "No Drunk Effect",
+      "description": "Prevents the drunk screen effect.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "518683",
+          "absolute": false,
+          "on": "9090909090",
+          "off": "E898F81F01"
+        }
+      ]
+    },
+    {
+      "name": "No Cat Vision Effect",
+      "description": "Prevents the Cat vision screen effect.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "517703",
+          "absolute": false,
+          "on": "9090909090",
+          "off": "E8F8092001"
+        }
+      ]
+    }
+  ]
+}
