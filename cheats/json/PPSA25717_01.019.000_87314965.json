@@ -1,0 +1,874 @@
+{
+  "name": "End of Abyss",
+  "id": "PPSA25717",
+  "version": "01.019.000",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "Blocks standard damage to the player.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x427D832",
+          "on": "C5F857C09090",
+          "off": "C4C17A594708",
+          "expected": "C4C17A594708",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Shield",
+      "description": "Keeps an active timed shield from expiring.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42A1A67",
+          "on": "90909090",
+          "off": "C5F25CCA",
+          "expected": "C5F25CCA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health Boosters",
+      "description": "Use Health Boosters without running out.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4194EAD",
+          "on": "B801000000",
+          "off": "E80EF01B00",
+          "expected": "E80EF01B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x4194FD5",
+          "on": "B801000000",
+          "off": "E8E6EE1B00",
+          "expected": "E8E6EE1B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41956D9",
+          "on": "B801000000",
+          "off": "E8E2E71B00",
+          "expected": "E8E2E71B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41958C3",
+          "on": "B801000000",
+          "off": "E8F8E51B00",
+          "expected": "E8F8E51B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x419605D",
+          "on": "B801000000",
+          "off": "E85EDE1B00",
+          "expected": "E85EDE1B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41961A2",
+          "on": "B801000000",
+          "off": "E819DD1B00",
+          "expected": "E819DD1B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41964DB",
+          "on": "B801000000",
+          "off": "E8E0D91B00",
+          "expected": "E8E0D91B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41965BE",
+          "on": "B801000000",
+          "off": "E8FDD81B00",
+          "expected": "E8FDD81B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x4196698",
+          "on": "B801000000",
+          "off": "E823D81B00",
+          "expected": "E823D81B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x4196783",
+          "on": "B801000000",
+          "off": "E838D71B00",
+          "expected": "E838D71B00",
+          "absolute": false
+        },
+        {
+          "offset": "0x41969C5",
+          "on": "B801000000",
+          "off": "E8F6D41B00",
+          "expected": "E8F6D41B00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Flashlight Battery",
+      "description": "Stops the flashlight from draining its battery.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x430C14B",
+          "on": "C5F828C3",
+          "off": "C5E25CC0",
+          "expected": "C5E25CC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Deals extreme damage. Use one damage option at a time.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x647FB80",
+          "on": "4883EC10F3440F7F3C2450B80050C34766440F6EF858F3410F59C7F3440F6F3C244883C410E93EDDDFFD",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x427D8E2",
+          "on": "E99922200290",
+          "off": "C4C17A594704",
+          "expected": "C4C17A594704",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Keeps ammunition available for all weapons.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D2D39",
+          "on": "B801000000",
+          "off": "E882110800",
+          "expected": "E882110800",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D577E",
+          "on": "B801000000",
+          "off": "E83DE70700",
+          "expected": "E83DE70700",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D582E",
+          "on": "B801000000",
+          "off": "E88DE60700",
+          "expected": "E88DE60700",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D6778",
+          "on": "B801000000",
+          "off": "E843D70700",
+          "expected": "E843D70700",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D735B",
+          "on": "B801000000",
+          "off": "E860CB0700",
+          "expected": "E860CB0700",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D741B",
+          "on": "B801000000",
+          "off": "E8A0CA0700",
+          "expected": "E8A0CA0700",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magazine",
+      "description": "Fire without emptying the magazine. Reload once if empty.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D73E8",
+          "on": "9090909090909090",
+          "off": "C5FA1183780B0000",
+          "expected": "C5FA1183780B0000",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D6210",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Weapon Energy",
+      "description": "Prevents charged weapons from draining their magazine while charging.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D2FF3",
+          "on": "9090909090909090",
+          "off": "C5FA1183780B0000",
+          "expected": "C5FA1183780B0000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Overheating",
+      "description": "Prevents weapons from entering the overheated state.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D74A8",
+          "on": "90909090909090",
+          "off": "C683A60B000001",
+          "expected": "C683A60B000001",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D6660",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Auto",
+      "description": "Hold R2 to keep firing semi-automatic weapons at their normal rate.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D6BBB",
+          "on": "80BB0806000001760C",
+          "off": "80BB0806000000740C",
+          "expected": "80BB0806000000740C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D7F6B",
+          "on": "3C017730",
+          "off": "85C07530",
+          "expected": "85C07530",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire",
+      "description": "Shortens the delay between shots.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42D2E21",
+          "on": "C5F857C09090",
+          "off": "C5FA1044031C",
+          "expected": "C5FA1044031C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D66C4",
+          "on": "C5E857D29090",
+          "off": "C5FA10540F1C",
+          "expected": "C5FA10540F1C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D8446",
+          "on": "C5F857C09090",
+          "off": "C5FA1044071C",
+          "expected": "C5FA1044071C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DBD55",
+          "on": "C5F857C09090",
+          "off": "C5FA1044031C",
+          "expected": "C5FA1044031C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D6B23",
+          "on": "C5F857C0",
+          "off": "C5F25FC0",
+          "expected": "C5F25FC0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Equipment Ammo",
+      "description": "Keeps equipment charges and inventory ammo when used.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4302AB6",
+          "on": "909090909090",
+          "off": "898BA4040000",
+          "expected": "898BA4040000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4302AA6",
+          "on": "9090909090",
+          "off": "E84510FEFF",
+          "expected": "E84510FEFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x4302820",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Player Speed x2",
+      "description": "Sets movement speed to 2x. Use one player speed option at a time.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4156635",
+          "on": "C5FA590567928902",
+          "off": "C5FA598330100000",
+          "expected": "C5FA598330100000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Dodge Cooldown",
+      "description": "Dodge again as soon as the previous dodge ends.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x41844D6",
+          "on": "9090",
+          "off": "7723",
+          "expected": "7723",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Dodge Distance",
+      "description": "Doubles dodge range. Use caution near ledges.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x647FBD0",
+          "on": "C4C17A108650020000C5FA58C0E92043D0FD",
+          "off": "000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4183EF9",
+          "on": "E9D2BC2F0290909090",
+          "off": "C4C17A108650020000",
+          "expected": "C4C17A108650020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x647FBF0",
+          "on": "C4C17A108650020000C5FA58C0E94046D0FD",
+          "off": "000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4184239",
+          "on": "E9B2B92F0290909090",
+          "off": "C4C17A108650020000",
+          "expected": "C4C17A108650020000",
+          "absolute": false
+        },
+        {
+          "offset": "0x647FC10",
+          "on": "C4C17A108650020000C5FA58C0E90347D0FD",
+          "off": "000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x418431C",
+          "on": "E9EFB82F0290909090",
+          "off": "C4C17A108650020000",
+          "expected": "C4C17A108650020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Grappling Hook",
+      "description": "Increases the travel speed of the hook.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x43102ED",
+          "on": "C5FA1025CFFD6D02",
+          "off": "C5FA10A3A0060000",
+          "expected": "C5FA10A3A0060000",
+          "absolute": false
+        },
+        {
+          "offset": "0x43103E8",
+          "on": "C5FA1035D4FC6D02",
+          "off": "C5FA10B3A0060000",
+          "expected": "C5FA10B3A0060000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Money",
+      "description": "Sets an existing balance to 999999 when checked. Switch off after use.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x647FC40",
+          "on": "41BE3F420F004789742F10E9DD51E6FD",
+          "off": "00000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x42E4E28",
+          "on": "E913AE1902",
+          "off": "478B742F10",
+          "expected": "478B742F10",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Inventory Items",
+      "description": "Keeps stack counts when items are spent. Disable during story hand-ins.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42E3C20",
+          "on": "9090",
+          "off": "29D1",
+          "expected": "29D1",
+          "absolute": false
+        },
+        {
+          "offset": "0x42E3D4A",
+          "on": "9090",
+          "off": "29D1",
+          "expected": "29D1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Craft Without Materials",
+      "description": "Ignores material checks. Combine with Free Crafting.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x436DF60",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x436E1E0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x436ECB0",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Weapon Upgrades",
+      "description": "Upgrade weapons without spending the required materials.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x438CC6D",
+          "on": "909090909090",
+          "off": "0F8CB4030000",
+          "expected": "0F8CB4030000",
+          "absolute": false
+        },
+        {
+          "offset": "0x438CC97",
+          "on": "9090909090",
+          "off": "E8F4F7FFFF",
+          "expected": "E8F4F7FFFF",
+          "absolute": false
+        },
+        {
+          "offset": "0x438CF15",
+          "on": "909090909090",
+          "off": "0F8C0C010000",
+          "expected": "0F8C0C010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x438CF45",
+          "on": "9090909090",
+          "off": "E846F5FFFF",
+          "expected": "E846F5FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapon Upgrades",
+      "description": "Check weapon upgrades or re-equip a weapon, then switch off.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x647FCF0",
+          "on": "575652514150415150E872C4E6FD5841594158595A5E5FE914BCE6FD",
+          "off": "00000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4003A05",
+          "on": "E8E6C24702",
+          "off": "E8167F2E00",
+          "expected": "E8167F2E00",
+          "absolute": false
+        },
+        {
+          "offset": "0x647FD10",
+          "on": "575652514150415150E852C4E6FD5841594158595A5E5FE9F4BBE6FD",
+          "off": "00000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x42D440C",
+          "on": "E8FFB81A02",
+          "off": "E80F750100",
+          "expected": "E80F750100",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Give All Ability Mods",
+      "description": "Unlocks available suit mods without equipping them. Open the mods menu, then switch off.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x647FDB0",
+          "on": "565152415050E80552CBFD5841585A595E85F60F84E75FCBFD400FB6C6E9D65FCBFD",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4135DA0",
+          "on": "E90BA03402909090",
+          "off": "85F6740C400FB6C6",
+          "expected": "85F6740C400FB6C6",
+          "absolute": false
+        },
+        {
+          "offset": "0x647FDE0",
+          "on": "565152415050E8D551CBFD5841585A595E85F60F84574FCBFD400FB6C6E9464FCBFD",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x4134D40",
+          "on": "E99BB03402909090",
+          "off": "85F6740C400FB6C6",
+          "expected": "85F6740C400FB6C6",
+          "absolute": false
+        },
+        {
+          "offset": "0x647FE10",
+          "on": "575652514150415150E8A251CBFD5841594158595A5E5FE9145ACBFD",
+          "off": "00000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "0x3F8567B",
+          "on": "E890A74F02",
+          "off": "E8C0011B00",
+          "expected": "E8C0011B00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Zero Mod Energy Consumption",
+      "description": "Equip suit mods for free with full energy available.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4135DD0",
+          "on": "C5F857C0C390",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        },
+        {
+          "offset": "0x4135340",
+          "on": "C5F857C0C390",
+          "off": "554889E54157",
+          "expected": "554889E54157",
+          "absolute": false
+        },
+        {
+          "offset": "0x413406A",
+          "on": "9090",
+          "off": "776F",
+          "expected": "776F",
+          "absolute": false
+        },
+        {
+          "offset": "0x4135C90",
+          "on": "F30F1087DC000000F30F5F87E0000000C39090909090",
+          "off": "554889E553504889FBE832010000C5FA108BDC000000",
+          "expected": "554889E553504889FBE832010000C5FA108BDC000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Change Mods Anywhere",
+      "description": "Activate or deactivate unlocked suit mods anywhere.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4136040",
+          "on": "B001C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        },
+        {
+          "offset": "0x4135FE8",
+          "on": "EB15",
+          "off": "7415",
+          "expected": "7415",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Scanning",
+      "description": "Completes active scans immediately.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4321EED",
+          "on": "C5F828C89090909090",
+          "off": "C4C269A9899C040000",
+          "expected": "C4C269A9899C040000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Extended Scanner Range",
+      "description": "Extends scanner reach. Toggle the scanner to refresh.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x4319EF8",
+          "on": "C5FA1005C4616D02",
+          "off": "C5FA108388120000",
+          "expected": "C5FA108388120000",
+          "absolute": false
+        },
+        {
+          "offset": "0x431A7D7",
+          "on": "C5FA1005E5586D02",
+          "off": "C5FA108388120000",
+          "expected": "C5FA108388120000",
+          "absolute": false
+        },
+        {
+          "offset": "0x431EB39",
+          "on": "C5FA100583156D0290",
+          "off": "C4C17A108688120000",
+          "expected": "C4C17A108688120000",
+          "absolute": false
+        },
+        {
+          "offset": "0x431C6B4",
+          "on": "C5FA1005083A6D02",
+          "off": "C5FA108788120000",
+          "expected": "C5FA108788120000",
+          "absolute": false
+        },
+        {
+          "offset": "0x431C3E3",
+          "on": "C5FA100DD93C6D02",
+          "off": "C5FA108B88120000",
+          "expected": "C5FA108B88120000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Auto Scan",
+      "description": "Scans automatically while the scanner is active without holding R2.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x41B0B62",
+          "on": "4585FF",
+          "off": "4185C7",
+          "expected": "4185C7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Run With Scanner",
+      "description": "Run at normal speed while using the scanner.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x41B0D9F",
+          "on": "9090909090",
+          "off": "E8CC23F7FF",
+          "expected": "E8CC23F7FF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Auto Hack",
+      "description": "Automatically opens compatible hackable locks.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42DE646",
+          "on": "9090",
+          "off": "751C",
+          "expected": "751C",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DE733",
+          "on": "9090",
+          "off": "7506",
+          "expected": "7506",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DE897",
+          "on": "90909090",
+          "off": "440F44F8",
+          "expected": "440F44F8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Keys Required",
+      "description": "Open locks without the required key. Skipping story events may affect progress.",
+      "type": "checkbox",
+      "module_name": "eboot.bin",
+      "memory": [
+        {
+          "offset": "0x42DE49F",
+          "on": "B801000000",
+          "off": "E83C26E4FF",
+          "expected": "E83C26E4FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DE58F",
+          "on": "E9B40000009090",
+          "off": "4C8DB330010000",
+          "expected": "4C8DB330010000",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DE720",
+          "on": "B801000000",
+          "off": "E8BB23E4FF",
+          "expected": "E8BB23E4FF",
+          "absolute": false
+        },
+        {
+          "offset": "0x42DE83A",
+          "on": "B801000000",
+          "off": "E8A122E4FF",
+          "expected": "E8A122E4FF",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}
