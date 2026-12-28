@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-28 | UPDATE | PPSA04021 | 05.000.600 | [The Witcher 3: Wild Hunt - Remastered](https://hencheats.vercel.app/game/PPSA04021/05.000.600) |
 | 2026-12-28 | ADDED | PPSA04021 | 05.000.600 | [The Witcher 3: Wild Hunt - Remastered](https://hencheats.vercel.app/game/PPSA04021/05.000.600) |
 | 2026-12-28 | ADDED | PPSA34569 | 01.001.000 | [Rayman Origins: Enhanced Edition](https://hencheats.vercel.app/game/PPSA34569/01.001.000) |
 | 2026-12-27 | ADDED | CUSA18779 | 01.29 | [Minecraft Dungeons](https://hencheats.vercel.app/game/CUSA18779/01.29) |
