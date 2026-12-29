@@ -1,0 +1,68 @@
+{
+  "name": "Dave The Diver",
+  "id": "PPSA19115",
+  "version": "01.041.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Ammo",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x16FC688",
+          "on": "9090",
+          "off": "FFC8"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Oxygen",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x17177B6",
+          "on": "C5F057C9",
+          "off": "C5F057CA"
+        }
+      ]
+    },
+    {
+      "name": "No Weight Added",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x1A9BAC7",
+          "on": "C5F057C990909090",
+          "off": "C5FA588D60FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Damage Taken",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x669646",
+          "on": "9090909090909090",
+          "off": "C5FA5C850CFFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Artisan's Flame",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "0x1D795E0",
+          "on": "909090",
+          "off": "2B503C"
+        }
+      ]
+    }
+  ]
+}

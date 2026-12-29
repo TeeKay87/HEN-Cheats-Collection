@@ -1,0 +1,25 @@
+{
+  "name": "Atlas Fallen: Reign of Sand",
+  "id": "PPSA03388",
+  "version": "01.005.400",
+  "process": "eboot.bin",
+  "credits": [
+    "ToKaMaK0 / Codex"
+  ],
+  "mods": [
+    {
+      "name": "Boost Small Tribute Gains / Больше дани за малые награды",
+      "hint": "Classic 118886 solo only. Enable before a small Tribute reward (1-255), then turn off. Avoid trading and large rewards. / Только Classic 118886, одиночная игра. Включите перед малой наградой (1–255 дани), затем отключите. Не используйте при торговле и крупных наградах.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "0x2CE33FE",
+          "on": "6A104158B527",
+          "off": "41B810000000",
+          "section": 0,
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

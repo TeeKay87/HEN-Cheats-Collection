@@ -122,6 +122,12 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-29 | ADDED | PPSA31246 | 01.310.001 | [Resident Evil Requiem](https://hencheats.vercel.app/game/PPSA31246/01.310.001) |
+| 2026-12-29 | ADDED | PPSA01288 | 01.014.000 | [Sackboy: A Big Adventure](https://hencheats.vercel.app/game/PPSA01288/01.014.000) |
+| 2026-12-29 | ADDED | PPSA19115 | 01.041.000 | [Dave The Diver](https://hencheats.vercel.app/game/PPSA19115/01.041.000) |
+| 2026-12-29 | ADDED | PPSA28038 | 17.661.003 | [Halo: Campaign Evolved](https://hencheats.vercel.app/game/PPSA28038/17.661.003) |
+| 2026-12-29 | ADDED | PPSA38500 | 01.003.002 | [Grand Theft Auto VI](https://hencheats.vercel.app/game/PPSA38500/01.003.002) |
+| 2026-12-29 | UPDATE | PPSA03388 | 01.005.400 | [Atlas Fallen: Reign of Sand](https://hencheats.vercel.app/game/PPSA03388/01.005.400) |
 | 2026-12-28 | UPDATE | PPSA04021 | 05.000.600 | [The Witcher 3: Wild Hunt - Remastered](https://hencheats.vercel.app/game/PPSA04021/05.000.600) |
 | 2026-12-28 | ADDED | PPSA04021 | 05.000.600 | [The Witcher 3: Wild Hunt - Remastered](https://hencheats.vercel.app/game/PPSA04021/05.000.600) |
 | 2026-12-28 | ADDED | PPSA34569 | 01.001.000 | [Rayman Origins: Enhanced Edition](https://hencheats.vercel.app/game/PPSA34569/01.001.000) |

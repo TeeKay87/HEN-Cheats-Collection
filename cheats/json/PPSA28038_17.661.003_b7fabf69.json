@@ -1,0 +1,66 @@
+{
+  "name": "Halo: Campaign Evolved",
+  "id": "PPSA28038",
+  "version": "17.661.003",
+  "process": "eboot.bin",
+  "credits": [
+    "TrustDevil"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Clip Ammo",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8DCDBC",
+          "on": "9090909090",
+          "off": "664529650A"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Plasma Battery",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8DBDA7",
+          "on": "C5F857C090",
+          "off": "C5FA5845C8"
+        }
+      ]
+    },
+    {
+      "name": "No Plasma Overheat",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8DD4E0",
+          "on": "C5F857C090909090",
+          "off": "C5FA5883D0010000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Grenades",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "953B28",
+          "on": "9090",
+          "off": "FEC9"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "9623EB",
+          "on": "4531F685F6783F488B09488B55C0488B4950488B4CD1106BC618663B8174010000732380B98E00000000750983B9BC010000FF7511440FB7B1760100004901CE4901C6909090",
+          "off": "85F6783F488B09488B55C089F04531F6488D0440488B4950488B4CD1100FB791760100004801CA0FB78974010000488D04C269C9ABAA0000C1E91439CE4C0F42F0EB034531F6"
+        }
+      ]
+    }
+  ]
+}
