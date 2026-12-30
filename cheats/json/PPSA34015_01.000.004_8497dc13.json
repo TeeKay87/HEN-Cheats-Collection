@@ -1,0 +1,28 @@
+{
+  "name": "EA Sports FC 27",
+  "id": "PPSA34015",
+  "version": "01.000.004",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "60fps menus & cutscenes",
+      "type": "checkbox",
+      "hint": "60fps in main menu, cinematics and celebrations (dynamic resolution keeps it stable)",
+      "memory": [
+        {
+          "offset": "05E8493A",
+          "on": "EB14",
+          "off": "7514"
+        },
+        {
+          "offset": "05E84AE5",
+          "on": "E966FEFFFF90",
+          "off": "0F8451FEFFFF"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "by abdo lmlom"
+  ]
+}

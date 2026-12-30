@@ -122,6 +122,14 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-30 | ADDED | SLPM65692 | 01.00 | [Resident Evil Outbreak File #2](https://hencheats.vercel.app/game/SLPM65692/01.00) |
+| 2026-12-30 | UPDATE | CUSA04437 | 01.01 | [Resident Evil 5](https://hencheats.vercel.app/game/CUSA04437/01.01) |
+| 2026-12-30 | UPDATE | CUSA14204 | 17.00 | [EA Sports UFC 4](https://hencheats.vercel.app/game/CUSA14204/17.00) |
+| 2026-12-30 | UPDATE | CUSA14209 | 04.02 | [EA Sports UFC 4](https://hencheats.vercel.app/game/CUSA14209/04.02) |
+| 2026-12-30 | UPDATE | CUSA18723 | 01.24 | [Elden Ring](https://hencheats.vercel.app/game/CUSA18723/01.24) |
+| 2026-12-30 | ADDED | CUSA39420 | 01.11 | [Hollow Knight: Silksong](https://hencheats.vercel.app/game/CUSA39420/01.11) |
+| 2026-12-30 | ADDED | PPSA23566 | 01.005.000 | [EA Sports UFC 6](https://hencheats.vercel.app/game/PPSA23566/01.005.000) |
+| 2026-12-30 | ADDED | PPSA34015 | 01.000.004 | [EA Sports FC 27](https://hencheats.vercel.app/game/PPSA34015/01.000.004) |
 | 2026-12-29 | ADDED | PPSA31246 | 01.310.001 | [Resident Evil Requiem](https://hencheats.vercel.app/game/PPSA31246/01.310.001) |
 | 2026-12-29 | ADDED | PPSA01288 | 01.014.000 | [Sackboy: A Big Adventure](https://hencheats.vercel.app/game/PPSA01288/01.014.000) |
 | 2026-12-29 | ADDED | PPSA19115 | 01.041.000 | [Dave The Diver](https://hencheats.vercel.app/game/PPSA19115/01.041.000) |

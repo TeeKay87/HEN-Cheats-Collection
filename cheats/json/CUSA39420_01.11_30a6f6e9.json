@@ -1,0 +1,105 @@
+{
+  "name": "Hollow Knight: Silksong",
+  "id": "CUSA39420",
+  "version": "01.11",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Freeze Health",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8223EF7E",
+          "on": "909090",
+          "off": "4429E0"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Silk / Max Silk on hit",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8223F1FB",
+          "on": "909090",
+          "off": "4529F7"
+        },
+        {
+          "offset": "8223F171",
+          "on": "83C664",
+          "off": "4401F6"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Rosaries",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "853E3000",
+          "on": "8B8F8000000039C87606898780000000C3",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "8223F102",
+          "on": "E9F93E1A0390",
+          "off": "898780000000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Shell Shards",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8223F140",
+          "on": "909090909090",
+          "off": "29B7500A0000"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Tools usage",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "820464CC",
+          "on": "909090",
+          "off": "4801C6"
+        }
+      ]
+    },
+    {
+      "name": "One-Hit Kills",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8214367C",
+          "on": "31D290",
+          "off": "0F4DD1"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "No double jumps or glide possible",
+      "memory": [
+        {
+          "offset": "8203F1B8",
+          "on": "909090909090",
+          "off": "0F849D000000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}

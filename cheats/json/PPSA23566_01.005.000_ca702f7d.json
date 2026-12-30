@@ -1,0 +1,300 @@
+{
+  "name": "EA Sports UFC 6",
+  "id": "PPSA23566",
+  "version": "01.005.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "V2: Max Camp Fitness",
+      "description": "Experimental offline Career Mode only. Uses the game-configured maximum when camp fitness is updated. Enable inside an active camp and complete a fitness-changing activity. Tested against 01.005.000 executable bytes only.",
+      "memory": [
+        {
+          "offset": "05CBD8F1",
+          "on": "4489E390",
+          "off": "410F4DDC",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V2: Max Fight Hype",
+      "description": "Experimental offline Career Mode only. Sets the result of the fight hype update to 100. Enable separately in an active camp and perform a hype-changing activity. Tested against 01.005.000 executable bytes only.",
+      "memory": [
+        {
+          "offset": "05C42131",
+          "on": "41BE64000000909090",
+          "off": "4531F685C0440F49F1",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: Unlimited Weekly Points (Freeze Balance)",
+      "description": "Experimental; offline Career Mode only. Maintains the current weekly-points balance on the identified updater. Enable after a weekly refill, when enough points are available. Disable before advancing a week or accepting a fight; it also freezes weekly refills.",
+      "memory": [
+        {
+          "offset": "05C556BC",
+          "on": "8945A44531E490",
+          "off": "4189C4442B65A4",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: Refill Evolution Points to 999",
+      "description": "Experimental; offline Career Mode only. When the identified positive skill-points reward is processed, sets the resulting evolution-point balance to 999. Not an instant refill; disable after the reward if desired.",
+      "memory": [
+        {
+          "offset": "05C55F17",
+          "on": "41BFE703000090",
+          "off": "4403BD4CFFFFFF",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: Free Evolution Point Upgrades",
+      "description": "Experimental; offline Career Mode only. Suppresses balance deductions in two identified skill-purchase paths. Existing purchase prerequisite checks remain; other purchase paths may still charge.",
+      "memory": [
+        {
+          "offset": "05D4CD6D",
+          "on": "909090",
+          "off": "4129C5",
+          "section": "0"
+        },
+        {
+          "offset": "05D4D26A",
+          "on": "909090",
+          "off": "4129C4",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: No Career Cash Spending",
+      "description": "Experimental; offline Career Mode only. Suppresses subtraction in the identified career-money updater. Does not remove affordability checks or change normal cash rewards.",
+      "memory": [
+        {
+          "offset": "05C56981",
+          "on": "909090",
+          "off": "4529FD",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: No Training Longevity Loss",
+      "description": "Experimental; offline Career Mode only. Returns zero training longevity penalty for the identified actual update and its matching preview. Fight and age-related loss are not covered.",
+      "memory": [
+        {
+          "offset": "05C513A0",
+          "on": "31C0909090",
+          "off": "E83B4A2200",
+          "section": "0"
+        },
+        {
+          "offset": "05CD67FA",
+          "on": "31C0909090",
+          "off": "E8E1F51900",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V3: Zero Routine Training Injury Chance",
+      "description": "Experimental; offline Career Mode only. Returns zero from the identified training-injury chance getter used for activity previews and the activity injury roll. Sparring or fight injuries from other systems are not covered.",
+      "memory": [
+        {
+          "offset": "05D348D0",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V4: Max Career Fans (75 Million)",
+      "description": "Experimental; offline Career Mode only. Sets the fan update result to the built-in 75,000,000 upper bound. Enable before a fan-changing activity, then disable after the update. Large progression changes may be permanent in saves.",
+      "memory": [
+        {
+          "offset": "05CDABA6",
+          "on": "41BDC068780490909090",
+          "off": "41BD0A000000440F4DE8",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V4: Max Career Money (Game Cap)",
+      "description": "Experimental; offline Career Mode only. Sets the result of the career cash updater to the game-configured schema maximum. Trigger a cash-changing activity to update the saved balance. Exact cap depends on the game data. Disable afterward. Test separately from No Career Cash Spending.",
+      "memory": [
+        {
+          "offset": "05C56A05",
+          "on": "90909090",
+          "off": "410F4CDD",
+          "section": "0"
+        },
+        {
+          "offset": "05C56A10",
+          "on": "90909090",
+          "off": "410F4CDF",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V4: Fast Move Learning / Level Up",
+      "description": "Experimental; offline Career Mode only. Sets the current move XP result to its next-level threshold in the normal career progression routine. Trigger a qualifying XP award for the move; repeat as needed until level 5. Does not globally unlock unselected or unavailable moves.",
+      "memory": [
+        {
+          "offset": "05C95808",
+          "on": "4189C0",
+          "off": "4501F8",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V5: Max All 35 Attributes (One Upgrade)",
+      "description": "Experimental; offline Career Mode only. On the next normal attribute purchase, calls the native career attribute setter for each of the 35 mapped attributes with rating 100, then resumes the original selected-attribute update and cost tracking. Enable in the Evolution menu, purchase one available attribute, then disable. Reopen the menu or reload the save to refresh all ratings if necessary. Back up before use; this can persist changes. No console test has been performed.",
+      "memory": [
+        {
+          "offset": "05D4CD0A",
+          "on": "4531E44C89F74489E6BA64000000E8430EEEFF41FFC44183FC237CE741BC64000000",
+          "off": "4C89F7E8AE0DEEFF4C89E789C6E8946A12004C89F74489FE89C24189C4E8340EEEFF",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V6: Attempt Unlock All Learnable Moves (One Level Up)",
+      "description": "HIGHLY EXPERIMENTAL, offline Career only. Temporarily replaces the follow-up move-progression loop invoked on a normal career move level-up. Iterates the 193 non-reserved enum slots from the game move table; tries to create level 1 records through the native move setter for currently zero-level moves, only storing level 1 when the setter returns a record. Existing nonzero levels are preserved. Native game data may reject some moves; this is NOT console-tested or guaranteed to unlock every move. Back up the save. Enable only in camp before a normal move level-up, disable immediately afterward, then reopen moves or reload. Normal follow-up move progression is bypassed while enabled. Test alone; do not use online.",
+      "memory": [
+        {
+          "offset": "05C99570",
+          "on": "5341544883EC084889FB41BC010000004183FC0B74414283BCA32402000000753648C70424000000004889E74889DE4489E2B901000000E87478FFFF488B3C244885FF741242C784A32402000001000000488B07FF500841FFC44181FCC300000072AD488BBB90000000488DB3380C00008B93400C0000E8E4C911004883C408415C5BC3909090909090909090909090",
+          "off": "554889E54157415641554154534883EC68488B0528ED09044989FC31F6488B00488945D0488B7F28E84343A2FF498B742410418B542418488D7DC84889C14C8B0641FF9030010000488B75C84885F67420488B06488D7DC0BA59525241FF5030488B7DC84885FF7410488B07FF5008EB0848C745C0000000004531ED4C896588EB1866666666662E0F1F840000000000",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V6: Max Move Level on One XP Award",
+      "description": "Experimental, offline Career only. When a qualifying move XP award reaches the normal career move-level advancement routine, supplies each next-level threshold and uses the built-in level loop and level cap. Most such moves should reach level 5 in one award; special moves may have different rules. Does not unlock all moves by itself. Test alone; turn off after applying.",
+      "memory": [
+        {
+          "offset": "05C95872",
+          "on": "4589E79090",
+          "off": "4539E77C4D",
+          "section": "0"
+        },
+        {
+          "offset": "05C958BD",
+          "on": "4589E7EBBE",
+          "off": "4539E77DBE",
+          "section": "0"
+        },
+        {
+          "offset": "05C958E3",
+          "on": "9090",
+          "off": "7434",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V7: Unlimited Current Stamina (Human Fighter Only)",
+      "description": "Experimental offline Career or sparring only. Hooks the native fight stamina-state callback and writes the current Fighter_CurrentStamina property up to the current Fighter_MaxStamina cap for index 0 or 1 only if Fighter_IsUserControlled equals 1. Preserves opponent state, checks the cap and missing control/current properties, and retains the fatigue HUD calculation. Replenishes short-term stamina upon native stamina updates; does NOT freeze long-term maximum stamina or guarantee that the gameplay simulation accepts a write through this state accessor. Machine code and player/opponent behavior tested on a local mock, not on PS5. Enable only in an active offline fight or sparring session; disable before leaving.",
+      "memory": [
+        {
+          "offset": "06030170",
+          "on": "53415441564157554989FE89F34531FF83FB017718488B3DE4504205E8B90000004885C07407833801410F94C7488D3574E5410589DAE825590200C4C1797EC4488D354178420589DAE812590200C5F97EC5488B3D27D14105E87C00000031D24885C0741B8B104585FF74144181FC0000807F730B4439E273064489204489E2C5F96EC2C4C1796ECCC5F96ED5C5FA5EC1C5F25ECAC5E857D2C5EA5FC0C5EA5FC9C5FA10151B304B03C5FA5DC2C5F25DCAC5F2590D2F4C4B03C5FA59C1498B8E08010000488BB99001000089DE5D415F415E415C5BE946F6D1004885FF740B488B0789DEFFA0B800000031C0C3909090",
+          "off": "554889E5415741564154534883EC304C8D3D6AA8410589F34989FE89DA4D8DA7283D00004C89E6E834590200498DB708D000004C89F789DAC5F82945B0E81E5902004981C7002900004C89F789DAC5F82945C04C89FEE8055902004C89F74C89E689DAC5F82945D0E8F3580200C5F8284DD0C4E371214DB010C4E3792145C010C5F05EC0C5F057C9C5F05FC0C4E279180D2F304B03C5F828D0C5F8C2C901C5F0C6C950C5F950C1A8017508C5FA101511304B03C5FA100D2D4C4B03498B8E08010000A8027408C5FA16C0C5FA59C9488BB990010000C5F259C289DE4883C4305B415C415E415F5DE934F6D100CCCCCCCC",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V8: Unlimited Health (Human Fighter)",
+      "description": "Experimental offline Career fight or sparring only. Applies at native fight initialization and relevant state callbacks to Fighter_IsUserControlled index 0 or 1. Enable before entering the fight, with game paused when possible. Disabling restores executable instructions, but state settings may persist until fight reset. Local mock tested, not tested on console. Uses the game's Fighter_Disable_HealthLoss switch and disables flash KO, health KO and knockdown eligibility for the human fighter. Does not restore health already lost; start a fresh fight.",
+      "memory": [
+        {
+          "offset": "060AC914",
+          "on": "415441564989DC4531F6E86700000041FFC6E85F000000415E415C4889DF31F6E897CBFFFF4889DF48BE0000000001000000E885CBFFFFE9E70100004154415541564157554D89F44989FD89F54189F6E8210000004183F601E8180000004C89EF89EE488B07FF90B80000005D415F415E415D415CC3534183FE017766488B3DD8883A054885FF745A488B074489F6FF90B80000004885C074498338017544488D3D36183A05BA01000000E835000000488D3D2D103A05BA00000000E824000000488D3D44103A05BA00000000E813000000488D3D5B103A05BA00000000E8020000005BC353415541574883EC10891424488B1F4885DB7478488B034889DF4489F6FF90B80000004885C074648B0C243B08745D498B4424084885C074534C8B78104D85FF744A498B074C89FF31F6FF90B80000004885C074374C8B0B4889C64889DF4489F24889E141B80400000041FF5170498B074C89FF4889DE4489F24889E141B8040000004531C9FF90E00000004883C410415F415D5BC3909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "4C8BB3080100004C8BBB78010000488B3DAF083A05C5F857C0C5F057C94885FF7413488B0731F6FF90B8000000C5FA1008C5F857C0488B3D28903A054885FF7419488B0731F6C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015BA6843034C89FFC5F057C9E87A00F8FF4C8BBB78010000488B3D941C3A05C5F057C94885FF7419488B0731F6C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA59059A844303488B3DB38F3A05C5FA1145C8C5F857C04885FF7419488B0731F6C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA10153C6843034C89FFC5F057C9E8FCFFF7FFC5FA590D4C844303C5FA1045C84C89F7BE0100000031D2E8C0E6F7FF4C8BB3080100004C8BBB78010000488B3DA3073A05C5F057C94885FF7412488B07BE01000000FF90B8000000C5FA1008488B3D218F3A05C5F857C04885FF741C488B07BE01000000C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015AC6743034C89FFC5F057C9E86CFFF7FF4C8BBB78010000488B3D861B3A05C5F057C94885FF741C488B07BE01000000C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA590589834303488B3DA28E3A05C5FA1145C8C5F857C04885FF741C488B07BE01000000C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA1015286743034C89FFC5F057C9E8E8FEF7FFC5FA590D38834303C5FA1045C84C89F7BE01000000BA01000000E8A9E5F7FF",
+          "section": "0"
+        },
+        {
+          "offset": "060A94FE",
+          "on": "E84D34000090",
+          "off": "FF90B8000000",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V8: One-Hit Knockout (100x Damage)",
+      "description": "Experimental offline Career fight or sparring only. Applies at native fight initialization and relevant state callbacks to Fighter_IsUserControlled index 0 or 1. Enable before entering the fight, with game paused when possible. Disabling restores executable instructions, but state settings may persist until fight reset. Local mock tested, not tested on console. Sets the human fighter's native fight damage multiplier to 100.0. Intended to produce a knockout from one clean strike; damage caps, blocked strikes and other gameplay rules may prevent an immediate KO.",
+      "memory": [
+        {
+          "offset": "060ACB37",
+          "on": "415441564989DC4531F6E86700000041FFC6E85F000000415E415C4889DF31F6E814E1FFFF4889DF48BE0000000001000000E802E1FFFFE9DD0100004154415541564157554D89FC4989FD89F54189F6E8210000004183F601E8180000004C89EF89EE488B07FF90B80000005D415F415E415D415CC3534183FE017733488B3DB5863A054885FF7427488B074489F6FF90B80000004885C074168338017511488D3DE3953A05BA0000C842E8020000005BC353415541574883EC10891424488B1F4885DB7478488B034889DF4489F6FF90B80000004885C074648B0C243B08745D498B4424084885C074534C8B78104D85FF744A498B074C89FF31F6FF90B80000004885C074374C8B0B4889C64889DF4489F24889E141B80400000041FF5170498B074C89FF4889DE4489F24889E141B8040000004531C9FF90E00000004883C410415F415D5BC39090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "4C8BB3080100004C8BBB78010000488B3DB4063A05C5F057C94885FF740F488B0731F6FF90B8000000C5FA1008488B3DE58D3A05C5F857C04885FF7419488B0731F6C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA10159B6643034C89FFC5F057C9E85BFEF7FF4C8BBB78010000488B3D9D1A3A05C5F057C94885FF7419488B0731F6C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA59057B824303488B3D6C8D3A05C5FA1145C8C5F857C04885FF7419488B0731F6C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA10151D6643034C89FFC5F057C9E8DDFDF7FFC5FA590D2D824303C5FA1045C84C89F731F631D2E8A4E4F7FF4C8BB3080100004C8BBB78010000488B3DAF053A05C5F057C94885FF7412488B07BE01000000FF90B8000000C5FA1008488B3DDD8C3A05C5F857C04885FF741C488B07BE01000000C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015906543034C89FFC5F057C9E850FDF7FF4C8BBB78010000488B3D92193A05C5F057C94885FF741C488B07BE01000000C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA59056D814303488B3D5E8C3A05C5FA1145C8C5F857C04885FF741C488B07BE01000000C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA10150C6543034C89FFC5F057C9E8CCFCF7FFC5FA590D1C814303C5FA1045C84C89F7BA0100000031F6E890E3F7FF",
+          "section": "0"
+        },
+        {
+          "offset": "060AACD4",
+          "on": "E89A1E000090",
+          "off": "FF90B8000000",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V8: Unlimited Blocking (Arm Health Refill)",
+      "description": "Experimental offline Career fight or sparring only. Applies at native fight initialization and relevant state callbacks to Fighter_IsUserControlled index 0 or 1. Enable before entering the fight, with game paused when possible. Disabling restores executable instructions, but state settings may persist until fight reset. Local mock tested, not tested on console. Refills human fighter left and right arm health to their native maximum values during arm updates, and clears the block-broken flag. A separate internal block meter, if present, may still deplete.",
+      "memory": [
+        {
+          "offset": "060ACD50",
+          "on": "415441564989DC4531F6E86700000041FFC6E85F000000415E415C4889DF31F6E81BE6FFFF4889DF48BE0000000001000000E809E6FFFFE9E30100004154415541564157554D89FC4989FD89F54189F6E8210000004183F601E8180000004C89EF89EE488B07FF90B80000005D415F415E415D415CC3534183FE010F87A9000000488B3D98843A054885FF0F8499000000488B074489F6FF90B80000004885C00F8484000000833801757F488D3D8E823A05BA00000000E870000000488B3D65183A054885FF742B488B074489F6FF90B80000004885C0741A8B1085D2741481FA0000807F730C488D3DEA033A05E839000000488B3D7E183A054885FF742B488B074489F6FF90B80000004885C0741A8B1085D2741481FA0000807F730C488D3D03043A05E8020000005BC353415541574883EC10891424488B1F4885DB7478488B034889DF4489F6FF90B80000004885C074648B0C243B08745D498B4424084885C074534C8B78104D85FF744A498B074C89FF31F6FF90B80000004885C074374C8B0B4889C64889DF4489F24889E141B80400000041FF5170498B074C89FF4889DE4489F24889E141B8040000004531C9FF90E00000004883C410415F415D5BC3909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "4C8BB3080100004C8BBB78010000488B3DC3043A05C5F057C94885FF740F488B0731F6FF90B8000000C5FA1008488B3DF4593A05C5F857C04885FF7419488B0731F6C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015826443034C89FFC5F057C9E842FCF7FF4C8BBB78010000488B3DAC183A05C5F057C94885FF7419488B0731F6C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA590562804303488B3D7B593A05C5FA1145C8C5F857C04885FF7419488B0731F6C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA1015046443034C89FFC5F057C9E8C4FBF7FFC5FA590D14804303C5FA1045C84C89F7BE0400000031D2E888E2F7FF4C8BB3080100004C8BBB78010000488B3DBB033A05C5F057C94885FF7412488B07BE01000000FF90B8000000C5FA1008488B3DE9583A05C5F857C04885FF741C488B07BE01000000C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015746343034C89FFC5F057C9E834FBF7FF4C8BBB78010000488B3D9E173A05C5F057C94885FF741C488B07BE01000000C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA5905517F4303488B3D6A583A05C5FA1145C8C5F857C04885FF741C488B07BE01000000C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA1015F06243034C89FFC5F057C9E8B0FAF7FFC5FA590D007F4303C5FA1045C84C89F7BE04000000BA01000000E871E1F7FF",
+          "section": "0"
+        },
+        {
+          "offset": "060AB3D0",
+          "on": "E8B719000090",
+          "off": "FF90B8000000",
+          "section": "0"
+        },
+        {
+          "offset": "060AC500",
+          "on": "E88708000090",
+          "off": "FF90B8000000",
+          "section": "0"
+        }
+      ]
+    },
+    {
+      "name": "V8: Instant Submission (100x Apply Speed)",
+      "description": "Experimental offline Career fight or sparring only. Applies at native fight initialization and relevant state callbacks to Fighter_IsUserControlled index 0 or 1. Enable before entering the fight, with game paused when possible. Disabling restores executable instructions, but state settings may persist until fight reset. Local mock tested, not tested on console. Sets the human fighter's native submission application speed modifier to 100.0. Intended to greatly shorten submission completion; game caps and submission mechanics can still require successful input.",
+      "memory": [
+        {
+          "offset": "060ACF6F",
+          "on": "415441564989DC4531F6E86700000041FFC6E85F000000415E415C4889DF31F6E84CE5FFFF4889DF48BE0000000001000000E83AE5FFFFE9E30100004154415541564157554D89F44989FD89F54189F6E8210000004183F601E8180000004C89EF89EE488B07FF90B80000005D415F415E415D415CC3534183FE017733488B3D7D823A054885FF7427488B074489F6FF90B80000004885C074168338017511488D3DEB4C3A05BA0000C842E8020000005BC353415541574883EC10891424488B1F4885DB7478488B034889DF4489F6FF90B80000004885C074648B0C243B08745D498B4424084885C074534C8B78104D85FF744A498B074C89FF31F6FF90B80000004885C074374C8B0B4889C64889DF4489F24889E141B80400000041FF5170498B074C89FF4889DE4489F24889E141B8040000004531C9FF90E00000004883C410415F415D5BC39090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "4C8BB3080100004C8BBB78010000488B3DCC023A05C5F057C94885FF740F488B0731F6FF90B8000000C5FA1008488B3D4D213A05C5F857C04885FF7419488B0731F6C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015636243034C89FFC5F057C9E823FAF7FF4C8BBB78010000488B3DB5163A05C5F057C94885FF7419488B0731F6C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA5905437E4303488B3DD4203A05C5FA1145C8C5F857C04885FF7419488B0731F6C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA1015E56143034C89FFC5F057C9E8A5F9F7FFC5FA590DF57D4303C5FA1045C84C89F7BE0200000031D2E869E0F7FF4C8BB3080100004C8BBB78010000488B3DC4013A05C5F057C94885FF7412488B07BE01000000FF90B8000000C5FA1008488B3D42203A05C5F857C04885FF741C488B07BE01000000C5FA114DC8FF90B8000000C5FA104DC8C5FA1000C5F25EC0C5FA1015556143034C89FFC5F057C9E815F9F7FF4C8BBB78010000488B3DA7153A05C5F057C94885FF741C488B07BE01000000C5FA1145C8FF90B8000000C5FA1045C8C5FA1008C5FA5905327D4303488B3DC31F3A05C5FA1145C8C5F857C04885FF741C488B07BE01000000C5FA114DC4FF90B8000000C5FA104DC4C5FA1000C5F25EC0C5FA1015D16043034C89FFC5F057C9E891F8F7FFC5FA590DE17C4303C5FA1045C84C89F7BE02000000BA01000000E852DFF7FF",
+          "section": "0"
+        },
+        {
+          "offset": "060ADEFA",
+          "on": "E8ACF0FFFF90",
+          "off": "FF90B8000000",
+          "section": "0"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "V2 fitness and hype confirmed working by user on 01.005.000. V3 through V7 statically matched to supplied executable; V7 stamina also tested in a local mock callback for player-only refill and null/invalid guards. No console test of new combat cheat.",
+    "V8: Added four separate fighter-specific combat toggles using native state property getters/writers/commit routines from the matching 01.005.000 executable. Local mock validated initialization, both player slots, repeat writes, opponent preservation and selected invalid-property guards. Actual gameplay behavior has not been verified on PS5."
+  ]
+}
