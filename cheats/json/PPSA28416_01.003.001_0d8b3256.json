@@ -1,0 +1,249 @@
+{
+  "name": "Star Wars: Galactic Racer",
+  "id": "PPSA28416",
+  "version": "01.003.001",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Invincible Ship",
+      "description": "Ship never takes damage; infinite boost, always-ready abilities, max default health.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "19FAA93",
+          "absolute": false,
+          "on": "00",
+          "off": "01",
+          "expected": "01"
+        },
+        {
+          "offset": "4FE98FD",
+          "absolute": false,
+          "on": "C60201",
+          "off": "44883A",
+          "expected": "44883A"
+        },
+        {
+          "offset": "508A3F2",
+          "absolute": false,
+          "on": "64000000",
+          "off": "FFFFFFFF",
+          "expected": "FFFFFFFF"
+        },
+        {
+          "offset": "508A44E",
+          "absolute": false,
+          "on": "B001",
+          "off": "31C0",
+          "expected": "31C0"
+        },
+        {
+          "offset": "51FDF2A",
+          "absolute": false,
+          "on": "C60201",
+          "off": "45882F",
+          "expected": "45882F"
+        },
+        {
+          "offset": "52628C6",
+          "absolute": false,
+          "on": "C60201",
+          "off": "C60200",
+          "expected": "C60200"
+        }
+      ]
+    },
+    {
+      "name": "Max Tuning Tokens (999)",
+      "description": "Tuning Tokens fixed at 999 for vehicle purchases, stat upgrades, and resets. Kit Tokens excluded.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "51C4400",
+          "absolute": false,
+          "on": "909090909090",
+          "off": "0F8C9A010000",
+          "expected": "0F8C9A010000"
+        },
+        {
+          "offset": "51C446D",
+          "absolute": false,
+          "on": "C7462CE7030000B8E7030000488B55B89090909090909090909090909090909090909090909090909090909090909090909090909090",
+          "off": "418B8ED80000008B462C85C90F883A010000488B55B829C889462C0F88340100004585E478104401E0B9E703000039C80F4DC189462C",
+          "expected": "418B8ED80000008B462C85C90F883A010000488B55B829C889462C0F88340100004585E478104401E0B9E703000039C80F4DC189462C"
+        },
+        {
+          "offset": "51C4665",
+          "absolute": false,
+          "on": "41BDE7030000B8E703000090909090909090909090",
+          "off": "448B692C4489E84429E00F8C9B0000004585E47803",
+          "expected": "448B692C4489E84429E00F8C9B0000004585E47803"
+        },
+        {
+          "offset": "51C4716",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F9DC0",
+          "expected": "0F9DC0"
+        },
+        {
+          "offset": "51C4960",
+          "absolute": false,
+          "on": "909090909090909090909090",
+          "off": "39C80F8FCAFEFFFF85C07812",
+          "expected": "39C80F8FCAFEFFFF85C07812"
+        },
+        {
+          "offset": "51C496C",
+          "absolute": false,
+          "on": "488B9530FFFFFFC7422CE703000090909090",
+          "off": "488B9530FFFFFF29C1894A2C0F88B8020000",
+          "expected": "488B9530FFFFFF29C1894A2C0F88B8020000"
+        },
+        {
+          "offset": "51C4EE2",
+          "absolute": false,
+          "on": "B8E7030000",
+          "off": "418B44242C",
+          "expected": "418B44242C"
+        },
+        {
+          "offset": "529072C",
+          "absolute": false,
+          "on": "B9E7030000909090909090",
+          "off": "8B482C4401E139D10F4DCA",
+          "expected": "8B482C4401E139D10F4DCA"
+        }
+      ]
+    },
+    {
+      "name": "Max Credits (999999)",
+      "description": "Credits fixed at 999999; all purchases and spending always succeed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "500566C",
+          "absolute": false,
+          "on": "B83F420F0090",
+          "off": "8B804C010000",
+          "expected": "8B804C010000"
+        },
+        {
+          "offset": "500568A",
+          "absolute": false,
+          "on": "B83F420F0090",
+          "off": "8B804C010000",
+          "expected": "8B804C010000"
+        },
+        {
+          "offset": "500737B",
+          "absolute": false,
+          "on": "EB04",
+          "off": "7E04",
+          "expected": "7E04"
+        },
+        {
+          "offset": "527D2BF",
+          "absolute": false,
+          "on": "B83F420F0090",
+          "off": "8B834C010000",
+          "expected": "8B834C010000"
+        },
+        {
+          "offset": "527D37A",
+          "absolute": false,
+          "on": "B83F420F009090",
+          "off": "4429B34C010000",
+          "expected": "4429B34C010000"
+        },
+        {
+          "offset": "527D381",
+          "absolute": false,
+          "on": "89834C01000090",
+          "off": "488B0DE8D72103",
+          "expected": "488B0DE8D72103"
+        },
+        {
+          "offset": "527D388",
+          "absolute": false,
+          "on": "4883C4385B415C415D415E415F5DC390",
+          "off": "488B01483B45D075174883C4385B415C",
+          "expected": "488B01483B45D075174883C4385B415C"
+        },
+        {
+          "offset": "527D49E",
+          "absolute": false,
+          "on": "B83F420F0090",
+          "off": "8B874C010000",
+          "expected": "8B874C010000"
+        },
+        {
+          "offset": "527D4AC",
+          "absolute": false,
+          "on": "9090",
+          "off": "29D8",
+          "expected": "29D8"
+        },
+        {
+          "offset": "527DA40",
+          "absolute": false,
+          "on": "B83F420F0090",
+          "off": "8B874C010000",
+          "expected": "8B874C010000"
+        },
+        {
+          "offset": "527DA4E",
+          "absolute": false,
+          "on": "9090",
+          "off": "29D8",
+          "expected": "29D8"
+        },
+        {
+          "offset": "528C47B",
+          "absolute": false,
+          "on": "B8FFFFFF7F90",
+          "off": "8B874C010000",
+          "expected": "8B874C010000"
+        },
+        {
+          "offset": "528C4C8",
+          "absolute": false,
+          "on": "B8FFFFFF7F9090",
+          "off": "418B864C010000",
+          "expected": "418B864C010000"
+        }
+      ]
+    },
+    {
+      "name": "Free Upgrades (Cost 0)",
+      "description": "All upgrade cost calculators return 0. Optional.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "528CC6A",
+          "absolute": false,
+          "on": "31C0C3909090",
+          "off": "8B8FE8020000",
+          "expected": "8B8FE8020000"
+        },
+        {
+          "offset": "528CEC0",
+          "absolute": false,
+          "on": "31C0C3909090",
+          "off": "8B8FE8020000",
+          "expected": "8B8FE8020000"
+        },
+        {
+          "offset": "528D128",
+          "absolute": false,
+          "on": "31C0C3909090",
+          "off": "8B8FE8020000",
+          "expected": "8B8FE8020000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "zer0day"
+  ]
+}

@@ -122,6 +122,10 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-31 | ADDED | PPSA16387 | 01.041.000 | [Hitman: World of Assassination](https://hencheats.vercel.app/game/PPSA16387/01.041.000) |
+| 2026-12-31 | ADDED | PPSA25286 | 01.000.828 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.000.828) |
+| 2026-12-31 | ADDED | PPSA25286 | 01.001.000 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.001.000) |
+| 2026-12-31 | ADDED | PPSA28416 | 01.003.001 | [Star Wars: Galactic Racer](https://hencheats.vercel.app/game/PPSA28416/01.003.001) |
 | 2026-12-31 | ADDED | CUSA03887 | 01.07 | [Broforce](https://hencheats.vercel.app/game/CUSA03887/01.07) |
 | 2026-12-31 | ADDED | PPSA23805 | 01.000.001 | [MACROSS -Shooting Insight-](https://hencheats.vercel.app/game/PPSA23805/01.000.001) |
 | 2026-12-31 | ADDED | PPSA24096 | 01.015.000 | [Cronos: The New Dawn](https://hencheats.vercel.app/game/PPSA24096/01.015.000) |
