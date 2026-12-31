@@ -1,0 +1,2175 @@
+{
+  "name": "Yet Another Zombie Survivors",
+  "id": "PPSA24488",
+  "version": "01.011.000",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "Master Code",
+      "description": "Enable first for -- cheats. Turn those off before disabling this.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555FF00",
+          "on": "01",
+          "off": "00",
+          "absolute": false
+        },
+        {
+          "offset": "B3FB40",
+          "on": "534889FBE81C0000008B431883F84E7312488D0DA8D8A104833CC1007405C5FA5F04C15BC3554889E5415653E926ABC3FF",
+          "off": "534889FBE81C0000008B431883F84E7312488D0DA8D8A104833CC1007405C5FA5F04C15BC3554889E5415653E926ABC3FF",
+          "absolute": false
+        },
+        {
+          "offset": "B3FBA0",
+          "on": "5389F3E81B00000083FB4E731489D8488D0D4AD8A104833CC1007405C5FA5F04C15BC3554889E541574156E98856A9FF",
+          "off": "5389F3E81B00000083FB4E731489D8488D0D4AD8A104833CC1007405C5FA5F04C15BC3554889E541574156E98856A9FF",
+          "absolute": false
+        },
+        {
+          "offset": "B3FBF0",
+          "on": "4889FB488B7F484885FF7465488B87A80000004885C07459488D0DF1DBA104833900740EC5FA1001C5FA5F4018C5FA11401883790800740FC5FA104108C5FA5F4024C5FA11402483791000740FC5FA104110C5FA5F402CC5FA11402C83791800740FC5FA104118C5FA5F4034C5FA114034E97C02DCFF",
+          "off": "4889FB488B7F484885FF7465488B87A80000004885C07459488D0DF1DBA104833900740EC5FA1001C5FA5F4018C5FA11401883790800740FC5FA104108C5FA5F4024C5FA11402483791000740FC5FA104110C5FA5F402CC5FA11402C83791800740FC5FA104118C5FA5F4034C5FA114034E97C02DCFF",
+          "absolute": false
+        },
+        {
+          "offset": "77A690",
+          "on": "E9AB543C00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "5D5250",
+          "on": "E94BA95600",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "8FFEDB",
+          "on": "E910FD2300",
+          "off": "4889FB488B",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "4F8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Max Health",
+      "description": "Raises squad health to at least 10,000. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D450",
+          "on": "00401C46",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Health Regeneration",
+      "description": "The squad quickly regains health all the time.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D420",
+          "on": "0000C842",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Life Steal",
+      "description": "Your attacks restore health.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D430",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D438",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Better Healing",
+      "description": "Healing restores five times as much health.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D418",
+          "on": "0000A040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Heavy Armor",
+      "description": "Greatly reduces the damage the squad takes.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D400",
+          "on": "00409C45",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Always Dodge",
+      "description": "Avoids almost every normal attack.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D410",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Always Dodge Projectiles",
+      "description": "Avoids enemy projectiles.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5D0",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--No Projectile Damage",
+      "description": "Enemy projectiles do no damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5D8",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Longer Invulnerability After Hit",
+      "description": "You stay protected longer after taking a hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D428",
+          "on": "00004040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Fast Movement",
+      "description": "The squad runs much faster.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D460",
+          "on": "00003443",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--No Slowdown",
+      "description": "Slowing areas no longer slow the squad down.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5A8",
+          "on": "0000A040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ WEAPONS - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "DE8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Weapon Damage x10",
+      "description": "Weapons deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4D8",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Rapid Fire",
+      "description": "Weapons fire about three times faster.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4E0",
+          "on": "00004040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Instant Reload",
+      "description": "Weapons reload almost instantly.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D650",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Fast Reload",
+      "description": "Weapons reload about four times faster. Not needed with Instant Reload.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4C0",
+          "on": "0000403F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Weapon Critical Hits",
+      "description": "Every weapon hit is a critical hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4C8",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Weapon Critical Damage x10",
+      "description": "Critical hits from weapons deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4D0",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Extra Projectiles",
+      "description": "Weapons fire three extra projectiles. Stays until the run ends.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D800",
+          "on": "00004040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Piercing Bullets",
+      "description": "Bullets pass through crowds of enemies. Stays until the run ends.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D810",
+          "on": "00004842",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Faster Bullets",
+      "description": "Bullets fly much faster. Stays until the run ends.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D818",
+          "on": "0000F041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Bigger Weapon Hits",
+      "description": "Swings and explosions cover a larger area. Stays until the run ends.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D808",
+          "on": "0000C03F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ ABILITIES - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "E98",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Ability Damage x10",
+      "description": "Abilities deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4A0",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Fast Ability Cooldown",
+      "description": "Abilities recharge about ten times faster.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D488",
+          "on": "6666663F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Instant Ability Chance",
+      "description": "Half of the time, an ability is ready again right away.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D658",
+          "on": "0000003F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Ability Critical Hits",
+      "description": "Every ability hit is a critical hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D490",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Ability Critical Damage x10",
+      "description": "Critical hits from abilities deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D498",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Ability Always Multicasts",
+      "description": "Abilities trigger an extra time when possible.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4B0",
+          "on": "0000803F",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Longer Abilities",
+      "description": "Abilities last about three times longer.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4A8",
+          "on": "00004040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Bigger Abilities",
+      "description": "Abilities cover a much larger area.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4B8",
+          "on": "00002040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ DAMAGE BONUSES - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "F38",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Regular Enemy Damage x10",
+      "description": "Deal ten times the damage to regular enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D530",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Elite Damage x10",
+      "description": "Deal ten times the damage to elite enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D520",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Boss Damage x10",
+      "description": "Deal ten times the damage to bosses.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D528",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Kinetic Damage x10",
+      "description": "Kinetic attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D510",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Slashing Damage x10",
+      "description": "Slashing attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D508",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Explosive Damage x10",
+      "description": "Explosive attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D518",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Fire Damage x10",
+      "description": "Fire attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4E8",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Ice Damage x10",
+      "description": "Ice attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4F8",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Electric Damage x10",
+      "description": "Electric attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D500",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Toxic Damage x10",
+      "description": "Toxic attacks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D4F0",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ XP AND MONEY - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "F68",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--XP x10",
+      "description": "Gain ten times more XP during a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D480",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Better XP Gems",
+      "description": "More valuable XP gems drop. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5E0",
+          "on": "0000A040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Money x10",
+      "description": "Gain ten times more money.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D458",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--More Specialization Points",
+      "description": "Earn five times more specialization points after a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5B8",
+          "on": "0000A040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ PICKUPS AND LUCK - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2B78",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Wide Pickup Range",
+      "description": "Pick up XP and items from much further away.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D448",
+          "on": "00002041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--High Luck",
+      "description": "Gives the squad very high luck. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D440",
+          "on": "00007A44",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Longer Powerups",
+      "description": "Powerups last five times longer.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5B0",
+          "on": "0000A040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--More Magnets",
+      "description": "Magnets appear twice as often.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D538",
+          "on": "00000040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--More Health Packs",
+      "description": "Health packs appear twice as often.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5C8",
+          "on": "00000040",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Big Health Packs",
+      "description": "Health packs restore at least 5,000 health.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5C0",
+          "on": "00409C45",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ UPGRADES - Requires MASTER CODE ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "3388",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Unlimited Rerolls",
+      "description": "Reroll your upgrade choices as often as you like.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D478",
+          "on": "0000C642",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Unlimited Banishes",
+      "description": "Remove unwanted upgrades as often as you like.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D468",
+          "on": "0000C642",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Unlimited Lockdowns",
+      "description": "Lock upgrade choices as often as you like.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D470",
+          "on": "0000C642",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--More Item Slots",
+      "description": "Carry at least 30 items.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D558",
+          "on": "0000F041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Max Hashtags",
+      "description": "Gives at least 15 of every hashtag. Takes effect at your next upgrade.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D5E8",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D5F0",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D5F8",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D600",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D608",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D610",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        },
+        {
+          "offset": "555D618",
+          "on": "00007041",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "--Max Friendship Bonus",
+      "description": "Gives the highest friendship bonus.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "555D668",
+          "on": "00007A43",
+          "off": "00000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ PLAYER ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "36E8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "description": "The squad takes no damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "61EBF0",
+          "on": "EBC9",
+          "off": "75C9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Cannot Die",
+      "description": "You still take damage, but it can never kill you. Not needed with God Mode.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "61F94F",
+          "on": "B0010F1F00",
+          "off": "E83C070000",
+          "absolute": false
+        },
+        {
+          "offset": "6217B8",
+          "on": "B0010F1F00",
+          "off": "E8D3E8FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Walk Through Obstacles",
+      "description": "Walk through objects on the map. The outer edge of the map still stops you.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "63AA00",
+          "on": "31C0C3",
+          "off": "554889",
+          "absolute": false
+        },
+        {
+          "offset": "63A3E0",
+          "on": "C390",
+          "off": "5548",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ COMBAT ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "4DF8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Regular and elite enemies die from any hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FD30",
+          "on": "41807E30007527498B46684885C0741E83B8B8000000037415488B40404885C0740C807848007506C4C15A5F6624C5F82845A0E93DECADFF",
+          "off": "41807E30007527498B46684885C0741E83B8B8000000037415488B40404885C0740C807848007506C4C15A5F6624C5F82845A0E93DECADFF",
+          "absolute": false
+        },
+        {
+          "offset": "61E9A0",
+          "on": "E98B135200",
+          "off": "C5F82845A0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill Bosses",
+      "description": "Bosses die from any hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FD90",
+          "on": "807F30007525488B47684885C0741C83B8B800000003740F488B40404885C0740A807848007404C5DA5FE0C5FA1165DCE9F4FBADFF",
+          "off": "807F30007525488B47684885C0741C83B8B800000003740F488B40404885C0740A807848007404C5DA5FE0C5FA1165DCE9F4FBADFF",
+          "absolute": false
+        },
+        {
+          "offset": "61F9B4",
+          "on": "E9D7035200",
+          "off": "C5FA1165DC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Weapons never run dry. Single-shot weapons still pause between shots.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FC90",
+          "on": "4989FE488B0731F6488B90E0010000FF90D80100004C89F7B80000C03FC5F96EC8C5F82EC17608C5FA1187C8000000C5FA1087C8000000E92702DCFF",
+          "off": "4989FE488B0731F6488B90E0010000FF90D80100004C89F7B80000C03FC5F96EC8C5F82EC17608C5FA1187C8000000C5FA1087C8000000E92702DCFF",
+          "absolute": false
+        },
+        {
+          "offset": "8FFEEB",
+          "on": "E9A0FD2300",
+          "off": "C5FA1087C8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Weapon Range",
+      "description": "The squad hits enemies from twice as far away.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FCF0",
+          "on": "C4C17A104520C5FA58C0E997EAAEFF909090",
+          "off": "C4C17A104520C5FA58C0E997EAAEFF909090",
+          "absolute": false
+        },
+        {
+          "offset": "62E790",
+          "on": "E95B155100",
+          "off": "C4C17A1045",
+          "absolute": false
+        },
+        {
+          "offset": "9282E0",
+          "on": "41B40190",
+          "off": "410F97C4",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Hashtag Effects",
+      "description": "Gives you the strongest bonus effects of every hashtag.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "61BEA0",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        },
+        {
+          "offset": "61BD40",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Synergies",
+      "description": "Turns on every ability synergy. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "79A7F0",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ STATUS EFFECTS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5518",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Burn",
+      "description": "Fire attacks always set enemies on fire.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "645E50",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Freeze",
+      "description": "Ice attacks always freeze enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "646BF0",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Poison",
+      "description": "Toxic attacks always poison enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "647570",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Shock",
+      "description": "Electric attacks always shock enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "646130",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Bleed",
+      "description": "Slashing attacks always make enemies bleed.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6458D0",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Injure",
+      "description": "Kinetic attacks always injure enemies and weaken their armor.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "645240",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741565350",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Trigger Explosive Effect",
+      "description": "Explosive attacks always renew burning, poison and other effects on enemies.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6467E0",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415741564154",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Longer Status Effects",
+      "description": "Burning, freezing and other effects last three times longer.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FFA0",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E94090B0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E94090B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "649000",
+          "on": "E99B6F4F00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "B3FFF0",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E99094B0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E99094B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "6494A0",
+          "on": "E94B6B4F00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "B40040",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E9A098B0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E9A098B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "649900",
+          "on": "E93B674F00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "B40090",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E9909DB0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E9909DB0FF",
+          "absolute": false
+        },
+        {
+          "offset": "649E40",
+          "on": "E94B624F00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "B400E0",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E950A3B0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E950A3B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "64A450",
+          "on": "E98B5C4F00",
+          "off": "554889E541",
+          "absolute": false
+        },
+        {
+          "offset": "B40130",
+          "on": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E920A6B0FF",
+          "off": "4883EC08E812000000B800004040C5F96EC8C5FA59C14883C408C3554889E54156E920A6B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "64A770",
+          "on": "E9BB594F00",
+          "off": "554889E541",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Status Damage x10",
+      "description": "Burning, poison and shocks deal ten times the damage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B40180",
+          "on": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E90090B0FF",
+          "off": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E90090B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "6491A0",
+          "on": "E9DB6F4F00",
+          "off": "554889E553",
+          "absolute": false
+        },
+        {
+          "offset": "B401D0",
+          "on": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9B098B0FF",
+          "off": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9B098B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "649AA0",
+          "on": "E92B674F00",
+          "off": "554889E553",
+          "absolute": false
+        },
+        {
+          "offset": "B40220",
+          "on": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9F09EB0FF",
+          "off": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9F09EB0FF",
+          "absolute": false
+        },
+        {
+          "offset": "64A130",
+          "on": "E9EB604F00",
+          "off": "554889E553",
+          "absolute": false
+        },
+        {
+          "offset": "B40270",
+          "on": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9D0A0B0FF",
+          "off": "4883EC08E812000000B800002041C5F96EC8C5FA59C14883C408C3554889E553E9D0A0B0FF",
+          "absolute": false
+        },
+        {
+          "offset": "64A360",
+          "on": "E90B5F4F00",
+          "off": "554889E553",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ ENEMIES ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5528",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Enemies",
+      "description": "Enemies stop moving and attacking.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "D7E929",
+          "on": "9090",
+          "off": "750C",
+          "absolute": false
+        },
+        {
+          "offset": "96AF40",
+          "on": "4531FF90",
+          "off": "410F94C7",
+          "absolute": false
+        },
+        {
+          "offset": "AB3F99",
+          "on": "31C090",
+          "off": "0F94C0",
+          "absolute": false
+        },
+        {
+          "offset": "D38AF9",
+          "on": "31C090",
+          "off": "0F94C0",
+          "absolute": false
+        },
+        {
+          "offset": "D45AD9",
+          "on": "31C090",
+          "off": "0F94C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slow Enemies",
+      "description": "Enemies that appear from now on move at half speed.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FDF0",
+          "on": "C5FA10831401000041B80000003FC4C1796EC8C5FA59C1E9D85BE2FF",
+          "off": "C5FA10831401000041B80000003FC4C1796EC8C5FA59C1E9D85BE2FF",
+          "absolute": false
+        },
+        {
+          "offset": "9659DC",
+          "on": "E90FA41D00",
+          "off": "C5FA108314",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No New Enemies",
+      "description": "No new enemies appear. Turn off if a run needs more enemies to continue.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5AD540",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Elite Enemies",
+      "description": "Stops elite enemies from appearing at random. Use one elite option.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5ADBA3",
+          "on": "30C090",
+          "off": "0F97C0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Only Elite Enemies",
+      "description": "Almost every new enemy is an elite. Use one elite option.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6095B0",
+          "on": "B800007A44C5F96EC0C3",
+          "off": "554889E54156534883EC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Horde Never Grows Stronger",
+      "description": "Stops the horde from getting tougher during a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5AF542",
+          "on": "EB0C",
+          "off": "7E0C",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Never Gain Health",
+      "description": "New enemies and bosses keep their starting health all run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6091B0",
+          "on": "B80000803FC5F96EC0C3",
+          "off": "554889E5415653803DDB",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Three Times More Enemies",
+      "description": "Enemies appear three times faster from the next wave. May slow the game down.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B402C0",
+          "on": "C4C17A104730C5FA58C8C5FA58C1E9ACE1A6FF",
+          "off": "C4C17A104730C5FA58C8C5FA58C1E9ACE1A6FF",
+          "absolute": false
+        },
+        {
+          "offset": "5AE479",
+          "on": "E9421E5900",
+          "off": "C4C17A1047",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ PICKUPS AND EVENTS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5538",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Collect Everything",
+      "description": "XP and pickups fly to you by themselves.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "8B6077",
+          "on": "9090",
+          "off": "7538",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Pickups Never Disappear",
+      "description": "Pickups stay on the ground until you take them.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "8B3A6A",
+          "on": "0F1F440000",
+          "off": "C5FA5C45A0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Faster Pickup Spawns",
+      "description": "Powerups, magnets, health packs and training tokens appear four times as often.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FE30",
+          "on": "B80000803EC5F96ED0C5F259CAC4C17A114E28E95A4DD8FF",
+          "off": "B80000803EC5F96ED0C5F259CAC4C17A114E28E95A4DD8FF",
+          "absolute": false
+        },
+        {
+          "offset": "8C4B9C",
+          "on": "E98FB22700",
+          "off": "C4C17A114E",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "More Chests, Rescues and Events",
+      "description": "Item chests, survivors and hashtag events appear four times as often.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FE70",
+          "on": "B800008040C5F96EC0C5FA5945DCC5FA1145DC488B43284885C0E9486AD8FF",
+          "off": "B800008040C5F96EC0C5FA5945DCC5FA1145DC488B43284885C0E9486AD8FF",
+          "absolute": false
+        },
+        {
+          "offset": "8C68D0",
+          "on": "E99B952700",
+          "off": "488B432848",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Rescue",
+      "description": "Survivors are rescued as soon as you step into the circle.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "8ADDBA",
+          "on": "EB17",
+          "off": "7717",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Event Start",
+      "description": "Hashtag events start as soon as you step into the circle.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6163A9",
+          "on": "EB17",
+          "off": "7717",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Event Time Limit",
+      "description": "Hashtag events only end when everything is collected.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "61596D",
+          "on": "9090",
+          "off": "7307",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Best Event Reward",
+      "description": "Hashtag events always give the biggest reward.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "83DDC5",
+          "on": "B80500000090",
+          "off": "8B808C000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ UPGRADES AND ITEMS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "55C8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Always Legendary Upgrades",
+      "description": "Level-up stat upgrades are always legendary.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "783A4C",
+          "on": "B802000000",
+          "off": "E85F84DA00",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "No Evolution Requirements",
+      "description": "Evolutions can appear without the upgrades they normally need.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "786B25",
+          "on": "90E9E4000000",
+          "off": "0F8EE4000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Token Training",
+      "description": "Every training token gives a training upgrade right away.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "8B7845",
+          "on": "90E946010000",
+          "off": "0F8D46010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Items in Chests",
+      "description": "Chests can also hold items you have not unlocked. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "671577",
+          "on": "660F1F440000",
+          "off": "0F8773FFFFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Abilities in Level-Ups",
+      "description": "Abilities you have not unlocked can also appear. Turn on before starting a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "671BF0",
+          "on": "C390",
+          "off": "5548",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Item Pool Bans",
+      "description": "Remove as many items as you like from the item pool. Leave a few in it.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "7EB288",
+          "on": "9090",
+          "off": "7E71",
+          "absolute": false
+        },
+        {
+          "offset": "7E8497",
+          "on": "EB63",
+          "off": "7E63",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ QUESTS AND RESULTS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "55D8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Quest Goals",
+      "description": "Completes the goals of your active quest during a run.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6F70BA",
+          "on": "B801000000",
+          "off": "E831F3FFFF",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Quests Cannot Fail",
+      "description": "Your active quest can no longer fail.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6F6D5C",
+          "on": "90E967020000",
+          "off": "0F8567020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Quests",
+      "description": "Start quests without meeting their requirements. May disrupt the story.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6FD892",
+          "on": "660F1F440000",
+          "off": "0F8486000000",
+          "absolute": false
+        },
+        {
+          "offset": "6FD8A2",
+          "on": "9090",
+          "off": "747A",
+          "absolute": false
+        },
+        {
+          "offset": "6FD919",
+          "on": "B30190",
+          "off": "80F301",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Survival Runs Always Won",
+      "description": "Dying in Endless, Infinite or One Hit mode counts as a win.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5B68A0",
+          "on": "B001C3",
+          "off": "C5FA10",
+          "absolute": false
+        },
+        {
+          "offset": "5BC610",
+          "on": "B001C3",
+          "off": "C5FA10",
+          "absolute": false
+        },
+        {
+          "offset": "5BCE20",
+          "on": "B001C3",
+          "off": "C5FA10",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ PROGRESSION AND UNLOCKS ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "56A8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Fast Rank Up",
+      "description": "Squad and character ranks need only a fifth of the XP.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FEB0",
+          "on": "4401F389D831D2B905000000F7F185C07502FFC0E9E32BBBFF",
+          "off": "4401F389D831D2B905000000F7F185C07502FFC0E9E32BBBFF",
+          "absolute": false
+        },
+        {
+          "offset": "6F2AA7",
+          "on": "E904D44400",
+          "off": "4401F389D8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Free Skill Tree Upgrades",
+      "description": "Skill tree upgrades cost nothing. What you buy is saved.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "882146",
+          "on": "41B60190",
+          "off": "410F9EC6",
+          "absolute": false
+        },
+        {
+          "offset": "791DA3",
+          "on": "0F1F4000",
+          "off": "C5FA5CC1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Open Whole Skill Tree",
+      "description": "Buy any skill tree upgrade, whatever your rank. What you buy is saved.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "790BA0",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        },
+        {
+          "offset": "7916A0",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Characters",
+      "description": "Play as any character while this is on.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "607406",
+          "on": "9090",
+          "off": "751F",
+          "absolute": false
+        },
+        {
+          "offset": "6039DD",
+          "on": "BA010000006690",
+          "off": "0FB692C1000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Maps",
+      "description": "Play any map while this is on.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6E4455",
+          "on": "EB1B",
+          "off": "751B",
+          "absolute": false
+        },
+        {
+          "offset": "6E4F50",
+          "on": "9090",
+          "off": "745D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Game Modes",
+      "description": "Play any game mode on the maps you have. Combine with All Maps.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "6E4FD6",
+          "on": "41B601E986020000",
+          "off": "4183FE060F878102",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Difficulties",
+      "description": "Choose any difficulty while this is on.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "7F23A2",
+          "on": "31F690",
+          "off": "0FB6F0",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Badge Slots",
+      "description": "Opens all four badge slots.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5C7BA0",
+          "on": "B804000000C3",
+          "off": "554889E54157",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Jukebox Songs",
+      "description": "Play every song in the jukebox.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "AA8080",
+          "on": "B001C3",
+          "off": "554889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Radio Broadcasts",
+      "description": "Hear every radio broadcast at the base, even those from later in the story.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "72514F",
+          "on": "9090",
+          "off": "7416",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "-----[ CAMERA AND DEVELOPER ]-----",
+      "description": "",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "5CB8",
+          "on": "CCCC",
+          "off": "CCCC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Zoomed Out Camera",
+      "description": "Shows more of the area around the squad.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B40300",
+          "on": "C5FA114934B80000C03FC5F96EC8C5F259412CC5FA11412CC5F2594130C5FA114130C5F2594134C5FA114134E9AD07ACFF",
+          "off": "C5FA114934B80000C03FC5F96EC8C5F259412CC5FA11412CC5F2594130C5FA114130C5F2594134C5FA114134E9AD07ACFF",
+          "absolute": false
+        },
+        {
+          "offset": "600AD9",
+          "on": "E922F85300",
+          "off": "C5FA114934",
+          "absolute": false
+        },
+        {
+          "offset": "B40360",
+          "on": "8941344889512CB80000C03FC5F96EC8C5F259412CC5FA11412CC5F2594130C5FA114130C5F2594134C5FA114134E9C005ACFF",
+          "off": "8941344889512CB80000C03FC5F96EC8C5F259412CC5FA11412CC5F2594130C5FA114130C5F2594134C5FA114134E9C005ACFF",
+          "absolute": false
+        },
+        {
+          "offset": "60094C",
+          "on": "E90FFA5300",
+          "off": "8941344889",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Developer Menu",
+      "description": "Opens a hidden menu with extra tools. Turn on in the main menu, then press R3. Avoid Unlock all progress, it resets your save. Close the menu before turning this off.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3FEF0",
+          "on": "4883C4085B5D53488B0DCA145E044885C97472F6C101756D488B89B80000004885C9746148833900745B31FFE8FFF6F1FF4885C0744F488378100074484889C3488B052954A1044885C074394889DF31F6FFD031FFE86633B1FF4885C07426C6404001488B0D8EFF5D04488B89B80000004889DF31F68039005B0F842094F2FFE9FBD5F2FF5BC3",
+          "off": "4883C4085B5D53488B0DCA145E044885C97472F6C101756D488B89B80000004885C9746148833900745B31FFE8FFF6F1FF4885C0744F488378100074484889C3488B052954A1044885C074394889DF31F6FFD031FFE86633B1FF4885C07426C6404001488B0D8EFF5D04488B89B80000004889DF31F68039005B0F842094F2FFE9FBD5F2FF5BC3",
+          "absolute": false
+        },
+        {
+          "offset": "598E3B",
+          "on": "E9B0705A00",
+          "off": "4883C4085B",
+          "absolute": false
+        },
+        {
+          "offset": "A6E723",
+          "on": "EB69",
+          "off": "7469",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}

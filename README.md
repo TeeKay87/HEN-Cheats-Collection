@@ -122,6 +122,10 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2026-12-31 | ADDED | CUSA03887 | 01.07 | [Broforce](https://hencheats.vercel.app/game/CUSA03887/01.07) |
+| 2026-12-31 | ADDED | PPSA23805 | 01.000.001 | [MACROSS -Shooting Insight-](https://hencheats.vercel.app/game/PPSA23805/01.000.001) |
+| 2026-12-31 | ADDED | PPSA24096 | 01.015.000 | [Cronos: The New Dawn](https://hencheats.vercel.app/game/PPSA24096/01.015.000) |
+| 2026-12-31 | ADDED | PPSA24488 | 01.011.000 | [Yet Another Zombie Survivors](https://hencheats.vercel.app/game/PPSA24488/01.011.000) |
 | 2026-12-30 | ADDED | SLPM65692 | 01.00 | [Resident Evil Outbreak File #2](https://hencheats.vercel.app/game/SLPM65692/01.00) |
 | 2026-12-30 | UPDATE | CUSA04437 | 01.01 | [Resident Evil 5](https://hencheats.vercel.app/game/CUSA04437/01.01) |
 | 2026-12-30 | UPDATE | CUSA14204 | 17.00 | [EA Sports UFC 4](https://hencheats.vercel.app/game/CUSA14204/17.00) |

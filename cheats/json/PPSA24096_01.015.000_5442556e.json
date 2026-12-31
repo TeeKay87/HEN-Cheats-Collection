@@ -1,0 +1,678 @@
+{
+  "name": "Cronos: The New Dawn",
+  "id": "PPSA24096",
+  "version": "01.015.000",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "Enemies and hazards cannot hurt you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6FC1500",
+          "absolute": false,
+          "on": "84C07513C5FA1045A4C5F82E0567EE56000F831CA5C1FDE994A4C1FD",
+          "off": "00000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4BDB9A8",
+          "absolute": false,
+          "on": "E9535B3E020F1F00",
+          "off": "84C00F8483000000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "description": "You still take hits, but your health never drops.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C35556",
+          "absolute": false,
+          "on": "C5F82E051AAE8F02",
+          "off": "C5F057C9C5F82EC1"
+        }
+      ]
+    },
+    {
+      "name": "Full Heal From Any Healing",
+      "description": "Any healing item fills your health completely.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C34B2C",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "C5FA5D4594"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Healing Items",
+      "description": "Healing items are never used up.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BFB9ED",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E8AE63FEFF"
+        }
+      ]
+    },
+    {
+      "name": "Instant Break Free",
+      "description": "Escape grabs with a single button press.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4DA4A3F",
+          "absolute": false,
+          "on": "C5FA5883A0000000",
+          "off": "C5FA58839C000000"
+        },
+        {
+          "offset": "4DA4A92",
+          "absolute": false,
+          "on": "C5FA5883A0000000",
+          "off": "C5FA58839C000000"
+        }
+      ]
+    },
+    {
+      "name": "No Self-Damage",
+      "description": "Your own explosions and fire do not hurt you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D42B4C",
+          "absolute": false,
+          "on": "C5F057C90F1F440000",
+          "off": "C4C172598F78030000"
+        }
+      ]
+    },
+    {
+      "name": "No Ability Cooldowns",
+      "description": "Special abilities can be used again right away.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3C06580",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x1.5",
+      "description": "Walk and run 50% faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C478B2",
+          "absolute": false,
+          "on": "C5FA59051A4F8F02",
+          "off": "C5FA5983D4130000"
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x2",
+      "description": "Walk and run twice as fast.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C4774D",
+          "absolute": false,
+          "on": "C5FA5905C3708E02",
+          "off": "C5FA5983D4130000"
+        }
+      ]
+    },
+    {
+      "name": "Teleport Distance x2",
+      "description": "The teleport in the Genesis story reaches twice as far.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4CD6910",
+          "absolute": false,
+          "on": "488B05C18AA104C5FA1000C5FA58C0C3",
+          "off": "554889E5488B05BD8AA104C5FA10005D"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Ammo",
+      "description": "Shoot without using ammo or fuel, and without reloading.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D3D929",
+          "absolute": false,
+          "on": "E96202000090",
+          "off": "0F8561020000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Reserve Ammo",
+      "description": "Reloading does not use up the ammo you carry.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D3EF41",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E85A2EEAFF"
+        },
+        {
+          "offset": "4D330B7",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E8E4ECEAFF"
+        }
+      ]
+    },
+    {
+      "name": "Magazine Size x5",
+      "description": "Weapons hold five times as many shots before you need to reload.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D3DDD1",
+          "absolute": false,
+          "on": "85C078036BC0050F1F00",
+          "off": "498B4D00483B4DD0750F"
+        }
+      ]
+    },
+    {
+      "name": "No Recoil",
+      "description": "Your aim stays steady when you shoot.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D492D1",
+          "absolute": false,
+          "on": "83A3080100000090",
+          "off": "C5FA118308010000"
+        }
+      ]
+    },
+    {
+      "name": "No Aim Sway",
+      "description": "Your weapon does not drift while you aim.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D40355",
+          "absolute": false,
+          "on": "C5F857C090",
+          "off": "C5FA5C4584"
+        },
+        {
+          "offset": "4D40353",
+          "absolute": false,
+          "on": "6690",
+          "off": "7405"
+        }
+      ]
+    },
+    {
+      "name": "Perfect Accuracy",
+      "description": "Shots go exactly where you aim.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D470A9",
+          "absolute": false,
+          "on": "C5F857C090",
+          "off": "E8A2FAFFFF"
+        },
+        {
+          "offset": "4D470BE",
+          "absolute": false,
+          "on": "C5FB118558FFFFFF",
+          "off": "C5FB118D58FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Fast Charged Shots",
+      "description": "Charged shots build up five times faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D515D0",
+          "absolute": false,
+          "on": "C5FA1005DCB77E02C3",
+          "off": "554889E54157415641"
+        }
+      ]
+    },
+    {
+      "name": "No Delay Between Shots",
+      "description": "Fire again without waiting after each shot.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D44F1C",
+          "absolute": false,
+          "on": "C5FA1005F07F7F020F1F00",
+          "off": "C5FA10458CC4C17A584648"
+        }
+      ]
+    },
+    {
+      "name": "Fast Reload, Firing and Healing",
+      "description": "Reloading, shooting and healing go twice as fast.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4B854D9",
+          "absolute": false,
+          "on": "7405E8F00152FB488B7D984885FF7405E8E20152FB807DD7000F8430FFFFFFC5FA104594C5FA58C090",
+          "off": "740AE8F00152FBC5FA104594488B7D984885FF740AE8DD0152FBC5FA104594807DD7000F8426FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Enemies die from a single hit.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C636D1",
+          "absolute": false,
+          "on": "C5FA1005F38C8D02",
+          "off": "C5FA108574FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Damage x3",
+      "description": "Your attacks do three times the damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6FC1580",
+          "absolute": false,
+          "on": "C5FA5905C4C05700C5FA118574FFFFFFE9DE1BCAFD",
+          "off": "000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4C6316B",
+          "absolute": false,
+          "on": "E910E435020F1F00",
+          "off": "C5FA118574FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Headshot Damage x6",
+      "description": "Headshots do about six times the damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D42C28",
+          "absolute": false,
+          "on": "C5FA1005F4B97E020F1F8000000000",
+          "off": "807DD700C5F857C07405C5FA104594"
+        }
+      ]
+    },
+    {
+      "name": "Always Critical Hits",
+      "description": "Every shot is a critical hit with double damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D43130",
+          "absolute": false,
+          "on": "C5FA1005D8917F02C3",
+          "off": "554889E54157415641"
+        }
+      ]
+    },
+    {
+      "name": "Melee Damage x10",
+      "description": "Punches and stomps do ten times the damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4D1F3F5",
+          "absolute": false,
+          "on": "C5FA100503F28002",
+          "off": "C5FA100513CF8102"
+        }
+      ]
+    },
+    {
+      "name": "Always Stagger Enemies",
+      "description": "Every hit makes enemies stumble.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C639D4",
+          "absolute": false,
+          "on": "C5FA1005F0898D02",
+          "off": "C5FA1085E0FCFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Slow Enemies",
+      "description": "Enemies move at half speed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6FC1600",
+          "absolute": false,
+          "on": "C5FA590520B55700C5FA11859CF8FFFFE91E9DB5FD",
+          "off": "000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4B1B32B",
+          "absolute": false,
+          "on": "E9D0624A020F1F00",
+          "off": "C5FA11859CF8FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Can't Move",
+      "description": "Enemies stay where they are.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4B1B310",
+          "absolute": false,
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "Passive Enemies",
+      "description": "Enemies hold back and rarely attack.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4B4A710",
+          "absolute": false,
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Can't Merge",
+      "description": "Enemies cannot absorb dead bodies to grow stronger.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4B065D0",
+          "absolute": false,
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Bigger Pickups x5",
+      "description": "Ammo and resources you find in piles give five times as much.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6FC1680",
+          "absolute": false,
+          "on": "8B93600300004889C783FA017E0B81FAE80300007D038D1492E9B9EAD4FD",
+          "off": "000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4D1014E",
+          "absolute": false,
+          "on": "E92D152B020F1F4000",
+          "off": "8B93600300004889C7"
+        }
+      ]
+    },
+    {
+      "name": "Energy Pickup x10",
+      "description": "Energy you pick up is worth ten times as much.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE03ED",
+          "absolute": false,
+          "on": "8D04DBEB18",
+          "off": "C5F22AC3C5"
+        }
+      ]
+    },
+    {
+      "name": "Max Resources 9999",
+      "description": "Carry up to 9999 of each crafting resource.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE1507",
+          "absolute": false,
+          "on": "B80F270000807DD7000F45D80F1F840000000000",
+          "off": "C5F22AC3C5FA584594807DD700C5FA2CC00F45D8"
+        }
+      ]
+    },
+    {
+      "name": "Max Item Stacks 999",
+      "description": "Carry up to 999 of the same item in one slot.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE06FA",
+          "absolute": false,
+          "on": "B8E703000090",
+          "off": "8B86D0000000"
+        }
+      ]
+    },
+    {
+      "name": "12 Inventory Slots",
+      "description": "Gives you 12 inventory slots from the start.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE028F",
+          "absolute": false,
+          "on": "B80C0000000F1F00",
+          "off": "B8060000000F45C1"
+        }
+      ]
+    },
+    {
+      "name": "Keep Keys and Tools",
+      "description": "Keys and tools are not used up when you use them.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4CE6887",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E814B5EFFF"
+        },
+        {
+          "offset": "4CE6976",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E825B4EFFF"
+        }
+      ]
+    },
+    {
+      "name": "No Essence Limit",
+      "description": "Collect new Essences without giving up old ones.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4A4BB50",
+          "absolute": false,
+          "on": "C60200",
+          "off": "0F9D02"
+        }
+      ]
+    },
+    {
+      "name": "Free Crafting",
+      "description": "Craft without using any resources.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE1B51",
+          "absolute": false,
+          "on": "660F1F440000",
+          "off": "0F8C49010000"
+        },
+        {
+          "offset": "4C03A34",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E867E3FDFF"
+        },
+        {
+          "offset": "4DD6D72",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E829B0E0FF"
+        },
+        {
+          "offset": "4DF7069",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E832ADDEFF"
+        },
+        {
+          "offset": "4DFBEC7",
+          "absolute": false,
+          "on": "B00190",
+          "off": "0F9DC0"
+        }
+      ]
+    },
+    {
+      "name": "Free Upgrades",
+      "description": "Upgrade weapons and your suit without paying.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4E4317C",
+          "absolute": false,
+          "on": "31C090",
+          "off": "0F9CC0"
+        },
+        {
+          "offset": "4E3CB45",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E85652DAFF"
+        },
+        {
+          "offset": "4E40625",
+          "absolute": false,
+          "on": "EB53",
+          "off": "7D53"
+        },
+        {
+          "offset": "4E406DA",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E8C116DAFF"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Upgrade Tiers",
+      "description": "Buy upgrades that normally open later in the story.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4BE8690",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Free Store Purchases",
+      "description": "Buy everything in the store without paying.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4E3A549",
+          "absolute": false,
+          "on": "660F1F440000",
+          "off": "0F8C4BFFFFFF"
+        },
+        {
+          "offset": "4E3A5CC",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E8CF77DAFF"
+        },
+        {
+          "offset": "4BE6390",
+          "absolute": false,
+          "on": "B863000000EB0A",
+          "off": "89C131C085DB74"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Store Stock",
+      "description": "Items in the store never sell out.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4E3A58D",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E83ECFDAFF"
+        }
+      ]
+    },
+    {
+      "name": "Keep Sold Items",
+      "description": "Get paid for items you sell, but keep them.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4E3BC82",
+          "absolute": false,
+          "on": "0F1F440000",
+          "off": "E81961DAFF"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Difficulties",
+      "description": "Pick any difficulty without finishing the game first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4AF4600",
+          "absolute": false,
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    }
+  ]
+}

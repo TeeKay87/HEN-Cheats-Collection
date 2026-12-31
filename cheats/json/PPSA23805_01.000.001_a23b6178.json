@@ -1,0 +1,703 @@
+{
+  "name": "MACROSS -Shooting Insight-",
+  "id": "PPSA23805",
+  "version": "01.000.001",
+  "process": "eboot.bin",
+  "credits": [
+    "TeeKay87"
+  ],
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "Enemy attacks cannot hurt you.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "185C9DC",
+          "on": "EB6D",
+          "off": "746D",
+          "expected": "746D",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "description": "Your health refills every time you are hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "1867E1A",
+          "on": "458BBC24AC000000",
+          "off": "458BBC24A8000000",
+          "expected": "458BBC24A8000000",
+          "absolute": false
+        },
+        {
+          "offset": "1867E29",
+          "on": "0F1F00",
+          "off": "4529F7",
+          "expected": "4529F7",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Health",
+      "description": "You have twice as much health. Turn on before starting a stage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "27653C0",
+          "on": "01D28996AC0000008996A8000000E9000754FECCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "CA5AC7",
+          "on": "E9F4F8AB010F1F8000000000",
+          "off": "8996AC0000008996A8000000",
+          "expected": "8996AC0000008996A8000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Longer Dodge Protection",
+      "description": "You stay protected twice as long when you dodge.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "1863DB3",
+          "on": "C5FA58C06690",
+          "off": "C4E3790AC00A",
+          "expected": "C4E3790AC00A",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Super Speed",
+      "description": "Your fighter moves 50% faster.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765320",
+          "on": "751BB80000C03FC5F96EC8C5F2598B94010000C5F0C6C900E972870FFFC4E279188B94010000E964870FFFCCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "185DAA6",
+          "on": "E97578F0000F1F4000",
+          "off": "C4E279188B94010000",
+          "expected": "C4E279188B94010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill - Enemies",
+      "description": "Defeat normal enemies with a single hit.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765280",
+          "on": "4180BE8D0000000075054531FFEB034529E7B800000000E95C9747FECCCCCCCC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "BDE9F0",
+          "on": "E98B68B8010F1F00",
+          "off": "4529E7B800000000",
+          "expected": "4529E7B800000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill - Bosses",
+      "description": "Defeat each boss phase with a single hit. Does not work on a few late bosses.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "27652C0",
+          "on": "448B78444889C34180BE8D00000000740C4183FF017E0641BF01000000E9B49947FECCCCCCCCCCCC",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "BDEC8F",
+          "on": "E92C66B8016690",
+          "off": "448B78444889C3",
+          "expected": "448B78444889C3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Damage x10",
+      "description": "You deal 10 times more damage to enemies and bosses.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "BDC6F5",
+          "on": "8D049B01C059",
+          "off": "89D84883C408",
+          "expected": "89D84883C408",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire",
+      "description": "Your main gun fires much faster.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "1860170",
+          "on": "31D2",
+          "off": "FFCA",
+          "expected": "FFCA",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Shot Level",
+      "description": "Your main gun powers up to maximum and stays there.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAC7EB",
+          "on": "41BE9F86010090",
+          "off": "448BB3A0000000",
+          "expected": "448BB3A0000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Rapid Missiles",
+      "description": "Missiles launch in rapid succession.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "186488C",
+          "on": "C7832402000000000000",
+          "off": "C7832402000004000000",
+          "expected": "C7832402000004000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Lock-On",
+      "description": "Lock on to targets without delay.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "18650EE",
+          "on": "31C0",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "16 Missile Lock-Ons",
+      "description": "Lock on to up to 16 targets at once.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "18650FD",
+          "on": "83FA10",
+          "off": "3B5150",
+          "expected": "3B5150",
+          "absolute": false
+        },
+        {
+          "offset": "1865267",
+          "on": "83F910",
+          "off": "3B4850",
+          "expected": "3B4850",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Double Lock-On Range",
+      "description": "Lock on to targets from twice as far away.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765240",
+          "on": "C5FA108300020000C5FA58C0E9A70A10FFCCCCCCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "1865CF0",
+          "on": "E94BF5EF000F1F00",
+          "off": "C5FA108300020000",
+          "expected": "C5FA108300020000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Infinite Bomb Gauge",
+      "description": "Your bomb is always ready to use.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CACDCE",
+          "on": "B9FFFFFF3F90",
+          "off": "8B8B84000000",
+          "expected": "8B8B84000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "All Song Effects",
+      "description": "All ten song effects are always active, even when no song is playing.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "B3052E",
+          "on": "66906A0258",
+          "off": "751A8B4020",
+          "expected": "751A8B4020",
+          "absolute": false
+        },
+        {
+          "offset": "BD0BD4",
+          "on": "66906A025A",
+          "off": "75738B5020",
+          "expected": "75738B5020",
+          "absolute": false
+        },
+        {
+          "offset": "BDC6D2",
+          "on": "66906A0258",
+          "off": "75218B4020",
+          "expected": "75218B4020",
+          "absolute": false
+        },
+        {
+          "offset": "BDF152",
+          "on": "66906A0258",
+          "off": "751A8B4020",
+          "expected": "751A8B4020",
+          "absolute": false
+        },
+        {
+          "offset": "D06977",
+          "on": "66906A0258",
+          "off": "751A8B4020",
+          "expected": "751A8B4020",
+          "absolute": false
+        },
+        {
+          "offset": "D1A1A8",
+          "on": "66906A0258",
+          "off": "75188B4120",
+          "expected": "75188B4120",
+          "absolute": false
+        },
+        {
+          "offset": "18604DF",
+          "on": "66906A0258",
+          "off": "751F8B4020",
+          "expected": "751F8B4020",
+          "absolute": false
+        },
+        {
+          "offset": "1860EA2",
+          "on": "66906A0258",
+          "off": "75188B4120",
+          "expected": "75188B4120",
+          "absolute": false
+        },
+        {
+          "offset": "1863D25",
+          "on": "66906A0258",
+          "off": "75308B4020",
+          "expected": "75308B4020",
+          "absolute": false
+        },
+        {
+          "offset": "1865C71",
+          "on": "66906A0258",
+          "off": "75188B4120",
+          "expected": "75188B4120",
+          "absolute": false
+        },
+        {
+          "offset": "1867D13",
+          "on": "66906A0258",
+          "off": "75158B4020",
+          "expected": "75158B4020",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Instant Song Gauge",
+      "description": "The song gauge fills up at the first pickup. Not available in Ace Mode.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "264EE36",
+          "on": "0F1F00",
+          "off": "0F4CC3",
+          "expected": "0F4CC3",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Endless Song Effect",
+      "description": "Song effects never run out.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "264C6BA",
+          "on": "6690",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Enemies Do Not Shoot",
+      "description": "Most enemies and bosses stop firing.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "BD0430",
+          "on": "C6433100",
+          "off": "C6433101",
+          "expected": "C6433101",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Slower Enemy Bullets",
+      "description": "Most enemy bullets and missiles move at half speed.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765400",
+          "on": "B80000003FC5F96EC8C5FA59C1C5FA1183EC000000E910A53CFECCCCCCCCCCCC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000",
+          "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "B2F922",
+          "on": "E9D95AC3010F1F00",
+          "off": "C5FA1183EC000000",
+          "expected": "C5FA1183EC000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Difficulty Rank",
+      "description": "The game does not get harder the longer you play.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAB77B",
+          "on": "0F1F00",
+          "off": "41FFC5",
+          "expected": "41FFC5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Boss Timer",
+      "description": "The boss battle clock stands still.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "18739A3",
+          "on": "0F1F4000",
+          "off": "C5F9FAC1",
+          "expected": "C5F9FAC1",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Freeze Free Scroll Timer",
+      "description": "The time limit stops in free scroll stages.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "10F6587",
+          "on": "6690",
+          "off": "FFC9",
+          "expected": "FFC9",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "One Target Clears Free Scroll",
+      "description": "Destroy one target to complete all targets in a free scroll stage.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765440",
+          "on": "8B8804010000898800010000E95AB547FECCCCCCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "2765480",
+          "on": "8B8804010000898800010000E9D3B747FECCCCCCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "BE09A5",
+          "on": "E9964AB80190",
+          "off": "898800010000",
+          "expected": "898800010000",
+          "absolute": false
+        },
+        {
+          "offset": "BE0C5E",
+          "on": "E91D48B80190",
+          "off": "898800010000",
+          "expected": "898800010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Score x10",
+      "description": "Earn 10 times more score.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CABC91",
+          "on": "6BDE0A",
+          "off": "4863DE",
+          "expected": "4863DE",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Score",
+      "description": "Your score jumps to maximum the first time you earn points. Also changes your saved high score.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CABD27",
+          "on": "0F1F4000",
+          "off": "490F4CC4",
+          "expected": "490F4CC4",
+          "absolute": false
+        },
+        {
+          "offset": "CABD76",
+          "on": "0F1F4000",
+          "off": "490F4CDC",
+          "expected": "490F4CDC",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Max Score Multiplier",
+      "description": "Your score multiplier jumps straight to maximum.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAC264",
+          "on": "4589FD",
+          "off": "4501F5",
+          "expected": "4501F5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Score Multiplier Never Drops",
+      "description": "Keep your score multiplier without it running out.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAC4BB",
+          "on": "6690",
+          "off": "FFC8",
+          "expected": "FFC8",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Medals x10",
+      "description": "Each medal counts as 10.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAD306",
+          "on": "6A645E4889DF834488200A90",
+          "off": "BE640000004889DFFF448820",
+          "expected": "BE640000004889DFFF448820",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Best Boss Rush Rank",
+      "description": "Always get the highest final rank in Boss Rush.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CA9100",
+          "on": "EB3F",
+          "off": "7F3F",
+          "expected": "7F3F",
+          "absolute": false
+        },
+        {
+          "offset": "CA9174",
+          "on": "EBCB",
+          "off": "7FCB",
+          "expected": "7FCB",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Block Leaderboard Upload",
+      "description": "Your scores are not sent to the online leaderboard.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "CAB040",
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Areas",
+      "description": "Choose any area before starting a game. Turn on before opening the area selection.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "2765380",
+          "on": "0FB71880CB0183BFE000000000E9D94DF8FFCCCCCCCCCCCC",
+          "off": "000000000000000000000000000000000000000000000000",
+          "expected": "000000000000000000000000000000000000000000000000",
+          "absolute": false
+        },
+        {
+          "offset": "26EA161",
+          "on": "E91AB207000F1F440000",
+          "off": "0FB71883BFE000000000",
+          "expected": "0FB71883BFE000000000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Full Screen Pickup Range",
+      "description": "Items fly to you from anywhere on the screen. Collectibles and health are picked up instantly.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "D06CEE",
+          "on": "6690",
+          "off": "762C",
+          "expected": "762C",
+          "absolute": false
+        },
+        {
+          "offset": "D03256",
+          "on": "E9C000000090",
+          "off": "0F85BF000000",
+          "expected": "0F85BF000000",
+          "absolute": false
+        },
+        {
+          "offset": "D05CC2",
+          "on": "E98101000090",
+          "off": "0F8580010000",
+          "expected": "0F8580010000",
+          "absolute": false
+        }
+      ]
+    },
+    {
+      "name": "Collectibles Always Drop",
+      "description": "Enemies that can carry a collectible always drop it.",
+      "type": "checkbox",
+      "module_name": "Il2CppUserAssemblies.prx",
+      "memory": [
+        {
+          "offset": "BE1A3E",
+          "on": "660F1F440000",
+          "off": "0F8D32010000",
+          "expected": "0F8D32010000",
+          "absolute": false
+        }
+      ]
+    }
+  ]
+}
