@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2027-01-01 | REMOVED | PPSA25286 | 01.001.000 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.001.000) |
 | 2027-01-01 | UPDATE | PPSA25286 | 01.000.828 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.000.828) |
 
 <details>
