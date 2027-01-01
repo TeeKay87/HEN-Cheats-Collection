@@ -118,7 +118,14 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 ## Version History
 
-### December 2026
+### January 2027
+
+| Date | Status | ID | Version | Title |
+|-|-|-|-|-|
+| 2027-01-01 | UPDATE | PPSA25286 | 01.000.828 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.000.828) |
+
+<details>
+<summary><b>December 2026</b></summary>
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
@@ -229,6 +236,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 | 2026-12-02 | UPDATE | CUSA00031 | 01.00 | [Rayman Legends](https://hencheats.vercel.app/game/CUSA00031/01.00) |
 | 2026-12-02 | UPDATE | CUSA57548 | 01.10 | [Call of Duty: Black Ops II](https://hencheats.vercel.app/game/CUSA57548/01.10) |
 | 2026-12-02 | UPDATE | PPSA01390 | 01.000.006 | [Dragon Age: The Veilguard Deluxe Edition](https://hencheats.vercel.app/game/PPSA01390/01.000.006) |
+
+</details>
 
 <details>
 <summary><b>November 2026</b></summary>
