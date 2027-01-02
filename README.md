@@ -122,6 +122,7 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2027-01-02 | ADDED | CUSA20601 | 01.24 | [Spelunky 2](https://hencheats.vercel.app/game/CUSA20601/01.24) |
 | 2027-01-02 | ADDED | PPSA38240 | 01.000.000 | [Metro Last Light Redux](https://hencheats.vercel.app/game/PPSA38240/01.000.000) |
 | 2027-01-02 | ADDED | PPSA38292 | 01.000.000 | [Metro 2033 Redux](https://hencheats.vercel.app/game/PPSA38292/01.000.000) |
 | 2027-01-02 | ADDED | PPSA98200 | 01.108.000 | [God of War: Ascension](https://hencheats.vercel.app/game/PPSA98200/01.108.000) |

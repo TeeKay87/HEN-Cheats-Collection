@@ -1,0 +1,40 @@
+{
+  "name": "Spelunky 2",
+  "id": "CUSA20601",
+  "version": "01.24",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Invulnerable",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "158D45D7",
+          "on": "9090909090",
+          "off": "E8A43DFEFF"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Bombs & Ropes",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "1594714F",
+          "on": "8D1090",
+          "off": "8D50FF"
+        },
+        {
+          "offset": "1599C3D2",
+          "on": "8D1190",
+          "off": "8D51FF"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Prof.Liebstrumpf"
+  ]
+}
