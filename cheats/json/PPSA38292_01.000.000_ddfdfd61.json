@@ -1,0 +1,2843 @@
+{
+  "name": "Metro 2033 Redux",
+  "id": "PPSA38292",
+  "version": "01.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "-----[ PLAYER ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "1",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "God Mode",
+      "type": "checkbox",
+      "description": "Become immune to all damage.",
+      "memory": [
+        {
+          "offset": "306870",
+          "on": "B801000000C390",
+          "off": "83BF4413000002"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health",
+      "type": "checkbox",
+      "description": "Hits no longer drain your health.",
+      "memory": [
+        {
+          "offset": "304111",
+          "on": "C7461400000000E9536F2A00",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "30723B",
+          "on": "E8D1CEFFFF",
+          "off": "E8303E2A00"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina",
+      "type": "checkbox",
+      "description": "Keep your stamina full while sprinting.",
+      "memory": [
+        {
+          "offset": "30AA0B",
+          "on": "C5FA1015196DB000",
+          "off": "C5FA109714030000"
+        },
+        {
+          "offset": "30AA37",
+          "on": "909090909090909090",
+          "off": "C4C1725C8EB0090000"
+        }
+      ]
+    },
+    {
+      "name": "Faster Stamina Recovery",
+      "type": "checkbox",
+      "description": "Stamina comes back three times as fast.",
+      "memory": [
+        {
+          "offset": "C53D80",
+          "on": "C5EA5C8314030000C5F057C9C5F82EC10F8608000000C5FA58C0C5EA58D0C5EA5D0586D91B00E93D6D6BFF",
+          "off": "C5EA5C8314030000C5F057C9C5F82EC10F8608000000C5FA58C0C5EA58D0C5EA5D0586D91B00E93D6D6BFF"
+        },
+        {
+          "offset": "30AAE0",
+          "on": "E99B929400909090",
+          "off": "C5EA5D05446CB000"
+        }
+      ]
+    },
+    {
+      "name": "Longer Sprint",
+      "type": "checkbox",
+      "description": "Sprinting uses half as much stamina.",
+      "memory": [
+        {
+          "offset": "C53DC0",
+          "on": "C5FA108B14030000C5F82EC10F8313000000C5FA58C141BA0000003FC4C1796ECAC5FA59C1C5FA118314030000C5F057C9E9026D6BFF",
+          "off": "C5FA108B14030000C5F82EC10F8313000000C5FA58C141BA0000003FC4C1796ECAC5FA59C1C5FA118314030000C5F057C9E9026D6BFF"
+        },
+        {
+          "offset": "30AAF0",
+          "on": "E9CB929400909090",
+          "off": "C5FA118314030000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Medkits",
+      "type": "checkbox",
+      "description": "Use medkits without running out.",
+      "memory": [
+        {
+          "offset": "790A48",
+          "on": "909090909090",
+          "off": "218788040000"
+        }
+      ]
+    },
+    {
+      "name": "Enable Health Regeneration",
+      "type": "checkbox",
+      "description": "Restore passive healing on difficulties that normally disable it.",
+      "memory": [
+        {
+          "offset": "30A99E",
+          "on": "B880000000",
+          "off": "0FB744080A"
+        }
+      ]
+    },
+    {
+      "name": "Fast Health Regeneration",
+      "type": "checkbox",
+      "description": "Recover health at eight times the normal rate.",
+      "memory": [
+        {
+          "offset": "30A97D",
+          "on": "C5E259058B6EB000C5FA59C4EB2090",
+          "off": "C5E2590DD76DB000488B80580C0000"
+        }
+      ]
+    },
+    {
+      "name": "No Health Regen Delay",
+      "type": "checkbox",
+      "description": "Start recovering health sooner after a hit.",
+      "memory": [
+        {
+          "offset": "307273",
+          "on": "C5F857C090909090",
+          "off": "C5FA108054090000"
+        }
+      ]
+    },
+    {
+      "name": "Instant Health Recovery",
+      "type": "checkbox",
+      "description": "Refill health as soon as healing starts.",
+      "memory": [
+        {
+          "offset": "30A9AF",
+          "on": "C5FA1005756DB000",
+          "off": "C5FA5D05756DB000"
+        }
+      ]
+    },
+    {
+      "name": "Full Health on Healing Boost",
+      "type": "checkbox",
+      "description": "Medkits restore your health completely.",
+      "memory": [
+        {
+          "offset": "30E22C",
+          "on": "C5FA1005F834B000",
+          "off": "C5FA10805C090000"
+        }
+      ]
+    },
+    {
+      "name": "Stronger Healing",
+      "type": "checkbox",
+      "description": "Medkits heal you much faster.",
+      "memory": [
+        {
+          "offset": "30A8E7",
+          "on": "C5E2590D0176B000",
+          "off": "C5E2590D6D6EB000"
+        }
+      ]
+    },
+    {
+      "name": "Easiest Difficulty Rules",
+      "type": "checkbox",
+      "description": "Play by the rules of the easiest difficulty without changing your save.",
+      "memory": [
+        {
+          "offset": "2FB0B7",
+          "on": "31C09090909090",
+          "off": "0FB680A3010000"
+        },
+        {
+          "offset": "3053F5",
+          "on": "31C99090909090",
+          "off": "0FB689A3010000"
+        },
+        {
+          "offset": "305435",
+          "on": "31C99090909090",
+          "off": "0FB689A3010000"
+        },
+        {
+          "offset": "306C98",
+          "on": "31D29090909090",
+          "off": "0FB692A3010000"
+        },
+        {
+          "offset": "3070C9",
+          "on": "4531C09090909090",
+          "off": "440FB680A3010000"
+        },
+        {
+          "offset": "307116",
+          "on": "31C09090909090",
+          "off": "0FB680A3010000"
+        },
+        {
+          "offset": "307518",
+          "on": "31C09090909090",
+          "off": "0FB682A3010000"
+        },
+        {
+          "offset": "30A904",
+          "on": "31C99090909090",
+          "off": "0FB689A3010000"
+        },
+        {
+          "offset": "30A990",
+          "on": "CFBCFF",
+          "off": "010000"
+        },
+        {
+          "offset": "30AE08",
+          "on": "31D29090909090",
+          "off": "0FB692A3010000"
+        },
+        {
+          "offset": "30AED9",
+          "on": "31C99090909090",
+          "off": "0FB689A3010000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ DAMAGE PROTECTION ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "2",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "No Fall Damage",
+      "type": "checkbox",
+      "description": "Take no damage from falling.",
+      "memory": [
+        {
+          "offset": "309548",
+          "on": "EB1C",
+          "off": "721C"
+        }
+      ]
+    },
+    {
+      "name": "Bullet Protection",
+      "type": "checkbox",
+      "description": "Take no damage from bullets.",
+      "memory": [
+        {
+          "offset": "306C66",
+          "on": "31C0E902030000909090",
+          "off": "698FB0160000FD430300"
+        }
+      ]
+    },
+    {
+      "name": "No Monster Damage",
+      "type": "checkbox",
+      "description": "Monster attacks no longer hurt you.",
+      "memory": [
+        {
+          "offset": "305831",
+          "on": "80F9147406410FB70C08C331C9C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "3070DF",
+          "on": "E84DE7FFFF",
+          "off": "420FB70C01"
+        }
+      ]
+    },
+    {
+      "name": "No Explosion Damage",
+      "type": "checkbox",
+      "description": "Take no damage from explosions.",
+      "memory": [
+        {
+          "offset": "C52C20",
+          "on": "837E34040F844A446BFF4183BF8C00000000E97F436BFF",
+          "off": "837E34040F844A446BFF4183BF8C00000000E97F436BFF"
+        },
+        {
+          "offset": "306FAE",
+          "on": "E96DBC9400909090",
+          "off": "4183BF8C00000000"
+        }
+      ]
+    },
+    {
+      "name": "Hazard Immunity",
+      "type": "checkbox",
+      "description": "Take no damage from fire, electricity, gas and radiation.",
+      "memory": [
+        {
+          "offset": "C52BC0",
+          "on": "8B463483F80A0F870E000000B9830400000FA3C10F829A446BFFF6463A080F85B7456BFFE9BE436BFF",
+          "off": "8B463483F80A0F870E000000B9830400000FA3C10F829A446BFFF6463A080F85B7456BFFE9BE436BFF"
+        },
+        {
+          "offset": "306F9D",
+          "on": "E91EBC9400",
+          "off": "F6463A080F"
+        }
+      ]
+    },
+    {
+      "name": "No Normal Hit Damage",
+      "type": "checkbox",
+      "description": "Take no damage from human enemies and other ordinary hits.",
+      "memory": [
+        {
+          "offset": "3041A1",
+          "on": "488D0578FBF30031C9E9352F0000",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "3070B6",
+          "on": "E9E6D0FFFF",
+          "off": "B910000000"
+        }
+      ]
+    },
+    {
+      "name": "Reduced Incoming Damage",
+      "type": "checkbox",
+      "description": "Take half damage from standard hits and monster attacks.",
+      "memory": [
+        {
+          "offset": "3070E8",
+          "on": "C5FA5905E0B0B000",
+          "off": "C5FA59056CA6B000"
+        }
+      ]
+    },
+    {
+      "name": "No Friendly Fire Damage",
+      "type": "checkbox",
+      "description": "Friendly fire no longer causes damage.",
+      "memory": [
+        {
+          "offset": "33E495",
+          "on": "B800000000",
+          "off": "0FB7440128"
+        }
+      ]
+    },
+    {
+      "name": "-----[ COMBAT ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "3",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "type": "checkbox",
+      "description": "Defeat enemies with a single hit, including friendly characters.",
+      "memory": [
+        {
+          "offset": "C52B40",
+          "on": "4D85F60F854C0000004C8B1B4D85DB0F84400000004D8B1B4D85DB0F84340000004C8B15B8B95E004D85D20F84240000004D8B52384D85D20F84170000004981C2A80000004D39DA0F8507000000C7431400401C464C89FF4889DEE940B86EFF",
+          "off": "4D85F60F854C0000004C8B1B4D85DB0F84400000004D8B1B4D85DB0F84340000004C8B15B8B95E004D85D20F84240000004D8B52384D85D20F84170000004981C2A80000004D39DA0F8507000000C7431400401C464C89FF4889DEE940B86EFF"
+        },
+        {
+          "offset": "33E3DA",
+          "on": "E96147910090",
+          "off": "4C89FF4889DE"
+        }
+      ]
+    },
+    {
+      "name": "Damage x2",
+      "type": "checkbox",
+      "description": "Deal twice the normal damage to enemies.",
+      "memory": [
+        {
+          "offset": "C52980",
+          "on": "4D85F60F85490000004C8B1B4D85DB0F843D0000004D8B1B4D85DB0F84310000004C8B1578BB5E004D85D20F84210000004D8B52384D85D20F84140000004981C2A80000004D39DA0F8504000000C5FA58C0C5FA114314E91BBA6EFF",
+          "off": "4D85F60F85490000004C8B1B4D85DB0F843D0000004D8B1B4D85DB0F84310000004C8B1578BB5E004D85D20F84210000004D8B52384D85D20F84140000004981C2A80000004D39DA0F8504000000C5FA58C0C5FA114314E91BBA6EFF"
+        },
+        {
+          "offset": "33E3F2",
+          "on": "E989459100",
+          "off": "C5FA114314"
+        }
+      ]
+    },
+    {
+      "name": "Damage x5",
+      "type": "checkbox",
+      "description": "Deal five times the normal damage to enemies.",
+      "memory": [
+        {
+          "offset": "C52A00",
+          "on": "4D85F60F85580000004C8B1B4D85DB0F844C0000004D8B1B4D85DB0F84400000004C8B15F8BA5E004D85D20F84300000004D8B52384D85D20F84230000004981C2A80000004D39DA0F8513000000B80000A040C5F96EC8C5F2594B14C5FA114B1448C745C800000000E968B96EFF",
+          "off": "4D85F60F85580000004C8B1B4D85DB0F844C0000004D8B1B4D85DB0F84400000004C8B15F8BA5E004D85D20F84300000004D8B52384D85D20F84230000004981C2A80000004D39DA0F8513000000B80000A040C5F96EC8C5F2594B14C5FA114B1448C745C800000000E968B96EFF"
+        },
+        {
+          "offset": "33E3CE",
+          "on": "E92D469100909090",
+          "off": "48C745C800000000"
+        }
+      ]
+    },
+    {
+      "name": "Damage x10",
+      "type": "checkbox",
+      "description": "Deal ten times the normal damage to enemies.",
+      "memory": [
+        {
+          "offset": "C52AA0",
+          "on": "4D85F60F85580000004C8B1B4D85DB0F844C0000004D8B1B4D85DB0F84400000004C8B1558BA5E004D85D20F84300000004D8B52384D85D20F84230000004981C2A80000004D39DA0F8513000000B800002041C5F96EC8C5F2594B14C5FA114B140FB75328498B07E9DAB86EFF",
+          "off": "4D85F60F85580000004C8B1B4D85DB0F844C0000004D8B1B4D85DB0F84400000004C8B1558BA5E004D85D20F84300000004D8B52384D85D20F84230000004981C2A80000004D39DA0F8513000000B800002041C5F96EC8C5F2594B14C5FA114B140FB75328498B07E9DAB86EFF"
+        },
+        {
+          "offset": "33E3E0",
+          "on": "E9BB4691009090",
+          "off": "0FB75328498B07"
+        }
+      ]
+    },
+    {
+      "name": "Headshot Damage x5",
+      "type": "checkbox",
+      "description": "Your headshots deal five times the normal damage.",
+      "memory": [
+        {
+          "offset": "C53060",
+          "on": "C5FA1143744C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B1598B45E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA0000A040C4C1796ECAC5F2594B14C5FA114B14E912878EFF",
+          "off": "C5FA1143744C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B1598B45E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA0000A040C4C1796ECAC5F2594B14C5FA114B14E912878EFF"
+        },
+        {
+          "offset": "53B7D5",
+          "on": "E986787100",
+          "off": "C5FA114374"
+        }
+      ]
+    },
+    {
+      "name": "Ignore Enemy Armor",
+      "type": "checkbox",
+      "description": "Armored body parts take full damage.",
+      "memory": [
+        {
+          "offset": "C531E0",
+          "on": "488B4930FFD1C5FA5F053EE51B004883C4085B415E415F5DC3",
+          "off": "488B4930FFD1C5FA5F053EE51B004883C4085B415E415F5DC3"
+        },
+        {
+          "offset": "33E196",
+          "on": "E945509100909090",
+          "off": "488B49304883C408"
+        }
+      ]
+    },
+    {
+      "name": "Extended Melee Targeting",
+      "type": "checkbox",
+      "description": "Hit enemies from farther away in close combat.",
+      "memory": [
+        {
+          "offset": "3126A5",
+          "on": "C5F82E0503F3AF00",
+          "off": "C5F82E809C0B0000"
+        }
+      ]
+    },
+    {
+      "name": "Wider Melee Aim Assist",
+      "type": "checkbox",
+      "description": "Pick up melee targets farther to either side.",
+      "memory": [
+        {
+          "offset": "3126B3",
+          "on": "C5FA100599F4AF00",
+          "off": "C5FA1080A00B0000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ STEALTH AND ENEMIES ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "4",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Invisible to Enemies",
+      "type": "checkbox",
+      "description": "Enemies never spot you by sight.",
+      "memory": [
+        {
+          "offset": "C52C60",
+          "on": "4D8B1C244D85DB0F843E0000004D8B1B4D85DB0F84320000004C8B15A0B85E004D85D20F84220000004D8B52384D85D20F84150000004981C2A80000004D39DA0F8505000000E9632C8AFFC5FA105D80E9762B8AFF",
+          "off": "4D8B1C244D85DB0F843E0000004D8B1B4D85DB0F84320000004C8B15A0B85E004D85D20F84220000004D8B52384D85D20F84150000004981C2A80000004D39DA0F8505000000E9632C8AFFC5FA105D80E9762B8AFF"
+        },
+        {
+          "offset": "4F5826",
+          "on": "E935D47500",
+          "off": "C5FA105D80"
+        }
+      ]
+    },
+    {
+      "name": "Silent to Enemies",
+      "type": "checkbox",
+      "description": "Enemies never hear your footsteps or gunfire.",
+      "memory": [
+        {
+          "offset": "C52CE0",
+          "on": "4C8B5B084D85DB0F843E0000004D8B1B4D85DB0F84320000004C8B1520B85E004D85D20F84220000004D8B52384D85D20F84150000004981C2A80000004D39DA0F8505000000E95A718AFF48837F2800E9A5708AFF",
+          "off": "4C8B5B084D85DB0F843E0000004D8B1B4D85DB0F84320000004C8B1520B85E004D85D20F84220000004D8B52384D85D20F84150000004981C2A80000004D39DA0F8505000000E95A718AFF48837F2800E9A5708AFF"
+        },
+        {
+          "offset": "4F9DD5",
+          "on": "E9068F7500",
+          "off": "48837F2800"
+        }
+      ]
+    },
+    {
+      "name": "Always in Shadows",
+      "type": "checkbox",
+      "description": "Enemies see you as if you were standing in darkness.",
+      "memory": [
+        {
+          "offset": "30AFB1",
+          "on": "C5F857C090909090",
+          "off": "C5FA5983A8170000"
+        }
+      ]
+    },
+    {
+      "name": "Inaccurate Enemies",
+      "type": "checkbox",
+      "description": "Enemies miss most of their shots.",
+      "memory": [
+        {
+          "offset": "C52DE0",
+          "on": "C5FA1055AC4C8B5D104D85DB0F84550000004D8B1B4D85DB0F84490000004D8B1B4D85DB0F843D0000004C8B150FB75E004D85D20F842D0000004D8B52384D85D20F84200000004981C2A80000004D39DA0F8410000000C5EA5915F52A1700C5EA581541EE1B00E99AB093FF",
+          "off": "C5FA1055AC4C8B5D104D85DB0F84550000004D8B1B4D85DB0F84490000004D8B1B4D85DB0F843D0000004C8B150FB75E004D85D20F842D0000004D8B52384D85D20F84200000004981C2A80000004D39DA0F8410000000C5EA5915F52A1700C5EA581541EE1B00E99AB093FF"
+        },
+        {
+          "offset": "58DEE1",
+          "on": "E9FA4E6C00",
+          "off": "C5FA1055AC"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Ignore You",
+      "type": "checkbox",
+      "description": "Enemies pay no attention to you, even after you attack.",
+      "memory": [
+        {
+          "offset": "C53C80",
+          "on": "4C8B5E284D85DB0F843C0000004D8B1B4D85DB0F84300000004C8B1580A85E004D85D20F84200000004D8B52384D85D20F84130000004981C2A80000004D39DA0F850300000031C0C30FB646450A4644E9D23F8AFF",
+          "off": "4C8B5E284D85DB0F843C0000004D8B1B4D85DB0F84300000004C8B1580A85E004D85D20F84200000004D8B52384D85D20F84130000004981C2A80000004D39DA0F850300000031C0C30FB646450A4644E9D23F8AFF"
+        },
+        {
+          "offset": "4F7CA0",
+          "on": "E9DBBF75009090",
+          "off": "0FB646450A4644"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Fight Each Other",
+      "type": "checkbox",
+      "description": "Hostile enemies attack members of their own group.",
+      "memory": [
+        {
+          "offset": "C53D00",
+          "on": "39C80F854500000085C00F843D0000004C8B1509A85E004D85D20F842D0000004D8B52384D85D20F84200000004D39D60F8417000000413B822C0300000F840A000000BB01000000E989B06EFF85C00F94C2E958B06EFF",
+          "off": "39C80F854500000085C00F843D0000004C8B1509A85E004D85D20F842D0000004D8B52384D85D20F84200000004D39D60F8417000000413B822C0300000F840A000000BB01000000E989B06EFF85C00F94C2E958B06EFF"
+        },
+        {
+          "offset": "33EDAA",
+          "on": "E9514F9100",
+          "off": "85C00F94C2"
+        }
+      ]
+    },
+    {
+      "name": "Slower Enemy Fire",
+      "type": "checkbox",
+      "description": "Enemies fire their weapons at half speed.",
+      "memory": [
+        {
+          "offset": "C53220",
+          "on": "4889DF488B03FF90981700004C8B9B180100004D85DB0F84780000004D8B1B4D85DB0F846C0000004981EBA80000004C8B15CAB25E004D85D20F84550000004D8B52384D85D20F84480000004D39DA0F843F000000418B832C03000085C00F8430000000458B922C0300004585D20F842000000083F8050F84130000004183FA050F84090000004439D00F8404000000C5FA58C0E9DCCF6CFF",
+          "off": "4889DF488B03FF90981700004C8B9B180100004D85DB0F84780000004D8B1B4D85DB0F846C0000004981EBA80000004C8B15CAB25E004D85D20F84550000004D8B52384D85D20F84480000004D39DA0F843F000000418B832C03000085C00F8430000000458B922C0300004585D20F842000000083F8050F84130000004183FA050F84090000004439D00F8404000000C5FA58C0E9DCCF6CFF"
+        },
+        {
+          "offset": "320289",
+          "on": "E9922F930090",
+          "off": "4889DF488B03"
+        }
+      ]
+    },
+    {
+      "name": "Slow Enemies",
+      "type": "checkbox",
+      "description": "Hostile enemies move and react at half speed.",
+      "memory": [
+        {
+          "offset": "C53380",
+          "on": "4189F74889FB83BF10030000000F8E630000004C8B1586B15E004D85D20F84530000004D8B52384D85D20F84460000004939FA0F843D0000008B872C03000085C00F842F000000458B922C0300004585D20F841F00000083F8050F84130000004183FA050F84090000004439D00F840300000041D1EFE928BA6FFF",
+          "off": "4189F74889FB83BF10030000000F8E630000004C8B1586B15E004D85D20F84530000004D8B52384D85D20F84460000004939FA0F843D0000008B872C03000085C00F842F000000458B922C0300004585D20F841F00000083F8050F84130000004183FA050F84090000004439D00F840300000041D1EFE928BA6FFF"
+        },
+        {
+          "offset": "34EE1D",
+          "on": "E95E45900090",
+          "off": "4189F74889FB"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Enemies",
+      "type": "checkbox",
+      "description": "Hostile enemies stop moving and attacking.",
+      "memory": [
+        {
+          "offset": "C532E0",
+          "on": "83BF10030000000F8E620000004C8B152CB25E004D85D20F84520000004D8B52384D85D20F84450000004939FA0F843C0000008B872C03000085C00F842E000000458B922C0300004585D20F841E00000083F8050F84130000004183FA050F84090000004439D00F840200000031F6554889E54157E9BCBA6FFF",
+          "off": "83BF10030000000F8E620000004C8B152CB25E004D85D20F84520000004D8B52384D85D20F84450000004939FA0F843C0000008B872C03000085C00F842E000000458B922C0300004585D20F841E00000083F8050F84130000004183FA050F84090000004439D00F840200000031F6554889E54157E9BCBA6FFF"
+        },
+        {
+          "offset": "34EE10",
+          "on": "E9CB44900090",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "-----[ WEAPONS AND AMMO ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "5",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "type": "checkbox",
+      "description": "Fire your weapons without using up ammunition.",
+      "memory": [
+        {
+          "offset": "31E4EC",
+          "on": "E95EFFFFFF90",
+          "off": "0F855DFFFFFF"
+        },
+        {
+          "offset": "31E5C7",
+          "on": "E98A00000090",
+          "off": "0F8589000000"
+        },
+        {
+          "offset": "31EA3F",
+          "on": "E98900000090",
+          "off": "0F8588000000"
+        },
+        {
+          "offset": "31EBC5",
+          "on": "E98A00000090",
+          "off": "0F8589000000"
+        },
+        {
+          "offset": "31F0A2",
+          "on": "E9A001000090",
+          "off": "0F859F010000"
+        },
+        {
+          "offset": "32DBC0",
+          "on": "EB76",
+          "off": "7576"
+        }
+      ]
+    },
+    {
+      "name": "No Reload",
+      "type": "checkbox",
+      "description": "Keep firing without having to reload.",
+      "memory": [
+        {
+          "offset": "31DEBB",
+          "on": "909090909090",
+          "off": "2BB59CFEFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Throwables",
+      "type": "checkbox",
+      "description": "Throw grenades, knives and other explosives without running out.",
+      "memory": [
+        {
+          "offset": "545772",
+          "on": "E92900000090",
+          "off": "0F8528000000"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Fire",
+      "type": "checkbox",
+      "description": "Fire your weapons twice as fast.",
+      "memory": [
+        {
+          "offset": "C52E80",
+          "on": "4C8B9B180100004D85DB0F84410000004D8B1B4D85DB0F84350000004C8B157DB65E004D85D20F84250000004D8B52384D85D20F84180000004981C2A80000004D39DA0F8508000000C5FA5905D3EB1B00C5FA588370050000E9BFD36CFF",
+          "off": "4C8B9B180100004D85DB0F84410000004D8B1B4D85DB0F84350000004C8B157DB65E004D85D20F84250000004D8B52384D85D20F84180000004981C2A80000004D39DA0F8508000000C5FA5905D3EB1B00C5FA588370050000E9BFD36CFF"
+        },
+        {
+          "offset": "320295",
+          "on": "E9E62B9300909090",
+          "off": "C5FA588370050000"
+        }
+      ]
+    },
+    {
+      "name": "Faster Reloading",
+      "type": "checkbox",
+      "description": "Reload your weapons twice as fast.",
+      "memory": [
+        {
+          "offset": "5944A0",
+          "on": "C5FA10054CD68700C3",
+          "off": "488D0579F8CA0080B8"
+        }
+      ]
+    },
+    {
+      "name": "No Weapon Overheating",
+      "type": "checkbox",
+      "description": "Automatic weapons never overheat or jam.",
+      "memory": [
+        {
+          "offset": "890F40",
+          "on": "C5F057C99090909090",
+          "off": "C4E279A98BBC0C0000"
+        }
+      ]
+    },
+    {
+      "name": "No Pressure Loss on Fire",
+      "type": "checkbox",
+      "description": "Fire pneumatic and charged weapons without losing pressure.",
+      "memory": [
+        {
+          "offset": "89EF25",
+          "on": "9090909090",
+          "off": "C5FA5C45F4"
+        },
+        {
+          "offset": "89EFCB",
+          "on": "9090909090",
+          "off": "C5FA5C45EC"
+        },
+        {
+          "offset": "89F1E6",
+          "on": "9090909090",
+          "off": "C5FA5C45F4"
+        }
+      ]
+    },
+    {
+      "name": "Keep Overpressure",
+      "type": "checkbox",
+      "description": "Keep extra pressure between shots.",
+      "memory": [
+        {
+          "offset": "89EDBA",
+          "on": "909090909090",
+          "off": "C4E279BD4DF0"
+        }
+      ]
+    },
+    {
+      "name": "Full Auto Pistol and Shotgun",
+      "type": "checkbox",
+      "description": "Hold the trigger to keep firing the Lolife pistol and the Abzats shotgun.",
+      "memory": [
+        {
+          "offset": "89C029",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "89C076",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "89C11B",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "89C1B3",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "8BB2D8",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "8BB37B",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        },
+        {
+          "offset": "8BB4B3",
+          "on": "83C8FF9090",
+          "off": "A900400000"
+        }
+      ]
+    },
+    {
+      "name": "Larger Magazines",
+      "type": "checkbox",
+      "description": "Magazines hold twice as many rounds.",
+      "memory": [
+        {
+          "offset": "C53420",
+          "on": "01C04883C4185BE9A7F96CFFCCCCCCCC",
+          "off": "01C04883C4185BE9A7F96CFFCCCCCCCC"
+        },
+        {
+          "offset": "322DCE",
+          "on": "E94D069300",
+          "off": "4883C4185B"
+        }
+      ]
+    },
+    {
+      "name": "Keep Ammo in Story Events",
+      "type": "checkbox",
+      "description": "Keep your ammunition when the story would take it away.",
+      "memory": [
+        {
+          "offset": "67CEC1",
+          "on": "E9AA00000090",
+          "off": "0F84A9000000"
+        }
+      ]
+    },
+    {
+      "name": "Weapons in Stations",
+      "type": "checkbox",
+      "description": "Draw and use your weapons in peaceful areas.",
+      "memory": [
+        {
+          "offset": "64BE31",
+          "on": "4531F6",
+          "off": "4509CE"
+        }
+      ]
+    },
+    {
+      "name": "-----[ AIMING AND BULLETS ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "6",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "No Spread",
+      "type": "checkbox",
+      "description": "Your shots always land where you aim.",
+      "memory": [
+        {
+          "offset": "C52D60",
+          "on": "4C8B5D104D85DB0F84490000004D8B1B4D85DB0F843D0000004D8B1B4D85DB0F84310000004C8B1594B75E004D85D20F84210000004D8B52384D85D20F84140000004981C2A80000004D39DA0F8504000000C5F857C0C5FA1145ACE9B4AF93FF",
+          "off": "4C8B5D104D85DB0F84490000004D8B1B4D85DB0F843D0000004D8B1B4D85DB0F84310000004C8B1594B75E004D85D20F84210000004D8B52384D85D20F84140000004981C2A80000004D39DA0F8504000000C5F857C0C5FA1145ACE9B4AF93FF"
+        },
+        {
+          "offset": "58DD6F",
+          "on": "E9EC4F6C00",
+          "off": "C5FA1145AC"
+        }
+      ]
+    },
+    {
+      "name": "No Recoil",
+      "type": "checkbox",
+      "description": "Your view no longer kicks when you fire.",
+      "memory": [
+        {
+          "offset": "324660",
+          "on": "C3",
+          "off": "55"
+        }
+      ]
+    },
+    {
+      "name": "No Aim Sway",
+      "type": "checkbox",
+      "description": "Keep your sights steady while aiming.",
+      "memory": [
+        {
+          "offset": "32C70B",
+          "on": "EB36",
+          "off": "7436"
+        }
+      ]
+    },
+    {
+      "name": "No Damage Falloff",
+      "type": "checkbox",
+      "description": "Your shots keep their full power at any distance.",
+      "memory": [
+        {
+          "offset": "C52FE0",
+          "on": "48894364498B466C4C8B9B000100004D85DB0F84470000004D8B1B4D85DB0F843B0000004C8B1515B55E004D85D20F842B0000004D8B52384D85D20F841E0000004981C2A80000004D39DA0F850E000000C743080000803FC7430C0000803FE987878EFF",
+          "off": "48894364498B466C4C8B9B000100004D85DB0F84470000004D8B1B4D85DB0F843B0000004C8B1515B55E004D85D20F842B0000004D8B52384D85D20F841E0000004981C2A80000004D39DA0F850E000000C743080000803FC7430C0000803FE987878EFF"
+        },
+        {
+          "offset": "53B7C3",
+          "on": "E918787100909090",
+          "off": "48894364498B466C"
+        }
+      ]
+    },
+    {
+      "name": "Longer Weapon Range",
+      "type": "checkbox",
+      "description": "Your shots travel three times as far.",
+      "memory": [
+        {
+          "offset": "C52F60",
+          "on": "4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B159DB55E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA00004040C4C1796ECAC5F2594B20C5FA114B208B4D18418B4660E9F2878EFF",
+          "off": "4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B159DB55E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA00004040C4C1796ECAC5F2594B20C5FA114B208B4D18418B4660E9F2878EFF"
+        },
+        {
+          "offset": "53B7B5",
+          "on": "E9A67771009090",
+          "off": "8B4D18418B4660"
+        }
+      ]
+    },
+    {
+      "name": "Faster Bullets",
+      "type": "checkbox",
+      "description": "Your shots reach their target three times as fast.",
+      "memory": [
+        {
+          "offset": "C530E0",
+          "on": "4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B151DB45E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA00004040C4C1796ECAC5F2594B10C5FA114B1066837B34FFE9A2868EFF",
+          "off": "4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B151DB45E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA00004040C4C1796ECAC5F2594B10C5FA114B1066837B34FFE9A2868EFF"
+        },
+        {
+          "offset": "53B7E5",
+          "on": "E9F6787100",
+          "off": "66837B34FF"
+        }
+      ]
+    },
+    {
+      "name": "No Bullet Drop",
+      "type": "checkbox",
+      "description": "Shots fly perfectly straight.",
+      "memory": [
+        {
+          "offset": "53F21B",
+          "on": "909090909090909090",
+          "off": "C4E271BD91D4000000"
+        }
+      ]
+    },
+    {
+      "name": "Powerful Impacts",
+      "type": "checkbox",
+      "description": "Your shots knock enemies and objects much farther.",
+      "memory": [
+        {
+          "offset": "C53160",
+          "on": "410FB6467C4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B1598B35E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA0000A040C4C1796ECAC5F2594B04C5FA114B04E932868EFF",
+          "off": "410FB6467C4C8B9B000100004D85DB0F844E0000004D8B1B4D85DB0F84420000004C8B1598B35E004D85D20F84320000004D8B52384D85D20F84250000004981C2A80000004D39DA0F851500000041BA0000A040C4C1796ECAC5F2594B04C5FA114B04E932868EFF"
+        },
+        {
+          "offset": "53B7F5",
+          "on": "E966797100",
+          "off": "410FB6467C"
+        }
+      ]
+    },
+    {
+      "name": "Wider Aim Assist",
+      "type": "checkbox",
+      "description": "Aim assist picks up targets farther from your crosshair.",
+      "memory": [
+        {
+          "offset": "312622",
+          "on": "C5FA10057AF4AF00",
+          "off": "C5FA1005E6C0F300"
+        }
+      ]
+    },
+    {
+      "name": "Longer Aim Assist",
+      "type": "checkbox",
+      "description": "Aim assist stays on your target for a full second.",
+      "memory": [
+        {
+          "offset": "31256B",
+          "on": "C5F82E05F10CAB00",
+          "off": "C5F82E053DC1F300"
+        }
+      ]
+    },
+    {
+      "name": "Aim Assist to Head",
+      "type": "checkbox",
+      "description": "Aim assist pulls your sights toward the head.",
+      "memory": [
+        {
+          "offset": "4EF572",
+          "on": "C4E279180DB1219200",
+          "off": "C4E279180DAD6DD600"
+        }
+      ]
+    },
+    {
+      "name": "-----[ MOUNTED GUNS AND RAILCARS ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "7",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Mounted Gun Ammo",
+      "type": "checkbox",
+      "description": "Mounted guns never run out of ammunition.",
+      "memory": [
+        {
+          "offset": "87052A",
+          "on": "909090909090",
+          "off": "FF8B18070000"
+        }
+      ]
+    },
+    {
+      "name": "No Mounted Gun Overheating",
+      "type": "checkbox",
+      "description": "Mounted guns never overheat.",
+      "memory": [
+        {
+          "offset": "86F2E4",
+          "on": "909090909090909090",
+          "off": "C4C17A5887E8060000"
+        }
+      ]
+    },
+    {
+      "name": "Mounted Gun Damage x5",
+      "type": "checkbox",
+      "description": "Deal five times the normal damage with mounted guns.",
+      "memory": [
+        {
+          "offset": "C53440",
+          "on": "C4C17A5986480700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B15B4B05E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA0000A040C4C1796ECAC5FA59C1E934DCC1FF",
+          "off": "C4C17A5986480700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B15B4B05E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA0000A040C4C1796ECAC5FA59C1E934DCC1FF"
+        },
+        {
+          "offset": "8710D1",
+          "on": "E96A233E00",
+          "off": "C4C17A5986"
+        }
+      ]
+    },
+    {
+      "name": "Mounted Gun Impact x5",
+      "type": "checkbox",
+      "description": "Mounted guns knock enemies and objects much farther.",
+      "memory": [
+        {
+          "offset": "C534C0",
+          "on": "C4C17A10864C0700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B1534B05E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA0000A040C4C1796ECAC5FA59C1E9C1DBC1FF",
+          "off": "C4C17A10864C0700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B1534B05E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA0000A040C4C1796ECAC5FA59C1E9C1DBC1FF"
+        },
+        {
+          "offset": "8710DE",
+          "on": "E9DD233E0090909090",
+          "off": "C4C17A10864C070000"
+        }
+      ]
+    },
+    {
+      "name": "Longer Mounted Gun Range",
+      "type": "checkbox",
+      "description": "Mounted gun shots travel three times as far.",
+      "memory": [
+        {
+          "offset": "C535C0",
+          "on": "C4C17A1086500700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B1534AF5E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA00004040C4C1796ECAC5FA59C1E9DDDAC1FF",
+          "off": "C4C17A1086500700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B1534AF5E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA00004040C4C1796ECAC5FA59C1E9DDDAC1FF"
+        },
+        {
+          "offset": "8710FA",
+          "on": "E9C1243E0090909090",
+          "off": "C4C17A108650070000"
+        }
+      ]
+    },
+    {
+      "name": "Faster Mounted Gun Bullets",
+      "type": "checkbox",
+      "description": "Mounted gun shots reach their target three times as fast.",
+      "memory": [
+        {
+          "offset": "C53540",
+          "on": "C4C17A1086540700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B15B4AF5E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA00004040C4C1796ECAC5FA59C1E94FDBC1FF",
+          "off": "C4C17A1086540700004D8B9ED00400004D85DB0F84480000004D8B1B4D85DB0F843C0000004C8B15B4AF5E004D85D20F842C0000004D8B52384D85D20F841F0000004981C2A80000004D39DA0F850F00000041BA00004040C4C1796ECAC5FA59C1E94FDBC1FF"
+        },
+        {
+          "offset": "8710EC",
+          "on": "E94F243E0090909090",
+          "off": "C4C17A108654070000"
+        }
+      ]
+    },
+    {
+      "name": "Longer Enemy Gun Pauses",
+      "type": "checkbox",
+      "description": "Enemies on mounted guns wait three times longer between bursts.",
+      "memory": [
+        {
+          "offset": "C53640",
+          "on": "C5F258C1C5FA58C9C4C17A118F5C080000E9DABDC1FF",
+          "off": "C5F258C1C5FA58C9C4C17A118F5C080000E9DABDC1FF"
+        },
+        {
+          "offset": "86F427",
+          "on": "E914423E0090909090",
+          "off": "C4C17A118F5C080000"
+        }
+      ]
+    },
+    {
+      "name": "Faster Railcar",
+      "type": "checkbox",
+      "description": "Railcars cover twice the distance at the same speed setting.",
+      "memory": [
+        {
+          "offset": "C53680",
+          "on": "C5FA108824320000C5F258C9E9AE42C1FF",
+          "off": "C5FA108824320000C5F258C9E9AE42C1FF"
+        },
+        {
+          "offset": "867937",
+          "on": "E944BD3E00909090",
+          "off": "C5FA108824320000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ EQUIPMENT AND AIR ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "8",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Filter Time",
+      "type": "checkbox",
+      "description": "Stop the active gas mask filter from running down.",
+      "memory": [
+        {
+          "offset": "7CFB08",
+          "on": "C5F857C0",
+          "off": "C5F259C4"
+        }
+      ]
+    },
+    {
+      "name": "Refill Active Filter",
+      "type": "checkbox",
+      "description": "Keep your current gas mask filter full.",
+      "memory": [
+        {
+          "offset": "7CFB3A",
+          "on": "C5FA108B64040000",
+          "off": "C5F8288D40FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Longer Filter Life",
+      "type": "checkbox",
+      "description": "Make active filters last about twice as long.",
+      "memory": [
+        {
+          "offset": "7CFA7D",
+          "on": "C5F2590DD71F6400",
+          "off": "C5F2590DBF276400"
+        },
+        {
+          "offset": "7CFA94",
+          "on": "C5F2590DC01F6400",
+          "off": "C5F2590DA8276400"
+        }
+      ]
+    },
+    {
+      "name": "10-Minute Filters",
+      "type": "checkbox",
+      "description": "Each gas mask filter can last up to ten minutes.",
+      "memory": [
+        {
+          "offset": "7CD7E1",
+          "on": "B8580200009090",
+          "off": "0FB780E0150000"
+        },
+        {
+          "offset": "7CDCFB",
+          "on": "B8580200009090",
+          "off": "0FB780E0150000"
+        },
+        {
+          "offset": "7CDE98",
+          "on": "B8580200009090",
+          "off": "0FB780E0150000"
+        },
+        {
+          "offset": "7CE13C",
+          "on": "B8580200009090",
+          "off": "0FB780E0150000"
+        }
+      ]
+    },
+    {
+      "name": "Larger Filter Reserve",
+      "type": "checkbox",
+      "description": "Carry up to one hour of spare filter time.",
+      "memory": [
+        {
+          "offset": "7CEC98",
+          "on": "B8100E00009090",
+          "off": "0FB780E4150000"
+        },
+        {
+          "offset": "7D237A",
+          "on": "B8100E00009090",
+          "off": "0FB780E4150000"
+        },
+        {
+          "offset": "7D23CA",
+          "on": "B8100E00009090",
+          "off": "0FB780E4150000"
+        },
+        {
+          "offset": "7D25E8",
+          "on": "41BF100E00006690",
+          "off": "440FB7BBE4150000"
+        },
+        {
+          "offset": "7D2672",
+          "on": "41BF100E00006690",
+          "off": "440FB7BBE4150000"
+        },
+        {
+          "offset": "7D2797",
+          "on": "B8100E0000EB0B",
+          "off": "6683F8FF750C49"
+        }
+      ]
+    },
+    {
+      "name": "Automatic Filter Change",
+      "type": "checkbox",
+      "description": "Put on a fresh filter automatically when the current one runs out.",
+      "memory": [
+        {
+          "offset": "7CFC03",
+          "on": "9090",
+          "off": "7515"
+        }
+      ]
+    },
+    {
+      "name": "Unbreakable Gas Mask",
+      "type": "checkbox",
+      "description": "Your gas mask never cracks or breaks from hits.",
+      "memory": [
+        {
+          "offset": "307366",
+          "on": "EB2E",
+          "off": "742E"
+        }
+      ]
+    },
+    {
+      "name": "No Scripted Mask Damage",
+      "type": "checkbox",
+      "description": "Story events no longer damage your gas mask.",
+      "memory": [
+        {
+          "offset": "6430F8",
+          "on": "EB7E",
+          "off": "747E"
+        }
+      ]
+    },
+    {
+      "name": "Keep Gas Mask on Death",
+      "type": "checkbox",
+      "description": "Your gas mask stays on when you die.",
+      "memory": [
+        {
+          "offset": "7CF9CE",
+          "on": "E92FFFFFFF90",
+          "off": "0F852EFFFFFF"
+        },
+        {
+          "offset": "7D000E",
+          "on": "9090",
+          "off": "751D"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Battery",
+      "type": "checkbox",
+      "description": "Keep powered equipment from draining the battery.",
+      "memory": [
+        {
+          "offset": "30AE19",
+          "on": "B900000000",
+          "off": "0FB74C111E"
+        },
+        {
+          "offset": "30AEE7",
+          "on": "B800000000",
+          "off": "0FB744081E"
+        }
+      ]
+    },
+    {
+      "name": "Longer Battery Life",
+      "type": "checkbox",
+      "description": "Use half as much battery power.",
+      "memory": [
+        {
+          "offset": "30AE22",
+          "on": "C5F2590DA673B000",
+          "off": "C5F2590D3269B000"
+        },
+        {
+          "offset": "30AEF0",
+          "on": "C5F2590DD872B000",
+          "off": "C5F2590D6468B000"
+        }
+      ]
+    },
+    {
+      "name": "Instant Battery Charge",
+      "type": "checkbox",
+      "description": "A single pump fully charges your battery.",
+      "memory": [
+        {
+          "offset": "8D0DBE",
+          "on": "C5FA100D66095400",
+          "off": "C5F25D0D66095400"
+        }
+      ]
+    },
+    {
+      "name": "-----[ MOVEMENT ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "9",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x1.5",
+      "type": "checkbox",
+      "description": "Move 50 percent faster.",
+      "memory": [
+        {
+          "offset": "3D5541",
+          "on": "C5FA590503C4A300C5FA1145D4C3",
+          "off": "C5FA590503C4A300C5FA1145D4C3"
+        },
+        {
+          "offset": "30BDD1",
+          "on": "E86B970C00",
+          "off": "C5FA1145D4"
+        },
+        {
+          "offset": "30BF20",
+          "on": "E81C960C00",
+          "off": "C5FA1145D4"
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x2",
+      "type": "checkbox",
+      "description": "Move twice as fast at the default speed setting.",
+      "memory": [
+        {
+          "offset": "30BE03",
+          "on": "C5FA1005B559B000",
+          "off": "C5FA1005AD5BB000"
+        },
+        {
+          "offset": "30BE3E",
+          "on": "C5FA10057A59B000",
+          "off": "C5FA10053A28F400"
+        },
+        {
+          "offset": "30BF52",
+          "on": "C5FA10056658B000",
+          "off": "C5FA10055E5AB000"
+        },
+        {
+          "offset": "30BF8E",
+          "on": "C5FA10052A58B000",
+          "off": "C5FA1005EA26F400"
+        }
+      ]
+    },
+    {
+      "name": "Movement Speed x3",
+      "type": "checkbox",
+      "description": "Move three times as fast.",
+      "memory": [
+        {
+          "offset": "C539B0",
+          "on": "C5FA59053CE61B004883C4185BE9FB846BFF",
+          "off": "C5FA59053CE61B004883C4185BE9FB846BFF"
+        },
+        {
+          "offset": "30BEB8",
+          "on": "E9F37A9400",
+          "off": "4883C4185B"
+        },
+        {
+          "offset": "C539E0",
+          "on": "C5FA59050CE61B004883C4185BE98A866BFF",
+          "off": "C5FA59050CE61B004883C4185BE98A866BFF"
+        },
+        {
+          "offset": "30C077",
+          "on": "E964799400",
+          "off": "4883C4185B"
+        }
+      ]
+    },
+    {
+      "name": "Fast Run",
+      "type": "checkbox",
+      "description": "Run faster on foot.",
+      "memory": [
+        {
+          "offset": "30BE77",
+          "on": "C5FA59057561B00090",
+          "off": "C4C17A5987BC090000"
+        },
+        {
+          "offset": "30BFC8",
+          "on": "C5FA59052460B00090",
+          "off": "C4C17A5987BC090000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Sprint",
+      "type": "checkbox",
+      "description": "Cover more ground while sprinting.",
+      "memory": [
+        {
+          "offset": "30BEC7",
+          "on": "C5FA59052561B00090",
+          "off": "C4C17A5987D0090000"
+        },
+        {
+          "offset": "30C00E",
+          "on": "C5FA5905DE5FB00090",
+          "off": "C4C17A5987D0090000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Climb",
+      "type": "checkbox",
+      "description": "Climb ladders faster.",
+      "memory": [
+        {
+          "offset": "30BE97",
+          "on": "C5FA5905555CB00090",
+          "off": "C4C17A5987CC090000"
+        },
+        {
+          "offset": "30BFE8",
+          "on": "C5FA5905045BB00090",
+          "off": "C4C17A5987CC090000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Evade",
+      "type": "checkbox",
+      "description": "Move faster while evading.",
+      "memory": [
+        {
+          "offset": "30BEAF",
+          "on": "C5FA59059D5FB00090",
+          "off": "C4C17A5987D4090000"
+        },
+        {
+          "offset": "30C020",
+          "on": "C5FA59052C5EB00090",
+          "off": "C4C17A5987D4090000"
+        }
+      ]
+    },
+    {
+      "name": "Full Crouch Speed",
+      "type": "checkbox",
+      "description": "Move at normal speed while crouching.",
+      "memory": [
+        {
+          "offset": "30BE62",
+          "on": "C5FA100DC258B00090",
+          "off": "C4C17A108FC8090000"
+        },
+        {
+          "offset": "30BFB3",
+          "on": "C5FA100D7157B00090",
+          "off": "C4C17A108FC8090000"
+        }
+      ]
+    },
+    {
+      "name": "Full Backward Speed",
+      "type": "checkbox",
+      "description": "Walk backward without the usual speed penalty.",
+      "memory": [
+        {
+          "offset": "30BE54",
+          "on": "909090909090909090",
+          "off": "C4C17A5987C4090000"
+        },
+        {
+          "offset": "30BFA5",
+          "on": "909090909090909090",
+          "off": "C4C17A5987C4090000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Backward Run",
+      "type": "checkbox",
+      "description": "Run backward faster.",
+      "memory": [
+        {
+          "offset": "30BE19",
+          "on": "C5FA5905D35CB00090",
+          "off": "C4C17A5987C0090000"
+        },
+        {
+          "offset": "30BF69",
+          "on": "C5FA5905835BB00090",
+          "off": "C4C17A5987C0090000"
+        }
+      ]
+    },
+    {
+      "name": "Full Strafe Speed",
+      "type": "checkbox",
+      "description": "Remove the sideways movement penalty.",
+      "memory": [
+        {
+          "offset": "5A941A",
+          "on": "909090909090909090",
+          "off": "C5FA598488DC090000"
+        }
+      ]
+    },
+    {
+      "name": "Save Position",
+      "type": "checkbox",
+      "description": "Remembers where you are. Switch it off to keep that spot.",
+      "memory": [
+        {
+          "offset": "C53A10",
+          "on": "498DBE701800004989C9488B0D7FAA5E004885C90F8434000000488B89502800004885C90F84240000008B4910890D8DC05B00498B96F00000004889156FC05B00418B96F800000089156AC05B004C89C9E9CA546BFF",
+          "off": "498DBE701800004989C9488B0D7FAA5E004885C90F8434000000488B89502800004885C90F84240000008B4910890D8DC05B00498B96F00000004889156FC05B00418B96F800000089156AC05B004C89C9E9CA546BFF"
+        },
+        {
+          "offset": "308F29",
+          "on": "E9E2AA94009090",
+          "off": "498DBE70180000"
+        }
+      ]
+    },
+    {
+      "name": "Return to Saved Position",
+      "type": "checkbox",
+      "description": "Takes you back to the saved spot in the same level. Switch it off and on to use it again.",
+      "memory": [
+        {
+          "offset": "C53A80",
+          "on": "8B0536975C008B0D48C05B00890542C05B0029C83DF40100000F869E000000488B0DFAA95E004885C90F848E000000488B89502800004885C90F847E0000008B49103B0D08C05B000F856F0000004881EC80000000C4C17C1086C0000000C5FC110424C4C17C1086E0000000C5FC11442420488B05C7BF5B0048894424308B05C4BF5B0089442438C5F857C0C5FC11442440C5FC114424604C89F74889E6488D542440488D4C24504C8D442460498B06FF90600C00004881C480000000498DBE400E0000E936546BFF",
+          "off": "8B0536975C008B0D48C05B00890542C05B0029C83DF40100000F869E000000488B0DFAA95E004885C90F848E000000488B89502800004885C90F847E0000008B49103B0D08C05B000F856F0000004881EC80000000C4C17C1086C0000000C5FC110424C4C17C1086E0000000C5FC11442420488B05C7BF5B0048894424308B05C4BF5B0089442438C5F857C0C5FC11442440C5FC114424604C89F74889E6488D542440488D4C24504C8D442460498B06FF90600C00004881C480000000498DBE400E0000E936546BFF"
+        },
+        {
+          "offset": "308F78",
+          "on": "E903AB94009090",
+          "off": "498DBE400E0000"
+        }
+      ]
+    },
+    {
+      "name": "No Invisible Walls",
+      "type": "checkbox",
+      "description": "Walk past the invisible barriers that close off parts of a level.",
+      "memory": [
+        {
+          "offset": "64C7C2",
+          "on": "E9C900000090",
+          "off": "0F84C8000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ JUMPING ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "A",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "High Jump",
+      "type": "checkbox",
+      "description": "Jump higher while on foot.",
+      "memory": [
+        {
+          "offset": "5A9246",
+          "on": "C5FA5905FE868600",
+          "off": "C5FA5983DC160000"
+        }
+      ]
+    },
+    {
+      "name": "Low Gravity",
+      "type": "checkbox",
+      "description": "Jump higher and fall more slowly.",
+      "memory": [
+        {
+          "offset": "1B3CC0",
+          "on": "C5FA10056CFBC000",
+          "off": "C5FA10054CDBC500"
+        }
+      ]
+    },
+    {
+      "name": "Jump Without Stamina",
+      "type": "checkbox",
+      "description": "Jump even when your stamina is low.",
+      "memory": [
+        {
+          "offset": "5A8DCE",
+          "on": "EB04",
+          "off": "7304"
+        }
+      ]
+    },
+    {
+      "name": "No Jump Cooldown",
+      "type": "checkbox",
+      "description": "Jump again sooner after landing.",
+      "memory": [
+        {
+          "offset": "30942A",
+          "on": "C5F857C090909090",
+          "off": "C5FA1085E8FEFFFF"
+        },
+        {
+          "offset": "30967E",
+          "on": "C5E857D290909090",
+          "off": "C5FA109568FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Keep Jump Strength",
+      "type": "checkbox",
+      "description": "Keep your jump strength on repeated jumps.",
+      "memory": [
+        {
+          "offset": "5A9210",
+          "on": "9090909090909090",
+          "off": "C5F25C88A40B0000"
+        }
+      ]
+    },
+    {
+      "name": "Fast Jump Recovery",
+      "type": "checkbox",
+      "description": "Regain jump strength faster between jumps.",
+      "memory": [
+        {
+          "offset": "5A9B82",
+          "on": "C5FA100D6A848600",
+          "off": "C5FA1088B00B0000"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Jumps",
+      "type": "checkbox",
+      "description": "Try jumping again in midair.",
+      "memory": [
+        {
+          "offset": "5A8DF8",
+          "on": "9090",
+          "off": "7419"
+        },
+        {
+          "offset": "5A8E04",
+          "on": "9090",
+          "off": "750D"
+        },
+        {
+          "offset": "5A8E10",
+          "on": "B00190",
+          "off": "0F95C0"
+        }
+      ]
+    },
+    {
+      "name": "No Landing Delay",
+      "type": "checkbox",
+      "description": "Move again sooner after touching down.",
+      "memory": [
+        {
+          "offset": "5AA0AD",
+          "on": "C5F857C09090909090",
+          "off": "C5FA108491FC080000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ LOOT ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "B",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Loot x2",
+      "type": "checkbox",
+      "description": "Receive twice as much regular loot.",
+      "memory": [
+        {
+          "offset": "31ECA9",
+          "on": "C5FA59054733AF00",
+          "off": "C5FA5905AB2AAF00"
+        },
+        {
+          "offset": "339888",
+          "on": "C5FA59056887AD00",
+          "off": "C5FA5905CC7EAD00"
+        },
+        {
+          "offset": "339913",
+          "on": "C5FA5905DD86AD00",
+          "off": "C5FA5905417EAD00"
+        },
+        {
+          "offset": "33F809",
+          "on": "C5FA5905E727AD00",
+          "off": "C5FA59054B1FAD00"
+        },
+        {
+          "offset": "58191D",
+          "on": "C5FA5905D3068900",
+          "off": "C5FA590537FE8800"
+        }
+      ]
+    },
+    {
+      "name": "Loot x5",
+      "type": "checkbox",
+      "description": "Receive five times as much regular loot.",
+      "memory": [
+        {
+          "offset": "3C07D1",
+          "on": "0FB744010C8D0480C3",
+          "off": "0FB744010C8D0480C3"
+        },
+        {
+          "offset": "31ECA0",
+          "on": "E82C1B0A00",
+          "off": "0FB744010C"
+        },
+        {
+          "offset": "33987F",
+          "on": "E84D6F0800",
+          "off": "0FB744010C"
+        },
+        {
+          "offset": "33990A",
+          "on": "E8C26E0800",
+          "off": "0FB744010C"
+        },
+        {
+          "offset": "33F800",
+          "on": "E8CC0F0800",
+          "off": "0FB744010C"
+        },
+        {
+          "offset": "C53820",
+          "on": "0FB6C0486BC034488B090FB744010C8D0480E9E2E092FF",
+          "off": "0FB6C0486BC034488B090FB744010C8D0480E9E2E092FF"
+        },
+        {
+          "offset": "58190A",
+          "on": "E9111F6D009090",
+          "off": "0FB6C0486BC034"
+        }
+      ]
+    },
+    {
+      "name": "Loot x10",
+      "type": "checkbox",
+      "description": "Receive ten times as much regular loot.",
+      "memory": [
+        {
+          "offset": "C53850",
+          "on": "498B8F580C00000FB6C0486BC034488B090FB744010C8D048001C04883042411C3",
+          "off": "498B8F580C00000FB6C0486BC034488B090FB744010C8D048001C04883042411C3"
+        },
+        {
+          "offset": "C53890",
+          "on": "488B8B580C00000FB6C0486BC034488B090FB744010C8D048001C0E9F5B36CFF",
+          "off": "488B8B580C00000FB6C0486BC034488B090FB744010C8D048001C0E9F5B36CFF"
+        },
+        {
+          "offset": "31EC8F",
+          "on": "E9FC4B93009090",
+          "off": "488B8B580C0000"
+        },
+        {
+          "offset": "C538C0",
+          "on": "488B89580C0000488B090FB744010C8D048001C0E92CBF6EFF",
+          "off": "488B89580C0000488B090FB744010C8D048001C0E92CBF6EFF"
+        },
+        {
+          "offset": "33F7F6",
+          "on": "E9C54091009090",
+          "off": "488B89580C0000"
+        },
+        {
+          "offset": "33986E",
+          "on": "E8DD9F9100",
+          "off": "498B8F580C"
+        },
+        {
+          "offset": "3398F9",
+          "on": "E8529F9100",
+          "off": "498B8F580C"
+        },
+        {
+          "offset": "581903",
+          "on": "E8481F6D00",
+          "off": "498B8F580C"
+        }
+      ]
+    },
+    {
+      "name": "Currency Loot x2",
+      "type": "checkbox",
+      "description": "Double the amount of military-grade rounds from loot.",
+      "memory": [
+        {
+          "offset": "30540C",
+          "on": "C5FA5905E4CBB000",
+          "off": "C5FA590548C3B000"
+        }
+      ]
+    },
+    {
+      "name": "Currency Loot x5",
+      "type": "checkbox",
+      "description": "Find five times as many military-grade rounds.",
+      "memory": [
+        {
+          "offset": "3CE2E1",
+          "on": "0FB744080E8D0480C3",
+          "off": "0FB744080E8D0480C3"
+        },
+        {
+          "offset": "305403",
+          "on": "E8D98E0C00",
+          "off": "0FB744080E"
+        }
+      ]
+    },
+    {
+      "name": "Currency Loot x10",
+      "type": "checkbox",
+      "description": "Find ten times as many military-grade rounds.",
+      "memory": [
+        {
+          "offset": "C538F0",
+          "on": "488B87B8010000E8EB1A6BFFC5FA59053CDE1B00C3",
+          "off": "488B87B8010000E8EB1A6BFFC5FA59053CDE1B00C3"
+        },
+        {
+          "offset": "3053E0",
+          "on": "E90BE594009090",
+          "off": "488B87B8010000"
+        }
+      ]
+    },
+    {
+      "name": "Medkit Loot x2",
+      "type": "checkbox",
+      "description": "Double the amount of medkits from pickups.",
+      "memory": [
+        {
+          "offset": "30544C",
+          "on": "C5FA5905A4CBB000",
+          "off": "C5FA590508C3B000"
+        }
+      ]
+    },
+    {
+      "name": "Medkit Loot x5",
+      "type": "checkbox",
+      "description": "Pick up five times as many medkits.",
+      "memory": [
+        {
+          "offset": "3CE751",
+          "on": "0FB74408188D0480C3",
+          "off": "0FB74408188D0480C3"
+        },
+        {
+          "offset": "305443",
+          "on": "E809930C00",
+          "off": "0FB7440818"
+        }
+      ]
+    },
+    {
+      "name": "Medkit Loot x10",
+      "type": "checkbox",
+      "description": "Pick up ten times as many medkits.",
+      "memory": [
+        {
+          "offset": "C53920",
+          "on": "488B87B8010000E8FB1A6BFFC5FA59050CDE1B00C3",
+          "off": "488B87B8010000E8FB1A6BFFC5FA59050CDE1B00C3"
+        },
+        {
+          "offset": "305420",
+          "on": "E9FBE494009090",
+          "off": "488B87B8010000"
+        }
+      ]
+    },
+    {
+      "name": "Filter Loot x2",
+      "type": "checkbox",
+      "description": "Double the amount of filter time from pickups.",
+      "memory": [
+        {
+          "offset": "7D2708",
+          "on": "C5FA5905E8F86300",
+          "off": "C5FA59054CF06300"
+        },
+        {
+          "offset": "7D2772",
+          "on": "C5FA59057EF86300",
+          "off": "C5FA5905E2EF6300"
+        }
+      ]
+    },
+    {
+      "name": "Filter Loot x5",
+      "type": "checkbox",
+      "description": "Get five times as much filter time from pickups.",
+      "memory": [
+        {
+          "offset": "3CF751",
+          "on": "0FB744011A8D0480C3",
+          "off": "0FB744011A8D0480C3"
+        },
+        {
+          "offset": "7D26FF",
+          "on": "E84DD0BFFF",
+          "off": "0FB744011A"
+        },
+        {
+          "offset": "7D2769",
+          "on": "E8E3CFBFFF",
+          "off": "0FB744011A"
+        }
+      ]
+    },
+    {
+      "name": "Filter Loot x10",
+      "type": "checkbox",
+      "description": "Get ten times as much filter time from pickups.",
+      "memory": [
+        {
+          "offset": "C53950",
+          "on": "498B8E580C00000FB6C0486BC034488B090FB744011A8D048001C0E994EDB7FF",
+          "off": "498B8E580C00000FB6C0486BC034488B090FB744011A8D048001C0E994EDB7FF"
+        },
+        {
+          "offset": "7D26EE",
+          "on": "E95D1248009090",
+          "off": "498B8E580C0000"
+        },
+        {
+          "offset": "C53980",
+          "on": "498B8F580C00000FB6C0486BC034488B090FB744011A8D048001C0E9CEEDB7FF",
+          "off": "498B8F580C00000FB6C0486BC034488B090FB744011A8D048001C0E9CEEDB7FF"
+        },
+        {
+          "offset": "7D2758",
+          "on": "E9231248009090",
+          "off": "498B8F580C0000"
+        }
+      ]
+    },
+    {
+      "name": "Longer Interaction Range",
+      "type": "checkbox",
+      "description": "Use objects and pick up items from farther away after loading a level.",
+      "memory": [
+        {
+          "offset": "C53E20",
+          "on": "C5FA58C0C5FA114324E945C147FFCCCC",
+          "off": "C5FA58C0C5FA114324E945C147FFCCCC"
+        },
+        {
+          "offset": "CFF6E",
+          "on": "E9AD3EB800",
+          "off": "C5FA114324"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CURRENCY AND TRADING ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "C",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Military-Grade Rounds",
+      "type": "checkbox",
+      "description": "Keep a balance of 10,999 military-grade rounds for trading.",
+      "memory": [
+        {
+          "offset": "7C502E",
+          "on": "E9D600000090",
+          "off": "0F85D5000000"
+        },
+        {
+          "offset": "7C515D",
+          "on": "31C990",
+          "off": "0F94C1"
+        }
+      ]
+    },
+    {
+      "name": "No Money Decrease",
+      "type": "checkbox",
+      "description": "Keep your military-grade rounds when you spend them.",
+      "memory": [
+        {
+          "offset": "7C5205",
+          "on": "909090",
+          "off": "4429F8"
+        },
+        {
+          "offset": "7C5313",
+          "on": "909090",
+          "off": "4429F8"
+        }
+      ]
+    },
+    {
+      "name": "Trade Income x2",
+      "type": "checkbox",
+      "description": "Earn twice the usual military-grade rounds from trade credits.",
+      "memory": [
+        {
+          "offset": "3D3451",
+          "on": "488B4DC001C9498B1C24E9D11D3F00",
+          "off": "488B4DC001C9498B1C24E9D11D3F00"
+        },
+        {
+          "offset": "7C5229",
+          "on": "E923E2C0FF",
+          "off": "488B4DC049"
+        }
+      ]
+    },
+    {
+      "name": "Trade Income x8",
+      "type": "checkbox",
+      "description": "Earn eight times the usual military-grade rounds from trade credits.",
+      "memory": [
+        {
+          "offset": "7C5234",
+          "on": "8D34C8",
+          "off": "8D3408"
+        }
+      ]
+    },
+    {
+      "name": "Free Weapons",
+      "type": "checkbox",
+      "description": "Buy or exchange weapons without paying the trader.",
+      "memory": [
+        {
+          "offset": "577EC6",
+          "on": "31F6",
+          "off": "F7DE"
+        },
+        {
+          "offset": "578154",
+          "on": "4531FF",
+          "off": "4529E7"
+        }
+      ]
+    },
+    {
+      "name": "Cheap Weapons",
+      "type": "checkbox",
+      "description": "Reduce the asking price for weapons.",
+      "memory": [
+        {
+          "offset": "576B8E",
+          "on": "B801000000",
+          "off": "0FB7440122"
+        },
+        {
+          "offset": "577EA4",
+          "on": "B801000000",
+          "off": "0FB7440122"
+        },
+        {
+          "offset": "5780C1",
+          "on": "B801000000",
+          "off": "0FB7440122"
+        },
+        {
+          "offset": "578374",
+          "on": "B801000000",
+          "off": "0FB7440122"
+        }
+      ]
+    },
+    {
+      "name": "High Weapon Resale Value",
+      "type": "checkbox",
+      "description": "Receive more rounds when you sell a weapon.",
+      "memory": [
+        {
+          "offset": "5718CC",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        },
+        {
+          "offset": "575CBA",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        },
+        {
+          "offset": "577D76",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        },
+        {
+          "offset": "577FBC",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        },
+        {
+          "offset": "578137",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        },
+        {
+          "offset": "5783E2",
+          "on": "B800020000",
+          "off": "0FB7440120"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapon Upgrades",
+      "type": "checkbox",
+      "description": "Every weapon trader offers all upgrades that fit your weapons.",
+      "memory": [
+        {
+          "offset": "5DA2D5",
+          "on": "9090",
+          "off": "74DC"
+        }
+      ]
+    },
+    {
+      "name": "Free Weapon Upgrades",
+      "type": "checkbox",
+      "description": "Install supported weapon upgrades without spending rounds.",
+      "memory": [
+        {
+          "offset": "573158",
+          "on": "31F690",
+          "off": "4489FE"
+        },
+        {
+          "offset": "57467A",
+          "on": "31F690909090",
+          "off": "03B3F4100000"
+        }
+      ]
+    },
+    {
+      "name": "Cheap Ammo",
+      "type": "checkbox",
+      "description": "Pay one round for a supported ammunition purchase.",
+      "memory": [
+        {
+          "offset": "5C6473",
+          "on": "6A01415C90",
+          "off": "C461FA2CE0"
+        }
+      ]
+    },
+    {
+      "name": "Free Ammo Purchases",
+      "type": "checkbox",
+      "description": "Buy ammunition without spending military-grade rounds.",
+      "memory": [
+        {
+          "offset": "5C6551",
+          "on": "31F690",
+          "off": "4489E6"
+        }
+      ]
+    },
+    {
+      "name": "Free Supplies",
+      "type": "checkbox",
+      "description": "Buy supported supplies without spending military-grade rounds.",
+      "memory": [
+        {
+          "offset": "5C800F",
+          "on": "31F690",
+          "off": "4489EE"
+        }
+      ]
+    },
+    {
+      "name": "High Ammo Resale Value",
+      "type": "checkbox",
+      "description": "Receive more rounds when selling ammunition or supplies.",
+      "memory": [
+        {
+          "offset": "5C5F7C",
+          "on": "B800020000",
+          "off": "0FB7440124"
+        },
+        {
+          "offset": "5C67F5",
+          "on": "B800020000",
+          "off": "0FB7440124"
+        },
+        {
+          "offset": "5C7906",
+          "on": "B800020000",
+          "off": "0FB7440124"
+        },
+        {
+          "offset": "5C83DA",
+          "on": "B800020000",
+          "off": "0FB7440124"
+        }
+      ]
+    },
+    {
+      "name": "Free Story Payments",
+      "type": "checkbox",
+      "description": "Pay nothing when characters ask for military-grade rounds.",
+      "memory": [
+        {
+          "offset": "7F0618",
+          "on": "31F690909090",
+          "off": "8BB308010000"
+        }
+      ]
+    },
+    {
+      "name": "Free Story Weapon Deals",
+      "type": "checkbox",
+      "description": "Take weapons offered in story deals without paying.",
+      "memory": [
+        {
+          "offset": "C536C0",
+          "on": "4429E641BCB000000085F60F8E0200000031F6E95AC9B9FF",
+          "off": "4429E641BCB000000085F60F8E0200000031F6E95AC9B9FF"
+        },
+        {
+          "offset": "7F0029",
+          "on": "E99236460090909090",
+          "off": "4429E641BCB0000000"
+        }
+      ]
+    },
+    {
+      "name": "-----[ KARMA AND DIARY ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "D",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "No Negative Karma",
+      "type": "checkbox",
+      "description": "Prevent new moral choices from costing karma.",
+      "memory": [
+        {
+          "offset": "64C221",
+          "on": "31F685D20F4FF24889C2C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "64D630",
+          "on": "E8ECEBFFFF",
+          "off": "89D64889C2"
+        }
+      ]
+    },
+    {
+      "name": "Positive Karma x2",
+      "type": "checkbox",
+      "description": "Earn twice as many points from positive choices.",
+      "memory": [
+        {
+          "offset": "C53700",
+          "on": "85F60F8E0200000001F6554889E54157E931BA6BFF",
+          "off": "85F60F8E0200000001F6554889E54157E931BA6BFF"
+        },
+        {
+          "offset": "30F140",
+          "on": "E9BB45940090",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Positive Karma x5",
+      "type": "checkbox",
+      "description": "Earn five times as many points from positive choices.",
+      "memory": [
+        {
+          "offset": "C53740",
+          "on": "4585F60F8E04000000456BF605498B842418180000E937BA6BFF",
+          "off": "4585F60F8E04000000456BF605498B842418180000E937BA6BFF"
+        },
+        {
+          "offset": "30F189",
+          "on": "E9B2459400909090",
+          "off": "498B842418180000"
+        }
+      ]
+    },
+    {
+      "name": "Positive Karma x10",
+      "type": "checkbox",
+      "description": "Earn ten times as many points from positive choices.",
+      "memory": [
+        {
+          "offset": "30C1B1",
+          "on": "4889D34189F685F67E04446BF60AC3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "30F152",
+          "on": "E85AD0FFFF90",
+          "off": "4889D34189F6"
+        }
+      ]
+    },
+    {
+      "name": "Huge Karma Rewards",
+      "type": "checkbox",
+      "description": "A single positive choice earns enough karma for the good ending.",
+      "memory": [
+        {
+          "offset": "C53780",
+          "on": "4585F60F8E100000004183FE370F8D0600000041BE37000000410FB78C2422180000E902BA6BFF",
+          "off": "4585F60F8E100000004183FE370F8D0600000041BE37000000410FB78C2422180000E902BA6BFF"
+        },
+        {
+          "offset": "30F1A0",
+          "on": "E9DB45940090909090",
+          "off": "410FB78C2422180000"
+        }
+      ]
+    },
+    {
+      "name": "Pass Final Karma Check",
+      "type": "checkbox",
+      "description": "Qualify for the good ending while keeping the final choice.",
+      "memory": [
+        {
+          "offset": "64C6A1",
+          "on": "83FE320F85462BCCFFB801000000C3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "64D65E",
+          "on": "E83EF0FFFF",
+          "off": "E88D1BCCFF"
+        }
+      ]
+    },
+    {
+      "name": "Fail Final Karma Check",
+      "type": "checkbox",
+      "description": "Take the low-karma route at the final check.",
+      "memory": [
+        {
+          "offset": "30CC11",
+          "on": "4889F789D683FA3275036BF27FC3",
+          "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        },
+        {
+          "offset": "64D659",
+          "on": "E8B3F5CBFF",
+          "off": "4889F789D6"
+        }
+      ]
+    },
+    {
+      "name": "Collect All Diary Pages",
+      "type": "checkbox",
+      "description": "Picking up any diary page adds every page to your diary for good.",
+      "memory": [
+        {
+          "offset": "C53C00",
+          "on": "8B83A00000002D3101000083F8320F873300000041BF310100004C89F74489FAB9FFFFFFFF41B801000000C7042401000000E8D96B45FF41FFC74181FF630100000F8ED3FFFFFF488B034889DFE9E999A1FF",
+          "off": "8B83A00000002D3101000083F8320F873300000041BF310100004C89F74489FAB9FFFFFFFF41B801000000C7042401000000E8D96B45FF41FFC74181FF630100000F8ED3FFFFFF488B034889DFE9E999A1FF"
+        },
+        {
+          "offset": "66D635",
+          "on": "E9C6655E0090",
+          "off": "488B034889DF"
+        }
+      ]
+    },
+    {
+      "name": "Show All Diary Entries",
+      "type": "checkbox",
+      "description": "Read uncollected pages in the diary menu.",
+      "memory": [
+        {
+          "offset": "8DBE46",
+          "on": "9090",
+          "off": "7463"
+        }
+      ]
+    },
+    {
+      "name": "-----[ GAME SPEED AND PROGRESSION ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "E",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Slow Motion",
+      "type": "checkbox",
+      "description": "Run the whole game at half speed.",
+      "memory": [
+        {
+          "offset": "254E1",
+          "on": "C5F2590557DAD900",
+          "off": "C5F25905D3C9DE00"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x1.5",
+      "type": "checkbox",
+      "description": "Run the whole game 50 percent faster.",
+      "memory": [
+        {
+          "offset": "C52F00",
+          "on": "4D0FAFE64F8D246449D1ECBE88130000E957263DFF",
+          "off": "4D0FAFE64F8D246449D1ECBE88130000E957263DFF"
+        },
+        {
+          "offset": "25563",
+          "on": "E998D9C20090909090",
+          "off": "4D0FAFE6BE88130000"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "type": "checkbox",
+      "description": "Run the whole game twice as fast.",
+      "memory": [
+        {
+          "offset": "25570",
+          "on": "49C1EC09",
+          "off": "49C1EC0A"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Chapters",
+      "type": "checkbox",
+      "description": "Start any chapter from the chapter menu.",
+      "memory": [
+        {
+          "offset": "F79F0",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Auto Save",
+      "type": "checkbox",
+      "description": "Save your progress about once a minute.",
+      "memory": [
+        {
+          "offset": "C537C0",
+          "on": "85F60F841E0000008B05EE995C000FB7C039F00F830D00000057565231F6E84DCE3CFF5A5E5F554889E54157E905576BFF",
+          "off": "85F60F841E0000008B05EE995C000FB7C039F00F830D00000057565231F6E84DCE3CFF5A5E5F554889E54157E905576BFF"
+        },
+        {
+          "offset": "308EF0",
+          "on": "E9CBA8940090",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "-----[ CAMERA AND HUD ]-----",
+      "type": "checkbox",
+      "description": "",
+      "memory": [
+        {
+          "offset": "F",
+          "on": "CC",
+          "off": "CC"
+        }
+      ]
+    },
+    {
+      "name": "Wide Field of View",
+      "type": "checkbox",
+      "description": "See more of your surroundings.",
+      "memory": [
+        {
+          "offset": "77265",
+          "on": "488D0D14A9D900",
+          "off": "488D0DC40D1901"
+        }
+      ]
+    },
+    {
+      "name": "No Camera Shake",
+      "type": "checkbox",
+      "description": "Keep the view steady when you get hit or something explodes.",
+      "memory": [
+        {
+          "offset": "5D5E90",
+          "on": "C3",
+          "off": "55"
+        },
+        {
+          "offset": "8C33F0",
+          "on": "E90F0100009090",
+          "off": "488D05A9B09700"
+        }
+      ]
+    },
+    {
+      "name": "No Sprint Camera Bob",
+      "type": "checkbox",
+      "description": "Keep the view level while sprinting.",
+      "memory": [
+        {
+          "offset": "30B34A",
+          "on": "EB43",
+          "off": "7443"
+        }
+      ]
+    },
+    {
+      "name": "No Blood Splatter",
+      "type": "checkbox",
+      "description": "Keep enemy blood off your screen.",
+      "memory": [
+        {
+          "offset": "310040",
+          "on": "E98D00000090",
+          "off": "0F838C000000"
+        }
+      ]
+    },
+    {
+      "name": "Hide HUD",
+      "type": "checkbox",
+      "description": "Hide the entire on-screen display.",
+      "memory": [
+        {
+          "offset": "54DF6A",
+          "on": "E91F03000090",
+          "off": "0F851E030000"
+        }
+      ]
+    },
+    {
+      "name": "Hide Crosshair",
+      "type": "checkbox",
+      "description": "Hide the aiming reticle during gameplay.",
+      "memory": [
+        {
+          "offset": "54E228",
+          "on": "EB54",
+          "off": "7454"
+        }
+      ]
+    },
+    {
+      "name": "Hide Laser",
+      "type": "checkbox",
+      "description": "Hide the laser sight on supported weapons.",
+      "memory": [
+        {
+          "offset": "32EAEC",
+          "on": "B10090",
+          "off": "0F95C1"
+        }
+      ]
+    },
+    {
+      "name": "Show Rangefinder",
+      "type": "checkbox",
+      "description": "Enable distance readings on compatible weapons.",
+      "memory": [
+        {
+          "offset": "32EB07",
+          "on": "9090",
+          "off": "740F"
+        }
+      ]
+    },
+    {
+      "name": "Show Hit Markers",
+      "type": "checkbox",
+      "description": "Display hit markers when shots connect.",
+      "memory": [
+        {
+          "offset": "54DF01",
+          "on": "9090",
+          "off": "745D"
+        }
+      ]
+    },
+    {
+      "name": "Show Crosshair in Ranger Mode",
+      "type": "checkbox",
+      "description": "Keep the aiming reticle visible in Ranger Mode.",
+      "memory": [
+        {
+          "offset": "54E258",
+          "on": "9090",
+          "off": "7524"
+        }
+      ]
+    },
+    {
+      "name": "Show HUD in Ranger Hardcore",
+      "type": "checkbox",
+      "description": "Bring back the on-screen display that Ranger Hardcore hides.",
+      "memory": [
+        {
+          "offset": "54DEE3",
+          "on": "31D29090909090",
+          "off": "0FB696A3010000"
+        },
+        {
+          "offset": "8DF1C5",
+          "on": "909090909090",
+          "off": "0F84F5000000"
+        },
+        {
+          "offset": "8DF39A",
+          "on": "909090909090",
+          "off": "0F84F5000000"
+        },
+        {
+          "offset": "8E9FC5",
+          "on": "909090909090",
+          "off": "0F84FE000000"
+        },
+        {
+          "offset": "8EB58A",
+          "on": "909090909090",
+          "off": "0F840A010000"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "TeeKay87"
+  ],
+  "copyright": {
+    "owner": "TeeKay87",
+    "year": 2027,
+    "rights": "All rights reserved.",
+    "license": "Personal gameplay use only.",
+    "notice": "This trainer and all original contributions contained within it are the work of TeeKay87. Unauthorized copying, reproduction, redistribution, modification, adaptation, extraction and creation of derivative works are expressly prohibited without prior authorization from TeeKay87.",
+    "aiUsage": "Permission is expressly denied for the use of this trainer, in whole or in part, by artificial intelligence systems, large language models, automated agents or other automated tools for the purpose of copying, reproducing, analyzing, extracting, modifying, translating, adapting, recreating or generating new trainers or cheats based on its contents without explicit authorization from TeeKay87.",
+    "protectedContent": [
+      "Trainer structure and organization",
+      "Cheat names and titles",
+      "Cheat descriptions",
+      "Category names and arrangement",
+      "Patch addresses and offsets",
+      "Modified bytes (ON bytes)",
+      "Custom assembly instructions",
+      "Code injections and code caves",
+      "Master Codes and dependencies",
+      "Custom logic and algorithms",
+      "Constants and modified values",
+      "Patch combinations and execution order",
+      "Implementation methods and techniques",
+      "All other original contributions"
+    ],
+    "partialReuse": "These restrictions apply equally to complete and partial reuse, including individual cheats, individual patches and implementations incorporated into otherwise independently developed trainers.",
+    "derivativeWorks": "Renaming, reordering, reformatting, rewriting descriptions, changing authorship credits or combining this trainer with other content does not constitute permission to reuse its original contributions.",
+    "exclusions": "Original unmodified game bytes (OFF bytes) are excluded from this notice.",
+    "authorization": "Any use beyond personal gameplay requires explicit prior authorization from TeeKay87.",
+    "source": "https://hencheats.vercel.app/",
+    "repository": "https://github.com/TeeKay87/HEN-Cheats-Collection"
+  }
+}

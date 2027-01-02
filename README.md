@@ -122,6 +122,8 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2027-01-02 | ADDED | PPSA38240 | 01.000.000 | [Metro Last Light Redux](https://hencheats.vercel.app/game/PPSA38240/01.000.000) |
+| 2027-01-02 | ADDED | PPSA38292 | 01.000.000 | [Metro 2033 Redux](https://hencheats.vercel.app/game/PPSA38292/01.000.000) |
 | 2027-01-02 | ADDED | PPSA98200 | 01.108.000 | [God of War: Ascension](https://hencheats.vercel.app/game/PPSA98200/01.108.000) |
 | 2027-01-02 | ADDED | PPSA04650 | 02.000.000 | [The House of The Dead: Remake](https://hencheats.vercel.app/game/PPSA04650/02.000.000) |
 | 2027-01-02 | UPDATE | PPSA01285 | 03.000.005 | [Returnal](https://hencheats.vercel.app/game/PPSA01285/03.000.005) |
