@@ -3,9 +3,6 @@
   "id": "PPSA04021",
   "version": "05.000.600",
   "process": "eboot.bin",
-  "credits": [
-    "TeeKay87"
-  ],
   "mods": [
     {
       "name": "Master Code",
@@ -265,6 +262,18 @@
           "off": "0000CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
         },
         {
+          "offset": "30A3A38",
+          "absolute": false,
+          "on": "66833DE7B53E01000F84FAAE77FD4883EC48C4C1781000C5F8110424C4C178104010C5F811442410C4C178104020C5F8114424204D8B50304C89542430E926010000",
+          "off": "66833DE7B53E01000F84FAAE77FD4883EC48C4C1781000C5F8110424C4C178104010C5F811442410C4C178104020C5F8114424204D8B50304C89542430E926010000"
+        },
+        {
+          "offset": "30A3BA0",
+          "absolute": false,
+          "on": "440FB6157FB43E014585D27412458B580C4585DB7E09450FAFDA44895C240C440FB61561B43E014585D27412458B58144585DB7E09450FAFDA44895C24144989E0E85AAD77FD4883C448C3",
+          "off": "440FB6157FB43E014585D27412458B580C4585DB7E09450FAFDA44895C240C440FB61561B43E014585D27412458B58144585DB7E09450FAFDA44895C24144989E0E85AAD77FD4883C448C3"
+        },
+        {
           "offset": "18D90E",
           "absolute": false,
           "on": "E9465BF102",
@@ -353,6 +362,12 @@
           "absolute": false,
           "on": "E9AA4C7401",
           "off": "FFD0488B33"
+        },
+        {
+          "offset": "8094E9",
+          "absolute": false,
+          "on": "E84AA58902",
+          "off": "E852540100"
         }
       ]
     },
@@ -1545,10 +1560,40 @@
       "type": "checkbox",
       "memory": [
         {
-          "offset": "800680",
+          "offset": "448F840",
           "absolute": false,
-          "on": "B001",
-          "off": "31C0"
+          "on": "210A0000000000000000000000000000",
+          "off": "210A0000000000000000000000000000"
+        },
+        {
+          "offset": "30A2F10",
+          "absolute": false,
+          "on": "458B56104C8B1DAD4F6F014D8B9B181801004F8B14D34D85D20F84900000004D8B124D85D20F848400000041813A43616E4C745A41813A48617353757241817A0470656E74756841817A08456E6F75755E41817A0C6768506F755441817A1069",
+          "off": "458B56104C8B1DAD4F6F014D8B9B181801004F8B14D34D85D20F84900000004D8B124D85D20F848400000041813A43616E4C745A41813A48617353757241817A0470656E74756841817A08456E6F75755E41817A0C6768506F755441817A1069"
+        },
+        {
+          "offset": "30A2F70",
+          "absolute": false,
+          "on": "6E7473754A41807A140075434883EC204C8D15B9C83E014C89142448C7442408020000004C8DB42478FFFFFFEB2141817A046561726E751741817A08536B696C750D6641837A0C6C7505E9D102000048C783A000000000000000E925C08BFE",
+          "off": "6E7473754A41807A140075434883EC204C8D15B9C83E014C89142448C7442408020000004C8DB42478FFFFFFEB2141817A046561726E751741817A08536B696C750D6641837A0C6C7505E9D102000048C783A000000000000000E925C08BFE"
+        },
+        {
+          "offset": "30A3290",
+          "absolute": false,
+          "on": "4181BE9000000020050000723D4D8B96880000004180BAD000000018752C4180BAB10400001875224881EC6005000041BB200500004B8B441AF84A89441C184183EB0875F0E9CE09000048C783A000000000000000E90ABD8BFE",
+          "off": "4181BE9000000020050000723D4D8B96880000004180BAD000000018752C4180BAB10400001875224881EC6005000041BB200500004B8B441AF84A89441C184183EB0875F0E9CE09000048C783A000000000000000E90ABD8BFE"
+        },
+        {
+          "offset": "30A3CA8",
+          "absolute": false,
+          "on": "66C78424F000000017DEC68424F2000000034C8D5424204C89142448C7442408200500004C8DB42478FFFFFF48C783A000000000000000E910B38BFE",
+          "off": "66C78424F000000017DEC68424F2000000034C8D5424204C89142448C7442408200500004C8DB42478FFFFFF48C783A000000000000000E910B38BFE"
+        },
+        {
+          "offset": "195EFE9",
+          "absolute": false,
+          "on": "E9223F7401",
+          "off": "48C783A000"
         }
       ]
     },
@@ -1833,40 +1878,40 @@
     },
     {
       "name": "Loot Chance x2",
-      "description": "Sets the loot chance multiplier to 2. Use one loot chance option.",
+      "description": "Many random loot drops become twice as likely. Use one loot chance option.",
       "type": "checkbox",
       "memory": [
         {
-          "offset": "ACBEA3",
+          "offset": "AFA716",
           "absolute": false,
-          "on": "B80000004089039090",
-          "off": "C5FA1045BCC5FA1103"
+          "on": "1E17",
+          "off": "9ACE"
         }
       ]
     },
     {
       "name": "Loot Chance x5",
-      "description": "Sets the loot chance multiplier to 5. Use one loot chance option.",
+      "description": "Many random loot drops become five times as likely. Use one loot chance option.",
       "type": "checkbox",
       "memory": [
         {
-          "offset": "ACBEA3",
+          "offset": "AFA716",
           "absolute": false,
-          "on": "B80000A04089039090",
-          "off": "C5FA1045BCC5FA1103"
+          "on": "5606",
+          "off": "9ACE"
         }
       ]
     },
     {
       "name": "Loot Chance x10",
-      "description": "Sets the loot chance multiplier to 10. Use one loot chance option.",
+      "description": "Many random loot drops become ten times as likely. Use one loot chance option.",
       "type": "checkbox",
       "memory": [
         {
-          "offset": "ACBEA3",
+          "offset": "AFA716",
           "absolute": false,
-          "on": "B80000204189039090",
-          "off": "C5FA1045BCC5FA1103"
+          "on": "7A08",
+          "off": "9ACE"
         }
       ]
     },
@@ -1911,14 +1956,38 @@
     },
     {
       "name": "Ignore Craftsman Level",
-      "description": "Allows lower-level craftsmen to make advanced gear.",
+      "description": "Any craftsman can make gear of every level.",
       "type": "checkbox",
       "memory": [
         {
-          "offset": "AE83CE",
+          "offset": "448F800",
           "absolute": false,
-          "on": "31C090909090",
-          "off": "8B80F0000000"
+          "on": "21090400000000000000000000000000",
+          "off": "21090400000000000000000000000000"
+        },
+        {
+          "offset": "30A2E10",
+          "absolute": false,
+          "on": "458B56104C8B1DAD506F014D8B9B181801004F8B14D34D85D20F84C60000004D8B124D85D20F84BA00000041813A476574430F85AD00000041817A04726166740F859F00000041817A08736D616E0F859100000041817A0C4C6576650F858300",
+          "off": "458B56104C8B1DAD506F014D8B9B181801004F8B14D34D85D20F84C60000004D8B124D85D20F84BA00000041813A476574430F85AD00000041817A04726166740F859F00000041817A08736D616E0F859100000041817A0C4C6576650F858300"
+        },
+        {
+          "offset": "30A2E70",
+          "absolute": false,
+          "on": "00006641837A106C757B4C8B5E184D85DB7472458B53104C8B1D3A506F014D8B9B181801004F8B14D34D85D274574D8B124D85D2744F41813A43616E43754641817A0472616674753C41817A0853636865753241817A0C6D6174697528664183",
+          "off": "00006641837A106C757B4C8B5E184D85DB7472458B53104C8B1D3A506F014D8B9B181801004F8B14D34D85D274574D8B124D85D2744F41813A43616E43754641817A0472616674753C41817A0853636865753241817A0C6D6174697528664183"
+        },
+        {
+          "offset": "30A2ED0",
+          "absolute": false,
+          "on": "7A106375204883EC204C8D1520C93E014C89142448C7442408030000004C8DB42478FFFFFF4C89AB80000000E9D0C08BFE",
+          "off": "7A106375204883EC204C8D1520C93E014C89142448C7442408030000004C8DB42478FFFFFF4C89AB80000000E9D0C08BFE"
+        },
+        {
+          "offset": "195EFCA",
+          "absolute": false,
+          "on": "E9413E7401",
+          "off": "4C89AB8000"
         }
       ]
     },
@@ -2275,10 +2344,28 @@
       "type": "checkbox",
       "memory": [
         {
-          "offset": "50E19",
+          "offset": "448F820",
           "absolute": false,
-          "on": "B0019090909090",
-          "off": "0FB6872B050000"
+          "on": "210A0000000000000000000000000000",
+          "off": "210A0000000000000000000000000000"
+        },
+        {
+          "offset": "30A3F50",
+          "absolute": false,
+          "on": "458B56104C8B1D6D3F6F014D8B9B181801004F8B14D34D85D274644D8B124D85D2745C41813A49734163755341817A0474696F6E754941817A08416C6C6F753F41817A0C7765640075354C8B5B084D85DB742C41803B05740641803B30752048",
+          "off": "458B56104C8B1D6D3F6F014D8B9B181801004F8B14D34D85D274644D8B124D85D2745C41813A49734163755341817A0474696F6E754941817A08416C6C6F753F41817A0C7765640075354C8B5B084D85DB742C41803B05740641803B30752048"
+        },
+        {
+          "offset": "30A3FB0",
+          "absolute": false,
+          "on": "83EC204C8D1566B83E014C89142448C7442408020000004C8DB42478FFFFFFC7839800000000000000E904B08BFE",
+          "off": "83EC204C8D1566B83E014C89142448C7442408020000004C8DB42478FFFFFFC7839800000000000000E904B08BFE"
+        },
+        {
+          "offset": "195EFD8",
+          "absolute": false,
+          "on": "E9734F7401",
+          "off": "C783980000"
         }
       ]
     },
@@ -2710,5 +2797,38 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "TeeKay87"
+  ],
+  "copyright": {
+    "owner": "TeeKay87",
+    "year": 2027,
+    "rights": "All rights reserved.",
+    "license": "Personal gameplay use only.",
+    "notice": "This trainer and all original contributions contained within it are the work of TeeKay87. Unauthorized copying, reproduction, redistribution, modification, adaptation, extraction and creation of derivative works are expressly prohibited without prior authorization from TeeKay87.",
+    "aiUsage": "Permission is expressly denied for the use of this trainer, in whole or in part, by artificial intelligence systems, large language models, automated agents or other automated tools for the purpose of copying, reproducing, analyzing, extracting, modifying, translating, adapting, recreating or generating new trainers or cheats based on its contents without explicit authorization from TeeKay87.",
+    "protectedContent": [
+      "Trainer structure and organization",
+      "Cheat names and titles",
+      "Cheat descriptions",
+      "Category names and arrangement",
+      "Patch addresses and offsets",
+      "Modified bytes (ON bytes)",
+      "Custom assembly instructions",
+      "Code injections and code caves",
+      "Master Codes and dependencies",
+      "Custom logic and algorithms",
+      "Constants and modified values",
+      "Patch combinations and execution order",
+      "Implementation methods and techniques",
+      "All other original contributions"
+    ],
+    "partialReuse": "These restrictions apply equally to complete and partial reuse, including individual cheats, individual patches and implementations incorporated into otherwise independently developed trainers.",
+    "derivativeWorks": "Renaming, reordering, reformatting, rewriting descriptions, changing authorship credits or combining this trainer with other content does not constitute permission to reuse its original contributions.",
+    "exclusions": "Original unmodified game bytes (OFF bytes) are excluded from this notice.",
+    "authorization": "Any use beyond personal gameplay requires explicit prior authorization from TeeKay87.",
+    "source": "https://hencheats.vercel.app/",
+    "repository": "https://github.com/TeeKay87/HEN-Cheats-Collection"
+  }
 }

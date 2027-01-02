@@ -1,0 +1,806 @@
+{
+  "name": "Digimon Story Time Stranger",
+  "id": "PPSA24701",
+  "version": "01.000.011",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "God Mode: party HP always full",
+      "description": "Your Digimon and guests go back to full HP every time HP changes. Turn off if a story fight must be lost.",
+      "hint": "Your Digimon and guests go back to full HP every time HP changes. Turn off if a story fight must be lost.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F800",
+          "on": "410F4DC58B4B0C83E1FD83F90175034489E8894318E9A1625CFF",
+          "off": "0000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "B05AB4",
+          "on": "E9479DA3009090",
+          "off": "410F4DC5894318"
+        }
+      ]
+    },
+    {
+      "name": "Infinite SP: party SP always full",
+      "description": "SP goes back to full every time it changes.",
+      "hint": "SP goes back to full every time it changes.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F820",
+          "on": "410F4DC48B4B0C83E1FD83F90175034489E0894320E99B695CFF",
+          "off": "0000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "B061CE",
+          "on": "E94D96A3009090",
+          "off": "410F4DC4894320"
+        }
+      ]
+    },
+    {
+      "name": "No Skill Cost (0 SP)",
+      "description": "All skills cost 0 SP.",
+      "hint": "All skills cost 0 SP.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "EBD890",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Miss, You Always Hit",
+      "description": "Ignore hits.",
+      "hint": "Ignore hits.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F980",
+          "on": "448BAB682600008B83641B000083E0FD83F80174138B83DC20000083E0FD83F801750B4531EDEB0641BD64000000E9844A97FF",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB4430",
+          "on": "E94BB568009090",
+          "off": "448BAB68260000"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Kill",
+      "description": "Any damage to an enemy takes all its HP.",
+      "hint": "Any damage to an enemy takes all its HP.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F840",
+          "on": "4189F64189D7837F0C02750739CE7D034531F6E903625CFF",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "B05A55",
+          "on": "E9E69DA30090",
+          "off": "4189F64189D7"
+        }
+      ]
+    },
+    {
+      "name": "Damage x2",
+      "description": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "hint": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F860",
+          "on": "8B9568F3FFFF4183FC0175218B83641B000083E0FD83F801751383BBDC20000002750A6BD2027105BAFFFFFF7FE9BA5B97FF",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB5446",
+          "on": "E915A4680090",
+          "off": "8B9568F3FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Damage x4",
+      "description": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "hint": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F8A0",
+          "on": "8B9568F3FFFF4183FC0175218B83641B000083E0FD83F801751383BBDC20000002750A6BD2047105BAFFFFFF7FE97A5B97FF",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB5446",
+          "on": "E955A4680090",
+          "off": "8B9568F3FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Damage x10",
+      "description": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "hint": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F8E0",
+          "on": "8B9568F3FFFF4183FC0175218B83641B000083E0FD83F801751383BBDC20000002750A6BD20A7105BAFFFFFF7FE93A5B97FF",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB5446",
+          "on": "E995A4680090",
+          "off": "8B9568F3FFFF"
+        }
+      ]
+    },
+    {
+      "name": "Damage x100",
+      "description": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "hint": "Only your side. The game's own damage limit still applies. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F920",
+          "on": "8B9568F3FFFF4183FC0175218B83641B000083E0FD83F801751383BBDC20000002750A6BD2647105BAFFFFFF7FE9FA5A97FF",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB5446",
+          "on": "E9D5A4680090",
+          "off": "8B9568F3FFFF"
+        }
+      ]
+    },
+    {
+      "name": "100% Critical Hit",
+      "description": "Only your side.",
+      "hint": "Only your side.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F960",
+          "on": "448BAB6C2600008B83641B000083E0FD83F801750641BD64000000E9C94997FF",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "EB4342",
+          "on": "E919B668009090",
+          "off": "448BAB6C260000"
+        }
+      ]
+    },
+    {
+      "name": "Instant X-Arts: gauge full after any gain",
+      "description": "Your gauge fills completely the first time it moves.",
+      "hint": "Your gauge fills completely the first time it moves.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F9C0",
+          "on": "83BFF00000000074054439C67C034489C689F3E96F0995FF",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "E90341",
+          "on": "E97AF66A0090",
+          "off": "410F4DF089F3"
+        }
+      ]
+    },
+    {
+      "name": "Battle Speed x3",
+      "description": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "hint": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FAF0",
+          "on": "C78398E8020000004040E9E2CB53FF",
+          "off": "000000000000000000000000000000"
+        },
+        {
+          "offset": "A7C6D9",
+          "on": "E91234AC00909090",
+          "off": "C5FA118398E80200"
+        }
+      ]
+    },
+    {
+      "name": "Battle Speed x5",
+      "description": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "hint": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FB00",
+          "on": "C78398E802000000A040E9D2CB53FF",
+          "off": "000000000000000000000000000000"
+        },
+        {
+          "offset": "A7C6D9",
+          "on": "E92234AC00909090",
+          "off": "C5FA118398E80200"
+        }
+      ]
+    },
+    {
+      "name": "Battle Speed x10",
+      "description": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "hint": "Starts with the next battle, or press the speed button in battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FB10",
+          "on": "C78398E8020000002041E9C2CB53FF",
+          "off": "000000000000000000000000000000"
+        },
+        {
+          "offset": "A7C6D9",
+          "on": "E93234AC00909090",
+          "off": "C5FA118398E80200"
+        }
+      ]
+    },
+    {
+      "name": "EXP x2",
+      "description": "After battles. Turn off the other strengths first.",
+      "hint": "After battles. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F9E0",
+          "on": "418B4424206BC0024101856C010000E9C2E7D7FE",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2BE1AA",
+          "on": "E93118280190909090909090",
+          "off": "418B4424204101856C010000"
+        }
+      ]
+    },
+    {
+      "name": "EXP x5",
+      "description": "After battles. Turn off the other strengths first.",
+      "hint": "After battles. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FA00",
+          "on": "418B4424206BC0054101856C010000E9A2E7D7FE",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2BE1AA",
+          "on": "E95118280190909090909090",
+          "off": "418B4424204101856C010000"
+        }
+      ]
+    },
+    {
+      "name": "EXP x10",
+      "description": "After battles. Turn off the other strengths first.",
+      "hint": "After battles. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FA20",
+          "on": "418B4424206BC00A4101856C010000E982E7D7FE",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2BE1AA",
+          "on": "E97118280190909090909090",
+          "off": "418B4424204101856C010000"
+        }
+      ]
+    },
+    {
+      "name": "Max Level After One Battle (party)",
+      "description": "Gives 99,999,999 EXP to each party Digimon. Use with Level Limit 99.",
+      "hint": "Gives 99,999,999 EXP to each party Digimon. Use with Level Limit 99.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2BFB32",
+          "on": "BEFFE0F505",
+          "off": "418B740148"
+        }
+      ]
+    },
+    {
+      "name": "Level Limit 99 (ignores talent)",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A08DB6",
+          "on": "0F1F00",
+          "off": "0F4CF9"
+        }
+      ]
+    },
+    {
+      "name": "All Stats Maximum (9999 or the game's limit)",
+      "description": "HP, SP, attack, defence and the rest, while it is on.",
+      "hint": "HP, SP, attack, defence and the rest, while it is on.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A23E64",
+          "on": "0F1F00",
+          "off": "0F4CC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Talent (after any talent gain)",
+      "description": "Saved in your game.",
+      "hint": "Saved in your game.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A26E19",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        },
+        {
+          "offset": "A26E55",
+          "on": "0F1F4000",
+          "off": "410F4CC6"
+        },
+        {
+          "offset": "A279D9",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        },
+        {
+          "offset": "A27A15",
+          "on": "0F1F4000",
+          "off": "410F4CC6"
+        }
+      ]
+    },
+    {
+      "name": "Max Friendship / Bond (after any bond gain)",
+      "description": "Saved in your game.",
+      "hint": "Saved in your game.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A1BD93",
+          "on": "C5F828C1",
+          "off": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Evolution: No Requirements (fusion partners still needed)",
+      "description": "Level, stats, rank, skills and items all count as met.",
+      "hint": "Level, stats, rank, skills and items all count as met.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A055EA",
+          "on": "83F8120F82DD04000090",
+          "off": "4883F8130F87E1040000"
+        }
+      ]
+    },
+    {
+      "name": "Evolution: No Agent Rank Needed",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A05605",
+          "on": "90E9C5040000",
+          "off": "0F8DC5040000"
+        }
+      ]
+    },
+    {
+      "name": "Evolution: No Level or Stats Needed",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A05708",
+          "on": "660F1F440000",
+          "off": "0F8FC7030000"
+        },
+        {
+          "offset": "A0590C",
+          "on": "9090",
+          "off": "7C05"
+        },
+        {
+          "offset": "A058E3",
+          "on": "90E9E7010000",
+          "off": "0F8DE7010000"
+        },
+        {
+          "offset": "A05AC7",
+          "on": "9090",
+          "off": "7F0C"
+        }
+      ]
+    },
+    {
+      "name": "Evolution: No Skill or Item Needed",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A05641",
+          "on": "90E989040000",
+          "off": "0F8D89040000"
+        },
+        {
+          "offset": "A056E2",
+          "on": "90E9E8030000",
+          "off": "0F8DE8030000"
+        },
+        {
+          "offset": "A0571B",
+          "on": "90E9AF030000",
+          "off": "0F8DAF030000"
+        },
+        {
+          "offset": "A05815",
+          "on": "90E9B5020000",
+          "off": "0F8DB5020000"
+        },
+        {
+          "offset": "A059B0",
+          "on": "90E91A010000",
+          "off": "0F851A010000"
+        },
+        {
+          "offset": "A05A80",
+          "on": "EB",
+          "off": "7F"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Evolutions (story locks)",
+      "description": "Paid DLC Digimon stay locked. Back up your save first.",
+      "hint": "Paid DLC Digimon stay locked. Back up your save first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A068AE",
+          "on": "660F1F440000",
+          "off": "0F8380000000"
+        },
+        {
+          "offset": "A06940",
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Scan 200% After One Battle",
+      "description": "Every Digimon you fight jumps to the highest scan value.",
+      "hint": "Every Digimon you fight jumps to the highest scan value.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2C1514",
+          "on": "0F1F4000",
+          "off": "440F4CF8"
+        }
+      ]
+    },
+    {
+      "name": "Always Convert: every scanned Digimon shows 200%",
+      "description": "Open the convert list. Saved in your game.",
+      "hint": "Open the convert list. Saved in your game.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FA60",
+          "on": "488B40284885C0741A66837802007E0E66817802C8007D0666C74002C800E9D11D4CFFE92B1E4CFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "A018AA",
+          "on": "E9B1E1B30090909090",
+          "off": "488B40284885C075A1"
+        }
+      ]
+    },
+    {
+      "name": "All Items 9999 (Recovery, Enhancement, Special, Equipment, Materials, Farm)",
+      "description": "Open your bag once. Saved in your game. Back up your save first. The screen shows 999 at most.",
+      "hint": "Open your bag once. Saved in your game. Back up your save first. The screen shows 999 at most.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F100",
+          "on": "9C50515253555657415041514152415341544155415641574889E54883E4F0488B05CAF451004885C00F84DD000000488B58204885DB0F84D0000000488D3DA87D1E00E8F80DBCFF4885C00F84BB0000004C8B60204C8B68284D39EC0F83AA0000004D8B34244983C4084D85F674EA418B4E0C83F90A77E1B8770000000FA3C873D741833E007ED1418B0E488B4310488B53184839D07329488B304883C008803E0074EF394E0875EA837E0C007EE4817E0C0F2700007DA1C7460C0F270000EB98E8BAD052FF4889C7488D3520C92000418B5604E8A7F352FF4885C00F8477FFFFFF8038000F846EFFFFFF668338200F8464FFFFFF4889DF418B36BA0F27000031C9E869C24FFFE94DFFFFFF4889EC415F415E415D415C415B415A415941585F5E5D5B5A59589D488B0522143A00E905FDACFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "100EF31",
+          "on": "E9CA0153009090",
+          "off": "488B0518178D00"
+        }
+      ]
+    },
+    {
+      "name": "All Valuables 9999 (key items)",
+      "description": "Open your bag once. Saved in your game. Back up your save first. Use after the story if you can.",
+      "hint": "Open your bag once. Saved in your game. Back up your save first. Use after the story if you can.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F240",
+          "on": "9C50515253555657415041514152415341544155415641574889E54883E4F0488B058AF351004885C00F84DD000000488B58204885DB0F84D0000000488D3D687C1E00E8B80CBCFF4885C00F84BB0000004C8B60204C8B68284D39EC0F83AA0000004D8B34244983C4084D85F674EA418B4E0C83F90A77E1B8000100000FA3C873D741833E007ED1418B0E488B4310488B53184839D07329488B304883C008803E0074EF394E0875EA837E0C007EE4817E0C0F2700007DA1C7460C0F270000EB98E87ACF52FF4889C7488D35E0C72000418B5604E867F252FF4885C00F8477FFFFFF8038000F846EFFFFFF668338200F8464FFFFFF4889DF418B36BA0F27000031C9E829C14FFFE94DFFFFFF4889EC415F415E415D415C415B415A415941585F5E5D5B5A59589D4889D3488B00E9CCFBACFF",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "100EF38",
+          "on": "E90303530090",
+          "off": "4889D3488B00"
+        }
+      ]
+    },
+    {
+      "name": "All Outfits",
+      "description": "Open your bag once. Saved in your game. Back up your save first. Then open the outfit menu. Paid DLC outfits are not included.",
+      "hint": "Open your bag once. Saved in your game. Back up your save first. Then open the outfit menu. Paid DLC outfits are not included.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F380",
+          "on": "9C50515253555657415041514152415341544155415641574889E54883E4F0488B054AF251004885C00F842D010000488B58204885DB0F8420010000488D3D287B1E00E8780BBCFF4885C00F840B0100004C8B60204C8B68284D39EC0F83FA0000004D8B34244983C4084D85F674EA418B4E0C83F90A77E1B8800000000FA3C873D741833E007ED1418B0E488B4310488B53184839D07326488B304883C008803E0074EF394E0875EA837E0C007EE4837E0C017DA4C7460C01000000EB9BE83DCE52FF4889C7488D35A3C62000418B5604E82AF152FF4885C00F847AFFFFFF8038000F8471FFFFFF668338200F8467FFFFFF488D3D3BA91D00E8C20ABCFF4885C07442488B4820488B5028418B364839D17332488B014883C1084885C074EF3970240F8431FFFFFF3970280F8428FFFFFF39702C0F841FFFFFFF3970300F8416FFFFFFEBC94889DF418B36BA0100000031C9E899BF4FFFE9FDFEFFFF4889EC415F415E415D415C415B415A415941585F5E5D5B5A59589D488B05F2F05100E946FAACFF",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "100EF42",
+          "on": "E9390453009090",
+          "off": "488B05A7F6A400"
+        }
+      ]
+    },
+    {
+      "name": "All Cards",
+      "description": "Open your bag once. Saved in your game. Back up your save first. Then open your card list.",
+      "hint": "Open your bag once. Saved in your game. Back up your save first. Then open your card list.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F510",
+          "on": "9C50515253555657415041514152415341544155415641574889E54883E4F0488B05BAF051004885C0746B488B98800000004885DB745F488D3D9C371C00E8ED09BCFF4885C0744E4C8B60204C8B68284D39EC73414D8B34244983C4084D85F674EE418B3685F67EE74889DFE8DFACD1FE84C074DB418B760885F67ED3488B055CF05100488B7820BA0100000031C9E8CCBE4FFFEBBA4889EC415F415E415D415C415B415A415941585F5E5D5B5A59589D4C8B7820C5F857C0E929FBACFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "100F0EF",
+          "on": "E91C045300909090",
+          "off": "4C8B7820C5F857C0"
+        }
+      ]
+    },
+    {
+      "name": "All Digimon in the Box",
+      "description": "Open your bag once. Saved in your game. Back up your save first. Adds every Digimon you do not have, at level 1. The box holds 999.",
+      "hint": "Open your bag once. Saved in your game. Back up your save first. Adds every Digimon you do not have, at level 1. The box holds 999.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153F5D0",
+          "on": "9C50515253555657415041514152415341544155415641574889E54883E4F0488B05FAEF51004885C00F8408010000488B58104885DB0F84FB000000488D3D41651C00E82809BCFF4885C00F84E60000004C8B60204C8B68284D39EC0F83D50000004D8B34244983C4084D85F674EA41837E1C0075E3418B8E3801000085C9741983F93F77D3488B0593EF5100488B80B0000000480FA30873BF418B0E85C97EB841B808000000488B4310488B5318E85500000074A341B810000000488B4350488B5358E840000000748E41B8080000004531C9488B4330488B5338E8280000000F8472FFFFFF4585C9744B89CFBE0100000089CA83E20FFFC231C94531C0E8CCC47EFFE950FFFFFF4839D07325488B304883C0084885F674EF803E00750541FFC1EBE54A8B34064885F674DC394E0475D7C383C801C34889EC415F415E415D415C415B415A415941585F5E5D5B5A59589D448B6708BF04000000E9E4F9ACFF",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "100F10B",
+          "on": "E9C004530090909090",
+          "off": "448B6708BF04000000"
+        }
+      ]
+    },
+    {
+      "name": "Items Never Decrease (use, sell, feed)",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A3BD77",
+          "on": "85C090",
+          "off": "2B45D4"
+        }
+      ]
+    },
+    {
+      "name": "Any Item You Get Becomes 99",
+      "description": "Also counts for key items. Turn off after you have what you need.",
+      "hint": "Also counts for key items. Turn off after you have what you need.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FA40",
+          "on": "4489710889790C83FF637D07C7410C63000000E963BC4FFF",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "A3B6B4",
+          "on": "E98743B0009090",
+          "off": "4489710889790C"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Drop an Item",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2BE424",
+          "on": "6A64415D90",
+          "off": "45036C2430"
+        }
+      ]
+    },
+    {
+      "name": "Max Money (earn or spend once)",
+      "description": "9,999,999",
+      "hint": "9,999,999",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A404A5",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        }
+      ]
+    },
+    {
+      "name": "Max Agent Points (earn or spend once)",
+      "description": "9,999",
+      "hint": "9,999",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A42E84",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        },
+        {
+          "offset": "A405B4",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        }
+      ]
+    },
+    {
+      "name": "Max Agent Rank (spend any Agent Points once)",
+      "description": "Saved in your game. Back up your save first.",
+      "hint": "Saved in your game. Back up your save first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A42E94",
+          "on": "41C1E60E",
+          "off": "44037760"
+        }
+      ]
+    },
+    {
+      "name": "Farm Training Finishes at Once",
+      "description": "",
+      "hint": "",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A284E1",
+          "on": "C4C17B110F",
+          "off": "C4C17B1107"
+        }
+      ]
+    },
+    {
+      "name": "Walk Speed x1.5",
+      "description": "Outside battle. Turn off the other strengths first.",
+      "hint": "Outside battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FA90",
+          "on": "C5FA5975E4C5CA593505000000E958EC6BFF0000C03F",
+          "off": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "BFE6F5",
+          "on": "E996139400",
+          "off": "C5FA5975E4"
+        }
+      ]
+    },
+    {
+      "name": "Walk Speed x2",
+      "description": "Outside battle. Turn off the other strengths first.",
+      "hint": "Outside battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FAB0",
+          "on": "C5FA5975E4C5CA593505000000E938EC6BFF00000040",
+          "off": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "BFE6F5",
+          "on": "E9B6139400",
+          "off": "C5FA5975E4"
+        }
+      ]
+    },
+    {
+      "name": "Walk Speed x3",
+      "description": "Outside battle. Turn off the other strengths first.",
+      "hint": "Outside battle. Turn off the other strengths first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "153FAD0",
+          "on": "C5FA5975E4C5CA593505000000E918EC6BFF00004040",
+          "off": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "BFE6F5",
+          "on": "E9D6139400",
+          "off": "C5FA5975E4"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Ignore You (encounters off)",
+      "description": "They do not chase you. Touching one still starts a battle.",
+      "hint": "They do not chase you. Touching one still starts a battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "C814F0",
+          "on": "31C0C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "Enemies Always Chase You (encounters max)",
+      "description": "Turn off Enemies Ignore You first.",
+      "hint": "Turn off Enemies Ignore You first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "C814F0",
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Muhanned",
+    "Wander (max money, max level, agent points, 200% scan, items)",
+    "Talixme (HP, MP, items, money)"
+  ]
+}

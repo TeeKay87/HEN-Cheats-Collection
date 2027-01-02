@@ -1,0 +1,1089 @@
+{
+  "name": "Monster Hunter Wilds",
+  "id": "PPSA07862",
+  "version": "01.030.020",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6ADA8A0",
+          "on": "9090909090",
+          "off": "C5F25C4B40"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A9E63B1",
+          "on": "90909090",
+          "off": "C5EA5CD3"
+        },
+        {
+          "offset": "A9E633D",
+          "on": "90909090",
+          "off": "C5EA5CD4"
+        }
+      ]
+    },
+    {
+      "name": "Attack x2",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC32AF7",
+          "on": "ADC68A05",
+          "off": "DDD88A05"
+        }
+      ]
+    },
+    {
+      "name": "Attack x5",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC32AF7",
+          "on": "05CE8A05",
+          "off": "DDD88A05"
+        }
+      ]
+    },
+    {
+      "name": "Attack x10",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC32AF7",
+          "on": "55948905",
+          "off": "DDD88A05"
+        }
+      ]
+    },
+    {
+      "name": "Attack x100 (one hit for most)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC32AF7",
+          "on": "35798805",
+          "off": "DDD88A05"
+        }
+      ]
+    },
+    {
+      "name": "Move Speed x1.25",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC008C5",
+          "on": "1BA18B05",
+          "off": "EF9B8B05"
+        }
+      ]
+    },
+    {
+      "name": "Move Speed x1.5",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC008C5",
+          "on": "1BA08B05",
+          "off": "EF9B8B05"
+        }
+      ]
+    },
+    {
+      "name": "Move Speed x2",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC008C5",
+          "on": "F7A38B05",
+          "off": "EF9B8B05"
+        }
+      ]
+    },
+    {
+      "name": "Weapon Sharpness Never Drops",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6AE9D50",
+          "on": "C3",
+          "off": "8B"
+        }
+      ]
+    },
+    {
+      "name": "Free Crafting and Upgrades (no materials, no money)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "CB8CDC3",
+          "on": "E944010000",
+          "off": "498B442410"
+        },
+        {
+          "offset": "CB8CC06",
+          "on": "E998000000",
+          "off": "4585ED7E63"
+        }
+      ]
+    },
+    {
+      "name": "Items and Materials Never Decrease",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "C12D98A",
+          "on": "E90A010000",
+          "off": "488B058FE1"
+        },
+        {
+          "offset": "C14B5CC",
+          "on": "E9C5000000",
+          "off": "488B0D4D05"
+        }
+      ]
+    },
+    {
+      "name": "Item Box: Any Item You Add or Use Becomes 9999",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B88B842",
+          "on": "6641BF0F27",
+          "off": "6645037E12"
+        },
+        {
+          "offset": "B88B8ED",
+          "on": "0F1F4000",
+          "off": "450F4CF7"
+        }
+      ]
+    },
+    {
+      "name": "Max Zenny (buy or sell anything once)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "956A8E8",
+          "on": "4801C8",
+          "off": "4801F8"
+        }
+      ]
+    },
+    {
+      "name": "Max Guild Points (earn or spend any once)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "956ABB8",
+          "on": "4801C8",
+          "off": "4801F8"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapon and Armor Recipes (back up save first)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "CDC8950",
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    },
+    {
+      "name": "999 of Everything You Get, Use or Fire (items, materials, ammo)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B88B842",
+          "on": "6641BFE703",
+          "off": "6645037E12"
+        },
+        {
+          "offset": "B88B8CA",
+          "on": "41BEE7030000",
+          "off": "41BE0F270000"
+        },
+        {
+          "offset": "B88B8ED",
+          "on": "0F1F4000",
+          "off": "450F4CF7"
+        },
+        {
+          "offset": "B88A2C3",
+          "on": "6641B9E703",
+          "off": "6645034D12"
+        },
+        {
+          "offset": "B88A3AB",
+          "on": "EB",
+          "off": "7E"
+        },
+        {
+          "offset": "B88A504",
+          "on": "4531E44531EDBBE70300006685C0410F4EDC450F4EEE4863C1488B3584EFE20C488B7D984D8B74C7206690",
+          "off": "4489F3488B359AEFE20C488B7D98664529F50F4CD841F7DD4531E4664139C64863C14D8B74C720450F4EEC"
+        }
+      ]
+    },
+    {
+      "name": "Bowguns: Giant Magazine, Never Reload",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B5D25E2",
+          "on": "6B701464",
+          "off": "48637014"
+        },
+        {
+          "offset": "B5D2666",
+          "on": "9090",
+          "off": "7E10"
+        }
+      ]
+    },
+    {
+      "name": "Fast Fire and Attack Speed x1.5",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC00749",
+          "on": "488B05F08C660548894378",
+          "off": "B80000803F89437C894378"
+        }
+      ]
+    },
+    {
+      "name": "Fast Fire and Attack Speed x2",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC00749",
+          "on": "488B054029660548894378",
+          "off": "B80000803F89437C894378"
+        }
+      ]
+    },
+    {
+      "name": "Fast Fire and Attack Speed x3",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC00749",
+          "on": "488B05C05B660548894378",
+          "off": "B80000803F89437C894378"
+        }
+      ]
+    },
+    {
+      "name": "Slinger Ammo Never Drops",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "52F6A4D",
+          "on": "0F1F00",
+          "off": "4829C8"
+        }
+      ]
+    },
+    {
+      "name": "Craft Items Without Ingredients",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AA46417",
+          "on": "0F1F4000",
+          "off": "410F44CA"
+        },
+        {
+          "offset": "AA465A8",
+          "on": "0F1F4000",
+          "off": "410F44C1"
+        },
+        {
+          "offset": "AA46856",
+          "on": "0F1F440000",
+          "off": "E8F5706E01"
+        },
+        {
+          "offset": "AA4687D",
+          "on": "0F1F440000",
+          "off": "E8CE706E01"
+        }
+      ]
+    },
+    {
+      "name": "Always Critical Hit",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "CBB8343",
+          "on": "9090",
+          "off": "7321"
+        },
+        {
+          "offset": "CBB8377",
+          "on": "660F1F440000",
+          "off": "0F8885000000"
+        }
+      ]
+    },
+    {
+      "name": "Ignore All Hits (test)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BC2FD90",
+          "on": "B801000000C3",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Palico Never Loses Health",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "62C6A60",
+          "on": "C3",
+          "off": "48"
+        }
+      ]
+    },
+    {
+      "name": "Meal Effect Never Runs Out",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A9E518D",
+          "on": "0F1F440000",
+          "off": "C5FA5C45E4"
+        }
+      ]
+    },
+    {
+      "name": "Mantle Never Runs Out",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "74CFC34",
+          "on": "C5F828D890",
+          "off": "C4E2F1ADD8"
+        }
+      ]
+    },
+    {
+      "name": "Mantle Ready Again at Once",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "74CFC81",
+          "on": "C5E35CC090",
+          "off": "C4E2E1ADC2"
+        },
+        {
+          "offset": "74CFCE4",
+          "on": "C5EB5CC090",
+          "off": "C4E2E9ADC1"
+        }
+      ]
+    },
+    {
+      "name": "Carve a Monster 99 Times",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "44FBF1F",
+          "on": "6A635E",
+          "off": "8B732C"
+        },
+        {
+          "offset": "44FBF59",
+          "on": "6A635E",
+          "off": "8B732C"
+        },
+        {
+          "offset": "44FBEDC",
+          "on": "6A635E",
+          "off": "8B732C"
+        },
+        {
+          "offset": "44FAEC0",
+          "on": "6A635E90",
+          "off": "418B772C"
+        },
+        {
+          "offset": "44FAF13",
+          "on": "6A635E90",
+          "off": "418B772C"
+        }
+      ]
+    },
+    {
+      "name": "Max Quest Reward Items",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A7BBE78",
+          "on": "9090",
+          "off": "742B"
+        }
+      ]
+    },
+    {
+      "name": "Lucky Vouchers: Full After Getting or Using One",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "956AF1E",
+          "on": "6A6359",
+          "off": "4401E9"
+        }
+      ]
+    },
+    {
+      "name": "Decorations: 999 When You Get Another of One You Own",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5372C06",
+          "on": "66C74214E7034889D00F1F84000000000090",
+          "off": "6644016A14498B8424A80000004A8B44F820"
+        }
+      ]
+    },
+    {
+      "name": "Freeze Time of Day",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6D397DD",
+          "on": "C5FA100D2FF6770A",
+          "off": "C5FA108B08020000"
+        }
+      ]
+    },
+    {
+      "name": "Time of Day Runs 20x Faster",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "6D397DD",
+          "on": "C5FA100D8B16780A",
+          "off": "C5FA108B08020000"
+        }
+      ]
+    },
+    {
+      "name": "Great Sword: Fast Charge",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "D9E6489",
+          "on": "3B4BAD03",
+          "off": "2F46AD03"
+        }
+      ]
+    },
+    {
+      "name": "Long Sword: Spirit Gauge Always Full, Level Never Drops",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "E1E022E",
+          "on": "9090",
+          "off": "7555"
+        },
+        {
+          "offset": "E1E0E3B",
+          "on": "6690",
+          "off": "29D1"
+        },
+        {
+          "offset": "E1E005D",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9"
+        },
+        {
+          "offset": "E1E006C",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9"
+        }
+      ]
+    },
+    {
+      "name": "Dual Blades: Demon Gauge Never Drops",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "A5652A0",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "A5652AF",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "A3D44B8",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "A3D44C2",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "A3D4395",
+          "on": "C5F828C3",
+          "off": "C5E25CC2"
+        },
+        {
+          "offset": "585FF3C",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "585FF46",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "6742AE9",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "6EDC19C",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "6EDC1A6",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "73F35E9",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "73F35F3",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "90BDCD4",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "B7393C2",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "B7393CC",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "B975DEC",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "B975DF6",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "D1BE44C",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "D1BE456",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "E14BCC3",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "E14BCCD",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        }
+      ]
+    },
+    {
+      "name": "Hammer: Fast Charge",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4832D3D",
+          "on": "8782C80C",
+          "off": "7B7DC80C"
+        },
+        {
+          "offset": "483316F",
+          "on": "557EC80C",
+          "off": "4979C80C"
+        }
+      ]
+    },
+    {
+      "name": "Lance: Counter Charges at Once",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "42CB324",
+          "on": "9090",
+          "off": "7206"
+        }
+      ]
+    },
+    {
+      "name": "Gunlance: Unlimited Shells",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "725DDC6",
+          "on": "0F1F440000",
+          "off": "C5FA7F4910"
+        },
+        {
+          "offset": "725CE8C",
+          "on": "0F1F440000",
+          "off": "C5FA7F4910"
+        }
+      ]
+    },
+    {
+      "name": "Gunlance: Wyvern's Fire Fills at Once",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "725FF7A",
+          "on": "C5FA10401C",
+          "off": "C5FA5D401C"
+        }
+      ]
+    },
+    {
+      "name": "Switch Axe: Gauges and Power-Up Never Drop",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "916E8B8",
+          "on": "C5F828C1",
+          "off": "C5F35CC0"
+        },
+        {
+          "offset": "916EBFA",
+          "on": "C5F828C1",
+          "off": "C5F35CC0"
+        },
+        {
+          "offset": "916E9BD",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "916EB6D",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "917020A",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "9170219",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "DBB39EF",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "DBB39FE",
+          "on": "C5F828C1",
+          "off": "C5F25CC0"
+        },
+        {
+          "offset": "91738A6",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "91738C0",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "91738FD",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "917390C",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "9173EC3",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "9173ED2",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "9173F9D",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "917439D",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "91743AC",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        },
+        {
+          "offset": "917444B",
+          "on": "C5F828C0",
+          "off": "C5FA5CC2"
+        }
+      ]
+    },
+    {
+      "name": "Charge Blade: Phials and Power-Ups Never Run Out",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5252E23",
+          "on": "0F1F00",
+          "off": "897214"
+        },
+        {
+          "offset": "5252E61",
+          "on": "0F1F00",
+          "off": "895114"
+        },
+        {
+          "offset": "525310B",
+          "on": "0F1F00",
+          "off": "894814"
+        },
+        {
+          "offset": "52E1BE3",
+          "on": "0F1F00",
+          "off": "897814"
+        },
+        {
+          "offset": "52E1C0B",
+          "on": "0F1F00",
+          "off": "897014"
+        },
+        {
+          "offset": "646739D",
+          "on": "0F1F00",
+          "off": "897914"
+        },
+        {
+          "offset": "64673CA",
+          "on": "0F1F00",
+          "off": "897014"
+        },
+        {
+          "offset": "6986E5A",
+          "on": "0F1F00",
+          "off": "897914"
+        },
+        {
+          "offset": "6986E87",
+          "on": "0F1F00",
+          "off": "897014"
+        },
+        {
+          "offset": "716E384",
+          "on": "0F1F00",
+          "off": "895114"
+        },
+        {
+          "offset": "716E3A1",
+          "on": "0F1F00",
+          "off": "894814"
+        },
+        {
+          "offset": "90C1A7C",
+          "on": "0F1F00",
+          "off": "897914"
+        },
+        {
+          "offset": "90C1A99",
+          "on": "0F1F00",
+          "off": "895114"
+        },
+        {
+          "offset": "525306C",
+          "on": "EB",
+          "off": "78"
+        },
+        {
+          "offset": "52DDEAE",
+          "on": "0F1F440000",
+          "off": "C5FA5C459C"
+        },
+        {
+          "offset": "52DE0D3",
+          "on": "0F1F440000",
+          "off": "C5FA5C459C"
+        },
+        {
+          "offset": "52DE2F2",
+          "on": "0F1F440000",
+          "off": "C5FA5C459C"
+        }
+      ]
+    },
+    {
+      "name": "Insect Glaive: Extracts Never Run Out",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "59C01AB",
+          "on": "658CAF0B",
+          "off": "0DA9AF0B"
+        }
+      ]
+    },
+    {
+      "name": "Bow: Fast Charge",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "67FBB91",
+          "on": "33F4CB0A",
+          "off": "27EFCB0A"
+        },
+        {
+          "offset": "67FC2CD",
+          "on": "F7ECCB0A",
+          "off": "EBE7CB0A"
+        }
+      ]
+    },
+    {
+      "name": "Bow: Trick Arrow Gauge Never Drops",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "680935F",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9"
+        },
+        {
+          "offset": "680936E",
+          "on": "C5F828CA",
+          "off": "C5EA5CC9"
+        }
+      ]
+    },
+    {
+      "name": "Light Bowgun: Special Ammo and Rapid Gauge Refill at Once",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "BE80345",
+          "on": "9090",
+          "off": "7222"
+        },
+        {
+          "offset": "BE803B2",
+          "on": "9090",
+          "off": "7214"
+        },
+        {
+          "offset": "BE80406",
+          "on": "9090",
+          "off": "7214"
+        },
+        {
+          "offset": "BE802F1",
+          "on": "C5F828C1",
+          "off": "C5F25DC0"
+        }
+      ]
+    },
+    {
+      "name": "Heavy Bowgun: Special Ammo and Ignition Gauge Always Full",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B80C989",
+          "on": "9090",
+          "off": "7227"
+        },
+        {
+          "offset": "B80EB9B",
+          "on": "C5F828C1",
+          "off": "C5F25DC0"
+        },
+        {
+          "offset": "B810249",
+          "on": "0F1F440000",
+          "off": "C5FA5C4014"
+        },
+        {
+          "offset": "B810B79",
+          "on": "0F1F440000",
+          "off": "C5FA5C4014"
+        }
+      ]
+    },
+    {
+      "name": "All Weapon and Armor Materials: 9999 in Item Box (move 1 item into the box, then turn off)",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "B88CA00",
+          "on": "C366662E0F1F8400000000000F1F40005355415541564883EC084D89C5E89EECFFFF4189C6BB010000004C89FF89DEE85C10A0F883F802740583F805751C4C89FF89DAB90F2700004D89E8E870ECFFFF4C89FF89DEE806218C00FFC381FBCE03000072C64489F04883C408415E415D5D5BC3",
+          "off": "554889E54157415641554154534883EC38488B05307B93064989D64989F7488D55CC4889FB488B00488945D0488955B8488B052930E30C4C8B6870C602004C89EEE86A498EF4498B472083781C007E1E31C9488B44C82048FFC1C7401000000000498B47204863501C4839D17CE4807DCC00"
+        },
+        {
+          "offset": "B88B680",
+          "on": "E88B130000",
+          "off": "E83B000000"
+        }
+      ]
+    },
+    {
+      "name": "Bow: Never Reload Coatings",
+      "hint": null,
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "67FDBE2",
+          "on": "6690",
+          "off": "FFC9"
+        },
+        {
+          "offset": "67FDBEB",
+          "on": "EB",
+          "off": "75"
+        },
+        {
+          "offset": "67FDBBD",
+          "on": "6690",
+          "off": "FFC9"
+        },
+        {
+          "offset": "67FDBC6",
+          "on": "EB",
+          "off": "75"
+        },
+        {
+          "offset": "67FE2B5",
+          "on": "6690",
+          "off": "FFCA"
+        },
+        {
+          "offset": "67FE2BD",
+          "on": "EB",
+          "off": "75"
+        },
+        {
+          "offset": "67FE2D7",
+          "on": "6690",
+          "off": "FFCA"
+        },
+        {
+          "offset": "67FE2DF",
+          "on": "EB",
+          "off": "75"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Muhanned (new cheats)",
+    "Aigars Uze (health, stamina)"
+  ]
+}

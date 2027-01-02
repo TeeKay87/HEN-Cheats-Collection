@@ -122,6 +122,14 @@ Restart and re-jailbreak the PlayStation after installing the cheats.
 
 | Date | Status | ID | Version | Title |
 |-|-|-|-|-|
+| 2027-01-02 | ADDED | PPSA98200 | 01.108.000 | [God of War: Ascension](https://hencheats.vercel.app/game/PPSA98200/01.108.000) |
+| 2027-01-02 | ADDED | PPSA04650 | 02.000.000 | [The House of The Dead: Remake](https://hencheats.vercel.app/game/PPSA04650/02.000.000) |
+| 2027-01-02 | UPDATE | PPSA01285 | 03.000.005 | [Returnal](https://hencheats.vercel.app/game/PPSA01285/03.000.005) |
+| 2027-01-02 | UPDATE | PPSA02745 | 01.000.004 | [Tales of Arise](https://hencheats.vercel.app/game/PPSA02745/01.000.004) |
+| 2027-01-02 | UPDATE | PPSA04021 | 05.000.600 | [The Witcher 3: Wild Hunt - Remastered](https://hencheats.vercel.app/game/PPSA04021/05.000.600) |
+| 2027-01-02 | UPDATE | PPSA07862 | 01.030.020 | [Monster Hunter Wilds](https://hencheats.vercel.app/game/PPSA07862/01.030.020) |
+| 2027-01-02 | UPDATE | PPSA24701 | 01.000.011 | [Digimon Story Time Stranger](https://hencheats.vercel.app/game/PPSA24701/01.000.011) |
+| 2027-01-02 | UPDATE | PPSA26873 | 01.000.002 | [Monster Hunter Stories 3: Twisted Reflection](https://hencheats.vercel.app/game/PPSA26873/01.000.002) |
 | 2027-01-01 | UPDATE | PPSA01285 | 03.000.005 | [Returnal](https://hencheats.vercel.app/game/PPSA01285/03.000.005) |
 | 2027-01-01 | ADDED | PPSA01285 | 03.000.005 | [Returnal](https://hencheats.vercel.app/game/PPSA01285/03.000.005) |
 | 2027-01-01 | REMOVED | PPSA25286 | 01.001.000 | [Crimson Desert](https://hencheats.vercel.app/game/PPSA25286/01.001.000) |

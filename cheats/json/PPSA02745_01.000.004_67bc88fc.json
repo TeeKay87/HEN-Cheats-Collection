@@ -1,0 +1,1646 @@
+{
+  "name": "Tales of Arise",
+  "id": "PPSA02745",
+  "version": "01.000.004",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "God Mode: ignore all hits",
+      "description": "Enemy attacks do not hit your party in battle.",
+      "hint": "Enemy attacks do not hit your party in battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1D62670",
+          "on": "83BEA807000000751680BEEC07000001740D8A866C0800000A866E080000C3B001C3",
+          "off": "554889E583BEA807000000750980BE6C080000007404B0015DC38A866E0800005DC3"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited HP",
+      "description": "Party HP goes back to full every time it changes in battle.",
+      "hint": "Party HP goes back to full every time it changes in battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B179A0",
+          "on": "488B83A00000004885C0740C80B8EC0700000175038B55E889932C020000E947FB29FC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB7504",
+          "on": "E99704D60390",
+          "off": "89932C020000"
+        }
+      ]
+    },
+    {
+      "name": "Hero Mode (can't die)",
+      "description": "Party HP can go down but never below 1.",
+      "hint": "Party HP can go down but never below 1.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B179D0",
+          "on": "83F9000F4CD083FA007F1A488B83A00000004885C0740E80B8EC070000017505BA01000000E90AFB29FC",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB74FE",
+          "on": "E9CD04D60390",
+          "off": "83F9000F4CD0"
+        }
+      ]
+    },
+    {
+      "name": "Damage x2",
+      "description": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x4 and x8.",
+      "hint": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x4 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17A00",
+          "on": "488B87A00000004885C0740B80B8EC070000027502D1E648897DE88975F4E95DFC29FC",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB7679",
+          "on": "E98203D6036690",
+          "off": "48897DE88975F4"
+        }
+      ]
+    },
+    {
+      "name": "Damage x4",
+      "description": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x2 and x8.",
+      "hint": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x2 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17A30",
+          "on": "488B5DE8488B83A00000004885C0740D80B8EC070000027504C165F402488B03E932FC29FC",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB7680",
+          "on": "E9AB03D6036690",
+          "off": "488B5DE8488B03"
+        }
+      ]
+    },
+    {
+      "name": "Damage x8",
+      "description": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x2 and x4.",
+      "hint": "Your normal damage numbers stay the same on screen, the HP loss is bigger. You can stack it with x2 and x4.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17A60",
+          "on": "488B8BA00000004885C9740D80B9EC070000027504C165F4034889DFFF9020040000E909FC29FC",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB7687",
+          "on": "E9D403D6030F1F4000",
+          "off": "4889DFFF9020040000"
+        }
+      ]
+    },
+    {
+      "name": "Damage Max (One-Hit Kill)",
+      "description": "Any hit that does damage kills the enemy. Turn off for story bosses if a scene does not start.",
+      "hint": "Any hit that does damage kills the enemy. Turn off for story bosses if a scene does not start.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17A90",
+          "on": "2B45F4488B8BA00000004885C9740B80B9EC07000002750231C04889DFE9E4FB29FC",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1DB7690",
+          "on": "E9FB03D60390",
+          "off": "2B45F44889DF"
+        }
+      ]
+    },
+    {
+      "name": "100% Critical Rate",
+      "description": "Every party hit is a critical hit.",
+      "hint": "Every party hit is a critical hit.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17AC0",
+          "on": "80BFEC070000017503B001C3554889E54157E9CFA724FC",
+          "off": "0000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1D622A0",
+          "on": "E91B58DB0390",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited AG",
+      "description": "Artes do not use the Artes Gauge.",
+      "hint": "Artes do not use the Artes Gauge.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1DB8118",
+          "on": "EB5A",
+          "off": "EB02"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited CP",
+      "description": "Healing artes cost 0 Cure Points.",
+      "hint": "Healing artes cost 0 Cure Points.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1E92ABE",
+          "on": "0F1F00",
+          "off": "4529EE"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Boost Attacks",
+      "description": "Boost Gauge of everybody is always full.",
+      "hint": "Boost Gauge of everybody is always full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1DA4630",
+          "on": "E98BDA0000",
+          "off": "554889E548"
+        }
+      ]
+    },
+    {
+      "name": "Max Combo",
+      "description": "Combo counter starts at 999 and does not reset while fighting.",
+      "hint": "Combo counter starts at 999 and does not reset while fighting.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "23F2248",
+          "on": "E7030000",
+          "off": "01000000"
+        },
+        {
+          "offset": "23F2254",
+          "on": "E7030000",
+          "off": "01000000"
+        },
+        {
+          "offset": "1D5F75B",
+          "on": "EB6E",
+          "off": "766E"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Item Usage",
+      "description": "Item numbers never go down: using, crafting, cooking and also selling or giving.",
+      "hint": "Item numbers never go down: using, crafting, cooking and also selling or giving.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17AE0",
+          "on": "8945BC4139C5440F4CE8E881624AFCE9EB644AFC",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1FBDFD7",
+          "on": "E9049BB5030F1F00",
+          "off": "8945BCE891FDFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Food Duration",
+      "description": "The timer of the meal effect stops.",
+      "hint": "The timer of the meal effect stops.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "22E6754",
+          "on": "0F1F440000",
+          "off": "C5FA5C45A0"
+        }
+      ]
+    },
+    {
+      "name": "Battle Chain Gauge Doesn't Decrease",
+      "description": "Keeps the chain of battles on the field.",
+      "hint": "Keeps the chain of battles on the field.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "27A88B4",
+          "on": "C60201",
+          "off": "C60200"
+        }
+      ]
+    },
+    {
+      "name": "Disable Encounters",
+      "description": "Enemies on the field do not start a battle. Turn off for story fights.",
+      "hint": "Enemies on the field do not start a battle. Turn off for story fights.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "27A84B4",
+          "on": "C60201",
+          "off": "C60200"
+        }
+      ]
+    },
+    {
+      "name": "Stealth Mode",
+      "description": "Enemies on the field do not see you.",
+      "hint": "Enemies on the field do not see you.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "27AD557",
+          "on": "90E9",
+          "off": "0F84"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Air Jumps",
+      "description": "Jump again and again in the air (battle).",
+      "hint": "Jump again and again in the air (battle).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1D12A29",
+          "on": "C6830C02000000",
+          "off": "C6830C02000001"
+        },
+        {
+          "offset": "238CD28",
+          "on": "41C6860C02000000",
+          "off": "410F95860C020000"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Mid-Air Evasions",
+      "description": "Evade again and again in the air (battle).",
+      "hint": "Evade again and again in the air (battle).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1D1DD7E",
+          "on": "C6830D02000000",
+          "off": "C6830D02000001"
+        },
+        {
+          "offset": "238CE08",
+          "on": "41C6860D02000000",
+          "off": "410F95860D020000"
+        }
+      ]
+    },
+    {
+      "name": "Player Speed: Fast (1.5x)",
+      "description": "Only the character you control on the field. Turn on together with Faster for 3x.",
+      "hint": "Only the character you control on the field. Turn on together with Faster for 3x.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17B00",
+          "on": "C5FA1084839C010000488B8B500100004885C974174883B94002000000740DB80000C03FC5F96EC8C5FA59C1E98FD7E9FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "49B52B7",
+          "on": "E9442816010F1F4000",
+          "off": "C5FA1084839C010000"
+        }
+      ]
+    },
+    {
+      "name": "Player Speed: Faster (2x)",
+      "description": "Only the character you control on the field. Turn on together with Fast for 3x (Max).",
+      "hint": "Only the character you control on the field. Turn on together with Fast for 3x (Max).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17B40",
+          "on": "C5F057C9C5F82EC17423488B8B500100004885C974174883B94002000000740DB800000040C5F96EC8C5FA59C14883C4085B5DC3",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "49B52EE",
+          "on": "E94D2816016690",
+          "off": "4883C4085B5DC3"
+        }
+      ]
+    },
+    {
+      "name": "Jump Height: High (2x)",
+      "description": "Turn on together with Higher for the max jump.",
+      "hint": "Turn on together with Higher for the max jump.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17B80",
+          "on": "C4C17A5F8660010000498B8E500100004885C974174883B94002000000740DB8F304B53FC5F96EC8C5FA59C1E99552E9FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "49ACE3D",
+          "on": "E93EAD16010F1F4000",
+          "off": "C4C17A5F8660010000"
+        }
+      ]
+    },
+    {
+      "name": "Jump Height: Higher (4x)",
+      "description": "Turn on together with High for the max jump (8x).",
+      "hint": "Turn on together with High for the max jump (8x).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17BC0",
+          "on": "498B8E500100004885C974174883B94002000000740DB800000040C5F96EC8C5FA59C1C4C17A1186D4000000E96852E9FE",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "49ACE50",
+          "on": "E96BAD16010F1F4000",
+          "off": "C4C17A1186D4000000"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed: 2x",
+      "description": "Everything runs faster. Turn on together with 4x for Max (8x).",
+      "hint": "Everything runs faster. Turn on together with 4x for Max (8x).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "223397C",
+          "on": "C5FA58C00F1F4000",
+          "off": "C5FA5987EC020000"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed: 4x",
+      "description": "Everything runs faster. Turn on together with 2x for Max (8x).",
+      "hint": "Everything runs faster. Turn on together with 2x for Max (8x).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2233984",
+          "on": "C5FA58C0C5FA58C0",
+          "off": "C5FA5987F0020000"
+        }
+      ]
+    },
+    {
+      "name": "Max HP (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF57F",
+          "on": "0F1F00",
+          "off": "0F4CCA"
+        },
+        {
+          "offset": "1ED0150",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Attack (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF61D",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "1ED0160",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Elemental Attack (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF699",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "1ED0170",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Defense (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF715",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "1ED0180",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Elemental Defense (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF791",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "1ED0190",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Penetration (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF80D",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "1ED01A0",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max Resistance (9999)",
+      "description": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "hint": "Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF87F",
+          "on": "0F1F00",
+          "off": "0F4CC3"
+        },
+        {
+          "offset": "1ED01B0",
+          "on": "B80F270000C39090",
+          "off": "554889E589F85DC3"
+        }
+      ]
+    },
+    {
+      "name": "Max All Stats (9999)",
+      "description": "HP, attack, defense, elemental, penetration, resistance = 9999. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "hint": "HP, attack, defense, elemental, penetration, resistance = 9999. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF57B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF619",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF695",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF711",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF78D",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF809",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF87B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1DA4016",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E895FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4067",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E844FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4092",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E819FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40BD",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E8EEFB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40E8",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E8C3FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4113",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E898FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA413E",
+          "on": "0F1F40004C89F7BE0F270000",
+          "off": "E86DFB120001C34C89F789DE"
+        }
+      ]
+    },
+    {
+      "name": "Max All Stats (99999) + Cap-Breaking",
+      "description": "Also lifts the 9999 limit of the game. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "hint": "Also lifts the 9999 limit of the game. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF57B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF619",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF695",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF711",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF78D",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF809",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF87B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF575",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF613",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF68F",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF70B",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF787",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF803",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF875",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1DA4016",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E895FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4067",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E844FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4092",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E819FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40BD",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E8EEFB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40E8",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E8C3FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4113",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E898FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA413E",
+          "on": "0F1F40004C89F7BE9F860100",
+          "off": "E86DFB120001C34C89F789DE"
+        },
+        {
+          "offset": "1ECF9AE",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF9CC",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFA96",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFABC",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFB86",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFBAC",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFC76",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFC9C",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFD66",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFD8C",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFE53",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFE68",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ED005A",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ED006F",
+          "on": "A0860100",
+          "off": "10270000"
+        },
+        {
+          "offset": "1DB18BB",
+          "on": "9F860100",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1DB18B6",
+          "on": "9F860100",
+          "off": "0F270000"
+        }
+      ]
+    },
+    {
+      "name": "Max All Stats (999999) + Extreme Cap",
+      "description": "Highest value that is safe for the math of the game. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "hint": "Highest value that is safe for the math of the game. Works from the next battle. Menu shows it after you change a weapon or armor. Goes back to normal when off. Turn off the other Max All Stats options first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECF57B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF619",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF695",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF711",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF78D",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF809",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF87B",
+          "on": "00000080",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECF575",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF613",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF68F",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF70B",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF787",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF803",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF875",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1DA4016",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E895FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4067",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E844FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4092",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E819FC120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40BD",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E8EEFB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA40E8",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E8C3FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA4113",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E898FB120001C34C89F789DE"
+        },
+        {
+          "offset": "1DA413E",
+          "on": "0F1F40004C89F7BE3F420F00",
+          "off": "E86DFB120001C34C89F789DE"
+        },
+        {
+          "offset": "1ECF9AE",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECF9CC",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFA96",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFABC",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFB86",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFBAC",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFC76",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFC9C",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFD66",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFD8C",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ECFE53",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ECFE68",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1ED005A",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1ED006F",
+          "on": "40420F00",
+          "off": "10270000"
+        },
+        {
+          "offset": "1DB18BB",
+          "on": "3F420F00",
+          "off": "0F270000"
+        },
+        {
+          "offset": "1DB18B6",
+          "on": "3F420F00",
+          "off": "0F270000"
+        }
+      ]
+    },
+    {
+      "name": "Use One Herb to Max Stat (9999)",
+      "description": "Each herb you use sets its own stat bonus to 9999 for that character. Permanent when you save.",
+      "hint": "Each herb you use sets its own stat bonus to 9999 for that character. Permanent when you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1FC22D7",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC2357",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC2397",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC23D7",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC2417",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC2457",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "1FC2497",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        }
+      ]
+    },
+    {
+      "name": "Max GALD",
+      "description": "Becomes 999,999,999 when you get or spend Gald once.",
+      "hint": "Becomes 999,999,999 when you get or spend Gald once.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2294D61",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        },
+        {
+          "offset": "22EE5AF",
+          "on": "0F1F00",
+          "off": "0F4CD1"
+        },
+        {
+          "offset": "22EE7E5",
+          "on": "0F1F00",
+          "off": "0F4CC8"
+        },
+        {
+          "offset": "2297ED8",
+          "on": "0F1F00",
+          "off": "0F4CC3"
+        },
+        {
+          "offset": "21DB264",
+          "on": "0F1F00",
+          "off": "0F4CCB"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited EXP / Max Level (100)",
+      "description": "Win one battle: everybody who gets EXP goes to the top level. Permanent when you save.",
+      "hint": "Win one battle: everybody who gets EXP goes to the top level. Permanent when you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ECEBA1",
+          "on": "0F1F00",
+          "off": "0F4CC6"
+        }
+      ]
+    },
+    {
+      "name": "EXP x2",
+      "description": "You can stack it with x4 and x8.",
+      "hint": "You can stack it with x4 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C00",
+          "on": "48899510FFFFFFD1E6E9746F3BFC",
+          "off": "0000000000000000000000000000"
+        },
+        {
+          "offset": "1ECEB7B",
+          "on": "E98090C4036690",
+          "off": "48899510FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "EXP x4",
+      "description": "You can stack it with x2 and x8.",
+      "hint": "You can stack it with x2 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C10",
+          "on": "4989FC488B00C1E602E96A6F3BFC",
+          "off": "0000000000000000000000000000"
+        },
+        {
+          "offset": "1ECEB82",
+          "on": "E98990C40390",
+          "off": "4989FC488B00"
+        }
+      ]
+    },
+    {
+      "name": "EXP x8",
+      "description": "You can stack it with x2 and x4. All three = 64x.",
+      "hint": "You can stack it with x2 and x4. All three = 64x.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C20",
+          "on": "488945D0C1E603B8FFE0F505E9606F3BFC",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "1ECEB88",
+          "on": "E99390C4030F1F4000",
+          "off": "488945D0B8FFE0F505"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited SP (Max Skill Points)",
+      "description": "Win one battle or learn one skill: SP becomes 99,999,999.",
+      "hint": "Win one battle or learn one skill: SP becomes 99,999,999.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1EC1155",
+          "on": "4489F290",
+          "off": "410F4DD6"
+        },
+        {
+          "offset": "1EC11F9",
+          "on": "0F1F4000",
+          "off": "410F4CD5"
+        },
+        {
+          "offset": "2298979",
+          "on": "0F1F4000",
+          "off": "410F4CD7"
+        },
+        {
+          "offset": "2306A55",
+          "on": "0F1F00",
+          "off": "0F4CD0"
+        }
+      ]
+    },
+    {
+      "name": "SP x2",
+      "description": "You can stack it with x4 and x8.",
+      "hint": "You can stack it with x4 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C40",
+          "on": "897DBC4189F7D165BCE920943AFC",
+          "off": "0000000000000000000000000000"
+        },
+        {
+          "offset": "1EC1068",
+          "on": "E9D36BC50390",
+          "off": "897DBC4189F7"
+        }
+      ]
+    },
+    {
+      "name": "SP x4",
+      "description": "You can stack it with x2 and x8.",
+      "hint": "You can stack it with x2 and x8.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C50",
+          "on": "488B00488945D0C165BC02E915943AFC",
+          "off": "00000000000000000000000000000000"
+        },
+        {
+          "offset": "1EC106E",
+          "on": "E9DD6BC5036690",
+          "off": "488B00488945D0"
+        }
+      ]
+    },
+    {
+      "name": "SP x8",
+      "description": "You can stack it with x2 and x4. All three = 64x.",
+      "hint": "You can stack it with x2 and x4. All three = 64x.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17C60",
+          "on": "C165BC03E877E171FCE90C943AFC",
+          "off": "0000000000000000000000000000"
+        },
+        {
+          "offset": "1EC1075",
+          "on": "E9E66BC503",
+          "off": "E8664D3700"
+        }
+      ]
+    },
+    {
+      "name": "Max Arte Proficiency",
+      "description": "An arte goes to the top when you use it once.",
+      "hint": "An arte goes to the top when you use it once.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1ED129F",
+          "on": "0F1F4000",
+          "off": "410F4CDE"
+        },
+        {
+          "offset": "22FE69D",
+          "on": "C5FA1005773C8303",
+          "off": "C5FA5D05773C8303"
+        }
+      ]
+    },
+    {
+      "name": "Item Stack Limit 999",
+      "description": "You can carry 999 of each item and material. Turn off the other stack limit first. Keep it on, or extra items above 99 can be cut.",
+      "hint": "You can carry 999 of each item and material. Turn off the other stack limit first. Keep it on, or extra items above 99 can be cut.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1FBDE21",
+          "on": "6690",
+          "off": "740F"
+        },
+        {
+          "offset": "5B17C70",
+          "on": "83F80141BEE7030000440F44F0E9B0614AFC",
+          "off": "000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1FBDE27",
+          "on": "E9449EB503660F1F440000",
+          "off": "488D0D12E53404448B3481"
+        }
+      ]
+    },
+    {
+      "name": "Item Stack Limit 9999",
+      "description": "You can carry 9999 of each item and material. Turn off the other stack limit first. Keep it on, or extra items above 99 can be cut.",
+      "hint": "You can carry 9999 of each item and material. Turn off the other stack limit first. Keep it on, or extra items above 99 can be cut.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1FBDE21",
+          "on": "6690",
+          "off": "740F"
+        },
+        {
+          "offset": "5B17C90",
+          "on": "83F80141BE0F270000440F44F0E990614AFC",
+          "off": "000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1FBDE27",
+          "on": "E9649EB503660F1F440000",
+          "off": "488D0D12E53404448B3481"
+        }
+      ]
+    },
+    {
+      "name": "100% Drop Rate",
+      "description": "Every enemy drop, also the rare ones, in large numbers after the battle.",
+      "hint": "Every enemy drop, also the rare ones, in large numbers after the battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1E33666",
+          "on": "41BE2C0100000F1F00",
+          "off": "4585F60F8E75030000"
+        }
+      ]
+    },
+    {
+      "name": "Fishing: Instant Catch",
+      "description": "All fish have 1 HP. Turn on before you start fishing.",
+      "hint": "All fish have 1 HP. Turn on before you start fishing.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17CB0",
+          "on": "C4C17C11473041C747440100000041C7474801000000E92C80A7FC",
+          "off": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "5B17CD0",
+          "on": "C4C17C1144243041C74424440100000041C744244801000000E9D03658FC",
+          "off": "000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "258FCF1",
+          "on": "E9BA7F580390",
+          "off": "C4C17C114730"
+        },
+        {
+          "offset": "209B3B7",
+          "on": "E914C9A7036690",
+          "off": "C4C17C11442430"
+        }
+      ]
+    },
+    {
+      "name": "Fishing: Fast Lure",
+      "description": "Fish bite after the first lure move.",
+      "hint": "Fish bite after the first lure move.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17CF0",
+          "on": "B800401C46C5F96EC0E99E64ADFC",
+          "off": "0000000000000000000000000000"
+        },
+        {
+          "offset": "25EE197",
+          "on": "E9549B5203",
+          "off": "C5FA1045D8"
+        }
+      ]
+    },
+    {
+      "name": "No Materials/Ores Used: Crafting Accessories",
+      "description": "Needs at least the normal amount once.",
+      "hint": "Needs at least the normal amount once.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "267D139",
+          "on": "0F1F440000",
+          "off": "E8620E94FF"
+        },
+        {
+          "offset": "267D21E",
+          "on": "0F1F440000",
+          "off": "E81D2B95FF"
+        }
+      ]
+    },
+    {
+      "name": "No Accessories Used: Enhancing Accessories",
+      "description": "The accessories you feed in are kept.",
+      "hint": "The accessories you feed in are kept.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2688BAB",
+          "on": "0F1F440000",
+          "off": "E8907194FF"
+        },
+        {
+          "offset": "26750F4",
+          "on": "0F1F440000",
+          "off": "E847AC95FF"
+        }
+      ]
+    },
+    {
+      "name": "No Materials Used: Forging Weapons",
+      "description": "Needs at least the normal amount once.",
+      "hint": "Needs at least the normal amount once.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "274FB90",
+          "on": "0F1F440000",
+          "off": "E80BE486FF"
+        },
+        {
+          "offset": "274FC77",
+          "on": "0F1F440000",
+          "off": "E824E386FF"
+        }
+      ]
+    },
+    {
+      "name": "Devil's Arms Kill Count: 100",
+      "description": "Attack of Devil's Arms is counted with this number of kills. Turn off the other kill count first.",
+      "hint": "Attack of Devil's Arms is counted with this number of kills. Turn off the other kill count first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "20494FB",
+          "on": "BB640000000F1F4000",
+          "off": "420FB79C60A80C0000"
+        }
+      ]
+    },
+    {
+      "name": "Devil's Arms Kill Count: 999",
+      "description": "Attack of Devil's Arms is counted with this number of kills. Turn off the other kill count first.",
+      "hint": "Attack of Devil's Arms is counted with this number of kills. Turn off the other kill count first.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "20494FB",
+          "on": "BBE70300000F1F4000",
+          "off": "420FB79C60A80C0000"
+        }
+      ]
+    },
+    {
+      "name": "Devil's Arms Kill Count: Max (9999)",
+      "description": "Kill one enemy with each character. Permanent when you save.",
+      "hint": "Kill one enemy with each character. Permanent when you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "22EC9C0",
+          "on": "0F1F00",
+          "off": "0F4CF8"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Consumables",
+      "description": "Takes effect when you finish one battle. Back up your save first. Fills every usable item to the stack limit. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. Fills every usable item to the stack limit. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17D00",
+          "on": "554889E5488B46209C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05D617B5024885C00F8426010000488BB8A80900004885FF0F8416010000488B07FF90580100004885C00F8404010000488B98880100004885DB0F84F40000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE8BF6B22FC83F8FF0F84A7000000489848C1E005480303488B58104885DB0F84910000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B352C6071024D85F674704D39EC736B458B7C24044489F885C07E5931D2B900E1F505F7F183F801754B498B7C246049634C2468B0064885C97E04F2AE7436498D7C2408E811DA6FFB84C074284489FFE8355F4AFC89C34C89F74489FEE8185C4BFC39D87D0F89DA4C89F74489FE31C9E8355F4BFC4983C478EB904889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE937BB9DFC",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "24F39B0",
+          "on": "E94B4362030F1F00",
+          "off": "554889E5488B4620"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Materials",
+      "description": "Takes effect when you finish one battle. Back up your save first. Fills every material, ore and ingredient to the stack limit. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. Fills every material, ore and ingredient to the stack limit. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2445160",
+          "on": "4883F8014883D8FF9C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05764322064885C00F8426010000488BB8A80900004885FF0F8416010000488B07FF90580100004885C00F8404010000488B98880100004885DB0F84F40000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE85F978FFF83F8FF0F84A7000000489848C1E005480303488B58104885DB0F84910000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B35CC8BDE054D85F674704D39EC736B458B7C24044489F885C07E5931D2B900E1F505F7F183F802754B498B7C246049634C2468B0064885C97E04F2AE7436498D7C2408E8B105DDFE84C074284489FFE8D58AB7FF89C34C89F74489FEE8B887B8FF39D87D0F89DA4C89F74489FE31C9E8D58AB8FF4983C478EB904889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE9DFE60A00",
+          "off": "554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E54156534883EC204C8B3566F7AB054889F3498B06488945E848C745E000000000488B46204885C07422488D4801488B7B18488D55E04889DE48894B20488D0DF9CE01060FB600FF14C1EB55488BBB80000000488B472048898380000000F6474101751B4863574C488D75E04803532848895338488B07FF90D0000000EB22488D437890909090909090909090488B08488D411048393975F4488B41084889433848C745D800000000488B43204885C07422488D4801488B7B18488D55D84889DE48894B20488D0D71CE01060FB600FF14C1EB4D488BBB80000000488B472048898380000000F6474101751B4863574C488D75D84803532848895338488B07FF90D0000000EB1A488D43789090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B45E875094883C420"
+        },
+        {
+          "offset": "24F39B8",
+          "on": "E9A317F5FF0F1F00",
+          "off": "4883F8014883D8FF"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapons",
+      "description": "Takes effect when you finish one battle. Back up your save first. One of each weapon. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. One of each weapon. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "24452F0",
+          "on": "488946205D9C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05E94122064885C00F841F010000488BB8A80900004885FF0F840F010000488B07FF90580100004885C00F84FD000000488B98880100004885DB0F84ED0000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE8D2958FFF83F8FF0F84A0000000489848C1E005480303488B58104885DB0F848A0000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B353F8ADE054D85F674694D39EC7364458B7C24044489F885C07E5231D2B900E1F505F7F183F8037544498B7C246049634C2468B0064885C97E04F2AE742F498D7C2408E82404DDFE84C074214C89F74489FEE83586B8FF85C07F12BA010000004C89F74489FE31C9E84F89B8FF4983C478EB974889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE95EE50A00",
+          "off": "554889E54156534883EC104C8B3516F6AB054889F3498B06488945E848C745E000000000488B46204885C07422488D4801488B7B18488D55E04889DE48894B20488D0DA9CD01060FB600FF14C1EB55488BBB80000000488B472048898380000000F6474101751B4863574C488D75E04803532848895338488B07FF90D0000000EB22488D437890909090909090909090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E865B56C030F0BCCCCCC554889E54156534883EC104C8B3546F5AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0DDACC01060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048393975F4488B410848894338488B43"
+        },
+        {
+          "offset": "24F39C0",
+          "on": "E92B19F5FF",
+          "off": "488946205D"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Armor",
+      "description": "Takes effect when you finish one battle. Back up your save first. One of each armor. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. One of each armor. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2445470",
+          "on": "9C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B056E4022064885C00F841F010000488BB8A80900004885FF0F840F010000488B07FF90580100004885C00F84FD000000488B98880100004885DB0F84ED0000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE857948FFF83F8FF0F84A0000000489848C1E005480303488B58104885DB0F848A0000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B35C488DE054D85F674694D39EC7364458B7C24044489F885C07E5231D2B900E1F505F7F183F8047544498B7C246049634C2468B0064885C97E04F2AE742F498D7C2408E8A902DDFE84C074214C89F74489FEE8BA84B8FF85C07F12BA010000004C89F74489FE31C9E8D487B8FF4983C478EB974889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE99ED29EFF",
+          "off": "48894320498B06483B45E875094883C4105B415E5DC3E895B46C030F0BCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E54156534883EC104C8B35B6F3AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0D4ACB01060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B"
+        },
+        {
+          "offset": "24F39C5",
+          "on": "E9A61AF5FF",
+          "off": "E9B6EE93FF"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Accessories",
+      "description": "Takes effect when you finish one battle. Back up your save first. One of each accessory type. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. One of each accessory type. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "24455F0",
+          "on": "554889E541579C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05E83E22064885C00F8460010000488BB8A80900004885FF0F8450010000488B07FF90580100004885C00F843E010000488B98880100004885DB0F842E0100004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE8D1928FFF83F8FF0F84E1000000489848C1E005480303488B58104885DB0F84CB0000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B353E87DE054D85F60F84A60000004D39EC0F839D000000458B7C24044489F885C00F8E8400000031D2B900E1F505F7F183F8057576498B7C246049634C2468B0064885C97E04F2AE7461498D7C2408E81701DDFE84C074534C89F74489FEE82883B8FF85C07F4431C048894424104889442418488944242048894424284489FF488D742410488D542420C5F857C0C5F057C9E8E481B7FFEB12BA010000004C89F74489FE31C9E81086B8FF4983C478E95AFFFFFF4889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE9DDD09EFF",
+          "off": "48894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E805B36C030F0BCCCCCC554889E54156534883EC104C8B35E6F2AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0D7ACA01060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E835B26C030F0BCCCCCC554889E54156534883EC104C8B3516F2AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0DAAC901060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B"
+        },
+        {
+          "offset": "1E32880",
+          "on": "E96B2D610090",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Costumes & Outfits",
+      "description": "Takes effect when you finish one battle. Back up your save first. One of each outfit and attachment. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. One of each outfit and attachment. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "24457B0",
+          "on": "4156415541549C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05283D22064885C00F841F010000488BB8A80900004885FF0F840F010000488B07FF90580100004885C00F84FD000000488B98880100004885DB0F84ED0000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE811918FFF83F8FF0F84A0000000489848C1E005480303488B58104885DB0F848A0000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B357E85DE054D85F674694D39EC7364458B7C24044489F885C07E5231D2B900E1F505F7F183F8077544498B7C246049634C2468B0064885C97E04F2AE742F498D7C2408E863FFDCFE84C074214C89F74489FEE87481B8FF85C07F12BA010000004C89F74489FE31C9E88E84B8FF4983C478EB974889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE964CF9EFF",
+          "off": "105B415E5DC3E865B16C030F0BCCCCCC554889E54156534883EC104C8B3546F1AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0DDAC801060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E895B06C030F0BCCCCCC554889E54156534883EC104C8B3576F0AB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0D0AC801060FB600FF14C1EB56488BBB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048"
+        },
+        {
+          "offset": "1E32886",
+          "on": "E9252F610090",
+          "off": "415641554154"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Artifacts, Keys & Collectibles",
+      "description": "Takes effect when you finish one battle. Back up your save first. One of each artifact and valuable item. Includes story key items, so best after you finish the story. DLC items are only added if you own the DLC.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. One of each artifact and valuable item. Includes story key items, so best after you finish the story. DLC items are only added if you own the DLC.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2445930",
+          "on": "534883E4E09C50515256574150415141524153535541544155415641574889E54883E4E04883EC40488B05A93B22064885C00F841F010000488BB8A80900004885FF0F840F010000488B07FF90580100004885C00F84FD000000488B98880100004885DB0F84ED0000004881C3E801000048B84900540045004D00488944242031C04889442428488D4424204889442410C744241805000000C744241C05000000488D7424104889DFE8928F8FFF83F8FF0F84A0000000489848C1E005480303488B58104885DB0F848A0000004C8BA3B80100004C63ABC00100004D6BED784D01E54C8B35FF83DE054D85F674694D39EC7364458B7C24044489F885C07E5231D2B900E1F505F7F183F8067544498B7C246049634C2468B0064885C97E04F2AE742F498D7C2408E8E4FDDCFE84C074214C89F74489FEE8F57FB8FF85C07F12BA010000004C89F74489FE31C9E80F83B8FF4983C478EB974889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE9EACD9EFF",
+          "off": "48894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E8C5AF6C030F0BCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC554889E54156534883EC104C8B35A6EEAB054889F3498B06488945E8C745E400000000488B46204885C07422488D4801488B7B18488D55E44889DE48894B20488D0D3AC601060F"
+        },
+        {
+          "offset": "1E3288C",
+          "on": "E99F306100",
+          "off": "534883E4E0"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Titles & Skills",
+      "description": "Takes effect when you finish one battle. Back up your save first. Learns every title and every skill of all characters.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. Learns every title and every skill of all characters.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "5B17E90",
+          "on": "4881EC000400009C50515256574150415141524153535541544155415641574889E54883E4E04883EC40E821DF71FC4885C00F848A0000004C8BA0180100004C63A8200100004F8D2CEC4D39EC7373498B1C244983C4084885DB74EE4531F6443BB3580100007DE2496BC63848038350010000448B384863481848894C242041FFC6C64008014889DF4489FEBA01000000E8CA933BFC31C04889442428488B442428483B4424207DB648FF4424284889DF4489FE89C2B901000000E860943BFCEBDB4889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE926A931FC",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "1E32891",
+          "on": "E9FA55CE036690",
+          "off": "4881EC00040000"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Artes",
+      "description": "Takes effect when you finish one battle. Back up your save first. Learns every arte of all characters.",
+      "hint": "Takes effect when you finish one battle. Back up your save first. Learns every arte of all characters.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2445AB0",
+          "on": "4989FD488B009C50515256574150415141524153535541544155415641574889E54883E4E04883EC40E80203DFFF4885C0744F4C8BA0180100004C63A8200100004F8D2CEC4D39EC7338498B1C244983C4084885DB74EE4531F6443BB3080100007DE2496BC614480383000100008B3041FFC64889DFBA01000000E8E0ADA8FFEBD84889EC415F415E415D415C5D5B415B415A415941585F5E5A59589DE953CD9EFF",
+          "off": "BB80000000488B472048898380000000F6474101751B4863574C488D75E44803532848895338488B07FF90D0000000EB23488D43789090909090909090909090488B08488D411048393975F4488B410848894338488B43204883F8014883D8FF48894320498B06483B45E875094883C4105B415E5DC3E8F5AD6C030F0BCCCCCC554889E5488B46204883F8014883D8FF488946205DC3CCCCCCCCCCCCCCCCCCCC5548"
+        },
+        {
+          "offset": "1E3289F",
+          "on": "E90C32610090",
+          "off": "4989FD488B00"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Cooking Recipes",
+      "description": "Open the cooking menu at a camp or inn. Permanent when you save.",
+      "hint": "Open the cooking menu at a camp or inn. Permanent when you save.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "201A4BE",
+          "on": "6690",
+          "off": "7E43"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Weapon & Accessory Recipes",
+      "description": "Every forge and accessory recipe is open while this is on.",
+      "hint": "Every forge and accessory recipe is open while this is on.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1FD20D7",
+          "on": "41B60190",
+          "off": "410F92C6"
+        },
+        {
+          "offset": "1FD35D0",
+          "on": "B001C3",
+          "off": "554889"
+        },
+        {
+          "offset": "1FD3ED0",
+          "on": "B001C3",
+          "off": "554889"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Muhanned",
+    "Super Death"
+  ]
+}

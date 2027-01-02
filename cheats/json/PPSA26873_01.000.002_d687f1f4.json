@@ -1,0 +1,1245 @@
+{
+  "name": "Monster Hunter Stories 3: Twisted Reflection",
+  "id": "PPSA26873",
+  "version": "01.000.002",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "Infinite Health (Rider + Monsties)",
+      "description": "Your whole side goes back to full HP after every hit.",
+      "hint": "Your whole side goes back to full HP after every hit.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7360",
+          "on": "85C90F49F280787C01751131C9488B5010837A58020F94C18B748834E9E134B4F7",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "101A85D",
+          "on": "E9FECA4B08",
+          "off": "85C90F49F2"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Rider HP only",
+      "description": "Only your Rider keeps full HP. Monsties take normal damage.",
+      "hint": "Only your Rider keeps full HP. Monsties take normal damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7820",
+          "on": "57498B7E50837F1400751A837F1000751431FF51488B481083795802400F94C7598B74B8345F89706C897030E91A30B4F7",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "101A865",
+          "on": "E9B6CF4B0890",
+          "off": "89706C897030"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Monstie HP only",
+      "description": "Only your Monsties keep full HP. Your Rider takes normal damage.",
+      "hint": "Only your Monsties keep full HP. Your Rider takes normal damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7050",
+          "on": "8B54B03457498B7E50837F14007508837F1003750289D15F39D1E9E937B4F7",
+          "off": "00000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "101A852",
+          "on": "E9F9C74B0890",
+          "off": "8B54B03439D1"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina (Rider + Monsties)",
+      "description": "Skills refill stamina to full, and enemies cannot drain it.",
+      "hint": "Skills refill stamina to full, and enemies cannot drain it.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7860",
+          "on": "80787C0175038B704889703C897040E9BA652FF8",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "17CDE28",
+          "on": "E9339AD00790",
+          "off": "89703C897040"
+        },
+        {
+          "offset": "94D7390",
+          "on": "80787C0175038B704889703C897040E9A8243BF7",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "889846",
+          "on": "E945DBC40890",
+          "off": "89703C897040"
+        },
+        {
+          "offset": "94D7090",
+          "on": "80787C0175038B704889703C897040E96094B4F7",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "10204FE",
+          "on": "E98D6B4B0890",
+          "off": "89703C897040"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Rider Stamina only",
+      "description": "Rider skills cost no stamina.",
+      "hint": "Rider skills cost no stamina.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "17CDE1A",
+          "on": "9090",
+          "off": "29CA"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Monstie Stamina only",
+      "description": "Monstie skills cost no stamina.",
+      "hint": "Monstie skills cost no stamina.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "889838",
+          "on": "9090",
+          "off": "29CA"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Hearts",
+      "description": "You do not lose a heart when someone falls.",
+      "hint": "You do not lose a heart when someone falls.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "4C4E2A",
+          "on": "9090",
+          "off": "FFC9"
+        }
+      ]
+    },
+    {
+      "name": "Max Kinship: gauge full at once",
+      "description": "Gauge starts full and fills with the first gain. You can ride right away.",
+      "hint": "Gauge starts full and fills with the first gain. You can ride right away.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11ED37D",
+          "on": "89CA90",
+          "off": "0F4CCA"
+        },
+        {
+          "offset": "29B69EF",
+          "on": "909090",
+          "off": "0F4CD0"
+        }
+      ]
+    },
+    {
+      "name": "Max Kinship Level",
+      "description": "While riding, the Kinship Level fills to maximum with the first gain.",
+      "hint": "While riding, the Kinship Level fills to maximum with the first gain.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D70B0",
+          "on": "034364837B38027405B80F2700004C89FFE9CF90B4F7",
+          "off": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "102018F",
+          "on": "E91C6F4B0890",
+          "off": "0343644C89FF"
+        },
+        {
+          "offset": "94D70D0",
+          "on": "41035E6441837E38027405BB0F270000488B4850E93C0F3DF7",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8A801D",
+          "on": "E9AEF0C208909090",
+          "off": "41035E64488B4850"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Kinship Gauge",
+      "description": "The gauge is full again after the ride ends or a Kinship Skill is used.",
+      "hint": "The gauge is full again after the ride ends or a Kinship Skill is used.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11EEB18",
+          "on": "9090909090",
+          "off": "39CA0F4CCA"
+        },
+        {
+          "offset": "11ED3FA",
+          "on": "9090",
+          "off": "29D1"
+        }
+      ]
+    },
+    {
+      "name": "Kinship Tuning: gain x5",
+      "description": "The Kinship Gauge fills 5 times faster.",
+      "hint": "The Kinship Gauge fills 5 times faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D70F0",
+          "on": "85D27E038D14928B4E3C4883F905E94862D1F7",
+          "off": "00000000000000000000000000000000000000"
+        },
+        {
+          "offset": "11ED344",
+          "on": "E9A79D2E089090",
+          "off": "8B4E3C4883F905"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Riding (Battle)",
+      "description": "Losing head-to-heads no longer throws you off. The ride still ends if the Monstie has 0 HP.",
+      "hint": "Losing head-to-heads no longer throws you off. The ride still ends if the Monstie has 0 HP.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "11EF500",
+          "on": "31C090",
+          "off": "0F9DC0"
+        }
+      ]
+    },
+    {
+      "name": "One-Hit Kill",
+      "description": "Any hit from your side finishes the enemy. Turn off for story fights that must go on.",
+      "hint": "Any hit from your side finishes the enemy. Turn off for story fights that must go on.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7110",
+          "on": "488B40188B486C80787C0174034189CCE91E37B4F7",
+          "off": "000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "101A83C",
+          "on": "E9CFC84B089090",
+          "off": "488B40188B486C"
+        }
+      ]
+    },
+    {
+      "name": "Super Damage x10",
+      "description": "Your side deals 10 times more damage (the game limit is 9999 per hit).",
+      "hint": "Your side deals 10 times more damage (the game limit is 9999 per hit).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7280",
+          "on": "488B423083781401751D488B4310488B403083781400750F6800002041C5FA590424488D642408C5FA1145D4E9ACD43DF7",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B4758",
+          "on": "E9232BC208",
+          "off": "C5FA1145D4"
+        }
+      ]
+    },
+    {
+      "name": "Ride Damage Padding +2000",
+      "description": "While riding, every hit gets 2000 extra damage.",
+      "hint": "While riding, every hit gets 2000 extra damage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D72C0",
+          "on": "C5FA2C55D4488B7330488B7630837E1401751F488B7310488B76284885F67412837E3802740C837E5802750681C2D0070000488D4854E9BCD43DF7",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B47AE",
+          "on": "E90D2BC20890909090",
+          "off": "C5FA2C55D4488D4854"
+        }
+      ]
+    },
+    {
+      "name": "Max Critical Chance",
+      "description": "Every attack from your side that can be critical is critical.",
+      "hint": "Every attack from your side that can be critical is critical.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7130",
+          "on": "39C60F92C0498B4F10488B4930837914007502B001E9829D3DF7",
+          "off": "0000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B0EC7",
+          "on": "E96462C208",
+          "off": "39C60F92C0"
+        }
+      ]
+    },
+    {
+      "name": "Critical Chance Boost +50",
+      "description": "Adds 50 to your critical chance.",
+      "hint": "Adds 50 to your critical chance.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7300",
+          "on": "488B4970488B4910498B5710488B5230837A1400750383C032E9709B3DF7",
+          "off": "000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B0E86",
+          "on": "E97564C208909090",
+          "off": "488B4970488B4910"
+        }
+      ]
+    },
+    {
+      "name": "Easy Enemy Topple",
+      "description": "One hit empties the enemy Wyvernsoul gauge, so it topples.",
+      "hint": "One hit empties the enemy Wyvernsoul gauge, so it topples.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7320",
+          "on": "8B784880787C0174034489D14129CAE9BB91B4F7",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "10204E9",
+          "on": "E9326E4B0890",
+          "off": "8B78484129CA"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Attack Power",
+      "description": "Your side attacks as if Attack was 99999.",
+      "hint": "Your side attacks as if Attack was 99999.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7190",
+          "on": "498B4710488B403083781400750F68804FC347C5FA100424488D642408C5FA118560FFFFFFE9709D3DF7",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B0F22",
+          "on": "E96962C208909090",
+          "off": "C5FA118560FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Dragon Power (Wyvernsoul attack)",
+      "description": "Your side drains the enemy Wyvernsoul gauge as if the stat was 99999.",
+      "hint": "Your side drains the enemy Wyvernsoul gauge as if the stat was 99999.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D71C0",
+          "on": "488B4B10488B493083791400750F68804FC347C5FA100424488D642408C5FA11458CE9C6C03DF7",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B32A8",
+          "on": "E9133FC208",
+          "off": "C5FA11458C"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Defense",
+      "description": "Enemy hits do almost nothing to your side.",
+      "hint": "Enemy hits do almost nothing to your side.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D71F0",
+          "on": "498B4730488B403083781400750F68F0237449C5FA100424488D642408C5FA118564FFFFFFE9F59F3DF7",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "8B1207",
+          "on": "E9E45FC208909090",
+          "off": "C5FA118564FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Elemental Resistance",
+      "description": "Your side always has the best resistance level to fire, water, thunder, ice and dragon.",
+      "hint": "Your side always has the best resistance level to fire, water, thunder, ice and dragon.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7220",
+          "on": "488B461880787C017506B804000000C3554889E54157E9BBA7F7F6",
+          "off": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4519F0",
+          "on": "E92B58080990",
+          "off": "554889E54157"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Speed (act first)",
+      "description": "Your side gets a turn speed of 99, so you act before enemies.",
+      "hint": "Your side gets a turn speed of 99, so you act before enemies.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7240",
+          "on": "488B4E1880797C01750641B86300000044894668488B4E38E940E7F7F6",
+          "off": "0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "455995",
+          "on": "E9A6180809909090",
+          "off": "44894668488B4E38"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Health Cap (9999 HP)",
+      "description": "Max HP becomes 9999 for Rider and Monsties from the next battle.",
+      "hint": "Max HP becomes 9999 for Rider and Monsties from the next battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7E00",
+          "on": "80797C017507B80F27000089C2895134488B4E10E9F9A96AF9",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B8280B",
+          "on": "E9F05595069090",
+          "off": "895134488B4E10"
+        },
+        {
+          "offset": "94D7E20",
+          "on": "80797C017505BA0F270000895138488B4E10E916AA6AF9",
+          "off": "0000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B82846",
+          "on": "E9D55595069090",
+          "off": "895138488B4E10"
+        },
+        {
+          "offset": "94D7E40",
+          "on": "80797C017507BE0F27000089F28951348B55B4E9C6DC4DF9",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "29B5B18",
+          "on": "E92323B20690",
+          "off": "8951348B55B4"
+        },
+        {
+          "offset": "94D7E60",
+          "on": "4180797C01750641BB0F270000458959384531DBE911DD4DF9",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "29B5B83",
+          "on": "E9D822B2069090",
+          "off": "458959384531DB"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Stamina Cap (999, starts full)",
+      "description": "Max stamina becomes 999 from the next battle, and you start full.",
+      "hint": "Max stamina becomes 999 from the next battle, and you start full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7E80",
+          "on": "80787C01750641B8E703000044894048488B4650E931AA6AF9",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B828C2",
+          "on": "E9B9559506909090",
+          "off": "44894048488B4650"
+        },
+        {
+          "offset": "94D7EA0",
+          "on": "80797C017504448B41484489413C44894140E94EAA6AF9",
+          "off": "0000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B828FD",
+          "on": "E99E559506909090",
+          "off": "4489413C44894140"
+        },
+        {
+          "offset": "94D7EC0",
+          "on": "450F48D1807E7C01750641BAE703000044895648E929DD4DF9",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "29B5BFA",
+          "on": "E9C122B206909090",
+          "off": "450F48D144895648"
+        },
+        {
+          "offset": "94D7EE0",
+          "on": "4180787C017504458B58484589583C45895840E995DD4DF9",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "29B5C85",
+          "on": "E95622B206909090",
+          "off": "4589583C45895840"
+        }
+      ]
+    },
+    {
+      "name": "Max All Stats (Rider)",
+      "description": "HP, stamina, attack, defense, critical, speed and resistances go to the game maximum from the next battle.",
+      "hint": "HP, stamina, attack, defense, critical, speed and resistances go to the game maximum from the next battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7F00",
+          "on": "498B4610488B401880787C010F85B900000052515641504989C0BAE7030000B934386C30E88C000000BA64000000B948443C40E87D000000BA32000000B95C000000E86E000000BA0F000000B954000000E85F000000498B4018BAE7030000B910140000E84C000000BAC8000000B918000000E83D000000BA64000000B924000000E82E000000498B4020BAE7030000B910140000E81B000000BA0400000048B9181C2024282C0000E80700000041585E595AEB160FB6F185F6740E3914307D0389143048C1E908EBEBC3498B4610488B4950E927AA6AF9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B829F7",
+          "on": "E904559506909090",
+          "off": "498B4610488B4950"
+        },
+        {
+          "offset": "94D7890",
+          "on": "80787C01488B40188950207519BAE7030000895010895014C74018C8000000C7402464000000E90ABC6AF9",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2B834BE",
+          "on": "E9CD4395069090",
+          "off": "488B4018895020"
+        }
+      ]
+    },
+    {
+      "name": "Max All Stats (Monstie)",
+      "description": "HP, stamina, attack, defense, critical, speed and resistances go to the game maximum from the next battle.",
+      "hint": "HP, stamina, attack, defense, critical, speed and resistances go to the game maximum from the next battle.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D78C0",
+          "on": "488B4110488B401880787C010F85B900000052515641504989C0BAE7030000B934386C30E88C000000BA64000000B948443C40E87D000000BA32000000B95C000000E86E000000BA0F000000B954000000E85F000000498B4018BAE7030000B910140000E84C000000BAC8000000B918000000E83D000000BA64000000B924000000E82E000000498B4020BAE7030000B910140000E81B000000BA0400000048B9181C2024282C0000E80700000041585E595AEB160FB6F185F6740E3914307D0389143048C1E908EBEBC3488B4110488B4050E957EB4DF9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "29B64E7",
+          "on": "E9D413B206909090",
+          "off": "488B4110488B4050"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Exp (Rider + Monsties to Lv 99)",
+      "description": "Win one battle and everyone gets 99,999,999 Exp.",
+      "hint": "Win one battle and everyone gets 99,999,999 Exp.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D79A0",
+          "on": "488B4320488B8050010000B9FFE0F505894838488B40104885C0740D8B501CFFCA7806894C9020EBF6488B05D8AF6A01E921E67BFA",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3C95FEF",
+          "on": "E9AC1984059090",
+          "off": "488B05B2C9EE06"
+        }
+      ]
+    },
+    {
+      "name": "Edit Exp: Rider only to max",
+      "description": "Win one battle. Only your Rider gets 99,999,999 Exp.",
+      "hint": "Win one battle. Only your Rider gets 99,999,999 Exp.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3C95EEF",
+          "on": "89C190",
+          "off": "0F43C8"
+        }
+      ]
+    },
+    {
+      "name": "Edit Exp: Monsties only to max",
+      "description": "Win one battle. Only your party Monsties get 99,999,999 Exp.",
+      "hint": "Win one battle. Only your party Monsties get 99,999,999 Exp.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3C95F15",
+          "on": "909090",
+          "off": "0F42C2"
+        },
+        {
+          "offset": "3C95F44",
+          "on": "89C290",
+          "off": "0F43D0"
+        },
+        {
+          "offset": "3C95F6E",
+          "on": "909090",
+          "off": "0F42C2"
+        },
+        {
+          "offset": "3C95F99",
+          "on": "89C290",
+          "off": "0F43D0"
+        },
+        {
+          "offset": "3C95FC2",
+          "on": "909090",
+          "off": "0F42C7"
+        },
+        {
+          "offset": "3C95FE9",
+          "on": "909090",
+          "off": "0F42D1"
+        }
+      ]
+    },
+    {
+      "name": "Exp Multiplier x10",
+      "description": "Battle Exp x10 for everyone.",
+      "hint": "Battle Exp x10 for everyone.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D79E0",
+          "on": "BA06000000418B0494486BC00A483DFFE0F5057605B8FFE0F50541890494FFCA79E3488B7320418B0C24E9CEE47BFA",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3C95ED5",
+          "on": "E9061B8405909090",
+          "off": "488B7320418B0C24"
+        }
+      ]
+    },
+    {
+      "name": "Exp Multiplier x3",
+      "description": "Battle Exp x3 for everyone. Together with x10 it gives x30.",
+      "hint": "Battle Exp x3 for everyone. Together with x10 it gives x30.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7FE0",
+          "on": "6800004040C5FA590424488D642408C5FA58E44D39E0E9F2D87BFA",
+          "off": "000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "3C958E6",
+          "on": "E9F52684059090",
+          "off": "C5FA58E44D39E0"
+        }
+      ]
+    },
+    {
+      "name": "Obtain All Battle Support Items",
+      "description": "Pick up or buy any 1 item. All battle items are filled to their maximum.",
+      "hint": "Pick up or buy any 1 item. All battle items are filled to their maximum.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7A10",
+          "on": "505152565741504151488B3560257804488B7650488BB6D00100004C8B46304C8B4E204D8B4920488B3D02687804488B7F78488B7F10488B7F18488B7718488B7F108B4F1CFFC97E58413B481C7DF649634488204885C078EC413B411C7DE6498B44C1204885C074DC81786480D6A74975D3488378180074CC8B504085D27EC5488B44CF204885C074BB8950104885F674B3394E187EAE488B46100FAB4820EBA4415941585F5E5A5958488B7DD04489E2E9722BC6F8",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "213A631",
+          "on": "E9DAD339079090",
+          "off": "488B7DD04489E2"
+        }
+      ]
+    },
+    {
+      "name": "Obtain All Materials",
+      "description": "Pick up or buy any 1 item. All materials are filled to their maximum.",
+      "hint": "Pick up or buy any 1 item. All materials are filled to their maximum.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7B20",
+          "on": "505152565741504151488B3550247804488B7650488BB6D00100004C8B46304C8B4E204D8B4920488B3DF2667804488B7F78488B7F10488B7F18488B7718488B7F108B4F1CFFC97E58413B481C7DF649634488204885C078EC413B411C7DE6498B44C1204885C074DC8178640022F4E975D3488378180074CC8B504085D27EC5488B44CF204885C074BB8950104885F674B3394E187EAE488B46100FAB4820EBA4415941585F5E5A5958488B4DC88B4140E98D2AC6F8",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "213A65C",
+          "on": "E9BFD439079090",
+          "off": "488B4DC88B4140"
+        }
+      ]
+    },
+    {
+      "name": "Obtain All Growth Items",
+      "description": "Pick up or buy any 1 item. All growth items are filled to their maximum.",
+      "hint": "Pick up or buy any 1 item. All growth items are filled to their maximum.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7BE0",
+          "on": "505152565741504151488B3590237804488B7650488BB6D00100004C8B46304C8B4E204D8B4920488B3D32667804488B7F78488B7F10488B7F18488B7718488B7F108B4F1CFFC97E58413B481C7DF649634488204885C078EC413B411C7DE6498B44C1204885C074DC817864009C136375D3488378180074CC8B504085D27EC5488B44CF204885C074BB8950104885F674B3394E187EAE488B46100FAB4820EBA4415941585F5E5A5958488B45C8488B4010E92E2AC6F8",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "213A6BD",
+          "on": "E91ED53907909090",
+          "off": "488B45C8488B4010"
+        }
+      ]
+    },
+    {
+      "name": "Force Override Quantity (max)",
+      "description": "Every item you pick up or buy goes straight to its maximum quantity.",
+      "hint": "Every item you pick up or buy goes straight to its maximum quantity.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7AD0",
+          "on": "488B45C88B40408943104531F6E94F2BC6F8",
+          "off": "000000000000000000000000000000000000"
+        },
+        {
+          "offset": "213A62A",
+          "on": "E9A1D439079090",
+          "off": "44017B104531F6"
+        }
+      ]
+    },
+    {
+      "name": "Inventory Minimum Quantity (50)",
+      "description": "When you get any item, everything you already own goes up to at least 50 (or its own maximum).",
+      "hint": "When you get any item, everything you already own goes up to at least 50 (or its own maximum).",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7CA0",
+          "on": "5152565741504151488B35D1227804488B7650488BB6D00100004C8B46304C8B4E204D8B4920488B7B18488B7F104885FF744E8B4F1CFFC97E47413B481C7DF649634488204885C078EC413B411C7DE6498B44C1204885C074DC8B504083FA327E05BA32000000488B44CF204885C074C58378100074BF3950107DBA895010EBB5415941585F5E5A59488B4318488B4010E9CF28C6F8",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "213A5FD",
+          "on": "E99ED63907909090",
+          "off": "488B4318488B4010"
+        }
+      ]
+    },
+    {
+      "name": "Items Don't Decrease (Battle)",
+      "description": "Items used in battle are not taken.",
+      "hint": "Items used in battle are not taken.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "213B792",
+          "on": "4531E4",
+          "off": "4189CC"
+        }
+      ]
+    },
+    {
+      "name": "Materials Don't Decrease (Combine)",
+      "description": "Combining items does not use up the ingredients.",
+      "hint": "Combining items does not use up the ingredients.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "29F01F2",
+          "on": "85C990",
+          "off": "4429E1"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Items (everywhere)",
+      "description": "No item is taken in battle, in the field, when combining, forging or delivering for quests.",
+      "hint": "No item is taken in battle, in the field, when combining, forging or delivering for quests.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "213B7D8",
+          "on": "85D290",
+          "off": "4429E2"
+        },
+        {
+          "offset": "213B868",
+          "on": "85C990",
+          "off": "4429E1"
+        },
+        {
+          "offset": "213A94A",
+          "on": "85C990",
+          "off": "4429F9"
+        },
+        {
+          "offset": "17F2992",
+          "on": "85C990",
+          "off": "4429E9"
+        },
+        {
+          "offset": "31A04A4",
+          "on": "85D2",
+          "off": "29DA"
+        },
+        {
+          "offset": "CA6955",
+          "on": "85C9",
+          "off": "29D9"
+        },
+        {
+          "offset": "29F01F5",
+          "on": "EB09",
+          "off": "7209"
+        }
+      ]
+    },
+    {
+      "name": "Edit Bronze Points: 99,999,999",
+      "description": "Open the trade shop once. Bronze points are set to the maximum and stay there.",
+      "hint": "Open the trade shop once. Bronze points are set to the maximum and stay there.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7AF0",
+          "on": "488B40184885C0740AC74020FFE0F5054885C0E994B695F9",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2E33195",
+          "on": "E956496A069090",
+          "off": "488B40184885C0"
+        }
+      ]
+    },
+    {
+      "name": "Edit Silver Points: 99,999,999",
+      "description": "Open the trade shop once. Silver points are set to the maximum and stay there.",
+      "hint": "Open the trade shop once. Silver points are set to the maximum and stay there.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7D40",
+          "on": "488B40184885C0740AC74024FFE0F5054885C0E9D6B595F9",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2E33327",
+          "on": "E9144A6A069090",
+          "off": "488B40184885C0"
+        }
+      ]
+    },
+    {
+      "name": "Edit Gold Points: 99,999,999",
+      "description": "Open the trade shop once. Gold points are set to the maximum and stay there.",
+      "hint": "Open the trade shop once. Gold points are set to the maximum and stay there.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7D60",
+          "on": "488B40184885C0740AC74028FFE0F5054885C0E94BB795F9",
+          "off": "000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2E334BC",
+          "on": "E99F486A069090",
+          "off": "488B40184885C0"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Bronze/Silver/Gold Points",
+      "description": "Trading does not spend points, and getting any points fills them to the maximum.",
+      "hint": "Trading does not spend points, and getting any points fills them to the maximum.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2330A69",
+          "on": "909090",
+          "off": "4429F2"
+        },
+        {
+          "offset": "2330B11",
+          "on": "909090",
+          "off": "4429F2"
+        },
+        {
+          "offset": "2330BB9",
+          "on": "909090",
+          "off": "4429F2"
+        },
+        {
+          "offset": "213B02B",
+          "on": "909090",
+          "off": "0F4CF1"
+        }
+      ]
+    },
+    {
+      "name": "Unlock All Gene Slots",
+      "description": "Any Exp for a Monstie opens all its locked gene slots.",
+      "hint": "Any Exp for a Monstie opens all its locked gene slots.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7D80",
+          "on": "488975984889CB488B46104885C07420488B40104885C074178B501CFFCA7810488B4CD0204885C974F2C6411400EBEC4889D98B55C0E9B7FE7EF7",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "CC7C6B",
+          "on": "E9100181089090",
+          "off": "488975984889CB"
+        }
+      ]
+    },
+    {
+      "name": "Gene Slot Editor: put any gene anywhere",
+      "description": "In the Rite of Channeling, duplicate genes and locked slots are allowed.",
+      "hint": "In the Rite of Channeling, duplicate genes and locked slots are allowed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3911980",
+          "on": "31C0C3",
+          "off": "554889"
+        },
+        {
+          "offset": "371F1A0",
+          "on": "31C0C3",
+          "off": "4885D2"
+        }
+      ]
+    },
+    {
+      "name": "Set Monstie to S",
+      "description": "Every Monstie that gets Exp, and every new one you hatch, becomes rank S.",
+      "hint": "Every Monstie that gets Exp, and every new one you hatch, becomes rank S.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7DC0",
+          "on": "C74668002776994989FD49BFFCFFFFFFFFFFFF7FE9A6FE7EF7",
+          "off": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "CC7C72",
+          "on": "E9490181089090909090909090",
+          "off": "4989FD49BFFCFFFFFFFFFFFF7F"
+        }
+      ]
+    },
+    {
+      "name": "Edit Monstie ID: hatch copy of party Monstie 1",
+      "description": "The next eggs hatch as the same species as the first Monstie in your party.",
+      "hint": "The next eggs hatch as the same species as the first Monstie in your party.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D73D0",
+          "on": "488B05696E78044885C07441488B40784885C07438488B40104885C0742F4C8B40204D8B40184D6348204D85C9781E488B4030488B40104439481C7E104A8B44C8204885C074068B405889422C8B722C488D55C8E9ECCA1BF9",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2693F0E",
+          "on": "E9BD34E4069090",
+          "off": "8B722C488D55C8"
+        }
+      ]
+    },
+    {
+      "name": "Edit Monstie ID: hatch copy of party Monstie 2",
+      "description": "The next eggs hatch as the same species as the second Monstie in your party.",
+      "hint": "The next eggs hatch as the same species as the second Monstie in your party.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7430",
+          "on": "48C745C000000000488B05016E78044885C07441488B40784885C07438488B40104885C0742F4C8B40204D8B40184D6348244D85C9781E488B4030488B40104439481C7E104A8B44C8204885C074068B405889422CE984CA1BF9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2693F06",
+          "on": "E92535E406909090",
+          "off": "48C745C000000000"
+        }
+      ]
+    },
+    {
+      "name": "Copy Attribute ID: hatch with element of party Monstie 1",
+      "description": "The next eggs hatch with the same dual element as the first Monstie in your party.",
+      "hint": "The next eggs hatch with the same dual element as the first Monstie in your party.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7490",
+          "on": "488B05A96D78044885C07441488B40784885C07438488B40104885C0742F4C8B40204D8B40184D6348204D85C9781E488B4030488B40104439481C7E104A8B44C8204885C074068B40488942344989D64889FBE916CA1BF9",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2693EF8",
+          "on": "E99335E40690",
+          "off": "4989D64889FB"
+        }
+      ]
+    },
+    {
+      "name": "Always Low Battle Turn Count + rank S",
+      "description": "Trial battles count as 1 turn, and every battle result is rank S.",
+      "hint": "Trial battles count as 1 turn, and every battle result is rank S.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3184074",
+          "on": "B90100000090",
+          "off": "8B8E64010000"
+        },
+        {
+          "offset": "3182EB2",
+          "on": "9090",
+          "off": "7F26"
+        },
+        {
+          "offset": "3182ED0",
+          "on": "EBEE",
+          "off": "7EEE"
+        }
+      ]
+    },
+    {
+      "name": "Super Speed x1.5",
+      "description": "Walking, running and riding in the world is 1.5 times faster.",
+      "hint": "Walking, running and riding in the world is 1.5 times faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D74F0",
+          "on": "C5FB1002C5FA10520851488B06488B8048030000488D0D05CEF3FA4839C8740C488D0DA9CCE7F84839C87523680000803FC74424040000803FC704240000C03FC5FB101C24C5F859C3C5EA5914245959E9B4A653F9",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2A11BF0",
+          "on": "E9FB58AC0690909090",
+          "off": "C5FB1002C5FA105208"
+        }
+      ]
+    },
+    {
+      "name": "Super Speed x2",
+      "description": "Walking, running and riding in the world is 2 times faster. With x1.5 it gives x3.",
+      "hint": "Walking, running and riding in the world is 2 times faster. With x1.5 it gives x3.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7550",
+          "on": "51488B06488B8048030000488D0DAECDF3FA4839C8740C488D0D52CCE7F84839C87523680000803FC74424040000803FC7042400000040C5FB101C24C5F859C3C5EA5914245959C5F81009488B06E95DA653F9",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2A11BF9",
+          "on": "E95259AC069090",
+          "off": "C5F81009488B06"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x2",
+      "description": "The whole game runs 2 times faster.",
+      "hint": "The whole game runs 2 times faster.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D75B0",
+          "on": "C5FA598348020000C5FA58C0E9CDB802FB",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "4502E86",
+          "on": "E92547FD04909090",
+          "off": "C5FA598348020000"
+        }
+      ]
+    },
+    {
+      "name": "Game Speed x1.5",
+      "description": "The whole game runs 1.5 times faster. With x2 it gives x3.",
+      "hint": "The whole game runs 1.5 times faster. With x2 it gives x3.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D75D0",
+          "on": "680000C03FC5FA590424488D642408C5FA11834C020000C5FA5EC1C5FA118358020000E9AAB802FB",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4502E96",
+          "on": "E93547FD0490909090909090",
+          "off": "C5FA5EC1C5FA118358020000"
+        }
+      ]
+    },
+    {
+      "name": "Bullet Time (slow motion)",
+      "description": "The whole game runs at 40% speed.",
+      "hint": "The whole game runs at 40% speed.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7600",
+          "on": "68CDCCCC3EC5FA590424488D642408C5FA11834C020000E97AB802FB",
+          "off": "00000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "4502E8E",
+          "on": "E96D47FD04909090",
+          "off": "C5FA11834C020000"
+        }
+      ]
+    },
+    {
+      "name": "Endless Flight (flying Monsties)",
+      "description": "While you ride a flying Monstie it keeps its height and never sinks by itself. When you hover, every flyer can go up and down with the game's own up/down controls.",
+      "hint": "While you ride a flying Monstie it keeps its height and never sinks by itself. When you hover, every flyer can go up and down with the game's own up/down controls.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2D8B1EE",
+          "on": "909090909090",
+          "off": "0F83140E0000"
+        },
+        {
+          "offset": "2D8B00B",
+          "on": "9090",
+          "off": "7B0E"
+        },
+        {
+          "offset": "2D8AFF3",
+          "on": "9090",
+          "off": "7526"
+        },
+        {
+          "offset": "2D8D445",
+          "on": "C5F857C0C5FA104818807941017405C5FB1040209090",
+          "off": "0FB6494183F101C1E104C5FA104C0118C5FB10440110"
+        },
+        {
+          "offset": "2657200",
+          "on": "C5F057C9C5FA104218807941017405C5FB104A209090",
+          "off": "0FB6494183F101C1E104C5FA10441118C5FB104C1110"
+        },
+        {
+          "offset": "94D7620",
+          "on": "C5FA10448A10C5F057C9C5F82EC1770F6800000041C5FA100424488D642408E91F5E34F9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "281D45D",
+          "on": "E9BEA1CB0690",
+          "off": "C5FA10448A10"
+        },
+        {
+          "offset": "94D7650",
+          "on": "C5FA10448A10C5F057C9C5F82EC1770F6800000041C5FA100424488D642408E9115E34F9",
+          "off": "000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "281D47F",
+          "on": "E9CCA1CB0690",
+          "off": "C5FA10448A10"
+        }
+      ]
+    },
+    {
+      "name": "Unlock Monster Field Guide (all)",
+      "description": "Open the monster pages in the Field Guide once. All monsters, their notes and all animals are unlocked.",
+      "hint": "Open the monster pages in the Field Guide once. All monsters, their notes and all animals are unlocked.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "3E6BF01",
+          "on": "9090",
+          "off": "7C11"
+        },
+        {
+          "offset": "3E6BF0E",
+          "on": "90E98B000000",
+          "off": "0F8D8B000000"
+        },
+        {
+          "offset": "94D7680",
+          "on": "505152488B05B66B7804488B4078488B4010488B9890000000488B15E0287804488B5250488B92D8010000488B5248488B52208B4A1CFFC97831488B44CA204885C074F28B8000010000448D40FF4183F87B73E24C8B4310498B44C0204885C074D4C7402A01010101EBCB488B43184885C0740B488B4010814820FFFF3F005A59584889F3BA74000000E971C36DF9",
+          "off": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2BB3A78",
+          "on": "E9033C9206909090",
+          "off": "4889F3BA74000000"
+        }
+      ]
+    },
+    {
+      "name": "Get All Monsties: each egg is a new one",
+      "description": "Every egg you hatch becomes a Monstie that you do not have yet, until you have them all.",
+      "hint": "Every egg you hatch becomes a Monstie that you do not have yet, until you have them all.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "94D7710",
+          "on": "515657415041514152488B05206B7804488B4078488B4010488B4030488B7810488B0549287804488B4050488B4040488B40204C8B40204183C9FF41FFC1453B481C7D404B8B44C8204885C074ED488B88880000008B4910FFC983F97B73DC488B4018448B50108B4F1CFFC97812488B74CF204885F674F24439565874BDEBEA4489522C415A415941585F5E59498B0424488945D0E95CC71BF9",
+          "off": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "2693EFE",
+          "on": "E90D38E406909090",
+          "off": "498B0424488945D0"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Muhanned",
+    "Wander",
+    "Yharnam"
+  ]
+}

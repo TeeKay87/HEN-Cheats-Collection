@@ -1,0 +1,100 @@
+{
+  "name": "God of War: Ascension",
+  "id": "PPSA98200",
+  "version": "01.108.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "God Mode",
+      "description": "Kratos takes no damage from attacks. Falls and traps may still be fatal.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1DB34E8",
+          "on": "EB07",
+          "off": "7407"
+        }
+      ]
+    },
+    {
+      "name": "Red Orbs x10",
+      "description": "Multiplies red orbs gained by 10. Do not enable together with x1000.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1014D02",
+          "on": "EB0A",
+          "off": "740A"
+        }
+      ]
+    },
+    {
+      "name": "Red Orbs x1000",
+      "description": "Multiplies red orbs gained by 1000. Experimental. Do not enable together with x10.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "1014D20",
+          "on": "B800007A4490",
+          "off": "410F38F00406"
+        },
+        {
+          "offset": "1014D02",
+          "on": "EB0A",
+          "off": "740A"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Magic",
+      "description": "The magic meter does not decrease.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "150C484",
+          "on": "9090",
+          "off": "750D"
+        },
+        {
+          "offset": "150CB93",
+          "on": "EB0A",
+          "off": "740A"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Rage",
+      "description": "The rage meter stays full.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "150A777",
+          "on": "EB0E",
+          "off": "740E"
+        },
+        {
+          "offset": "150AE14",
+          "on": "90E953010000",
+          "off": "0F8453010000"
+        }
+      ]
+    },
+    {
+      "name": "Health Regeneration",
+      "description": "Health gradually regenerates.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "C98820",
+          "on": "9090",
+          "off": "750A"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "douglasdock",
+    "BilalReloaded (GoW Ascension PC port)",
+    "iHaiDeeZ (PS5 port)"
+  ]
+}

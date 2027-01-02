@@ -1,0 +1,67 @@
+{
+  "name": "The House of The Dead: Remake",
+  "id": "PPSA04650",
+  "version": "02.000.000",
+  "process": "eboot.bin",
+  "mods": [
+    {
+      "name": "God Mode / Invincibility",
+      "description": "Blocks damage handled by HD_PlayerHealth.TakeDamage.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8041D690",
+          "absolute": false,
+          "on": "31C0C390",
+          "off": "554889E5",
+          "expected": "554889E5"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Ammo",
+      "description": "Shooting never consumes ammo.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "803C274B",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E800F80D00",
+          "expected": "E800F80D00"
+        },
+        {
+          "offset": "805353AC",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E89FCBF6FF",
+          "expected": "E89FCBF6FF"
+        }
+      ]
+    },
+    {
+      "name": "Unlimited Continues / Credits",
+      "description": "Reviving preserves available continues. The used counter still increases. Buying tokens can still cost points.",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "8041542C",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E81FCB0800",
+          "expected": "E81FCB0800"
+        },
+        {
+          "offset": "80415662",
+          "absolute": false,
+          "on": "B001909090",
+          "off": "E8E9C80800",
+          "expected": "E8E9C80800"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    "Zer0day"
+  ]
+}
